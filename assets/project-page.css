@@ -1,0 +1,79 @@
+/* Project pages in the guide design system. Loaded after guide.css. */
+.p-page .p-mast{padding-top:clamp(24px,4vw,56px)}
+.p-page .p-mast h1{font-size:clamp(56px,7.6vw,112px)}
+.p-lede{font-size:clamp(18px,1.45vw,20.5px);line-height:1.62;color:#dfe2e8;max-width:36ch;margin:0 0 28px}
+.p-ctas{justify-content:flex-start;margin:0 0 18px}
+.p-sub{display:flex;gap:22px;flex-wrap:wrap;margin:0 0 26px;font-family:var(--gmono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.p-sub a{color:#cfd3dc;text-decoration:none;border-bottom:1px solid var(--ln-soft);padding-bottom:3px}
+.p-sub a:hover{color:#fff;border-color:var(--ln)}
+.p-facts{display:flex;gap:0;flex-wrap:wrap;margin:0;font-family:var(--gmono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8d93a1}
+.p-facts span+span::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--ln);margin:0 12px 2px;vertical-align:middle}
+
+.p-film{padding:clamp(70px,9vw,120px) 0 0}
+.p-film .g-chno{margin-bottom:22px}
+.p-film-frame{position:relative;border:1px solid var(--ln-faint);background:#000;box-shadow:0 40px 120px -40px rgba(111,135,255,.35)}
+.p-film-frame::before{content:"";position:absolute;inset:-1px;border:1px solid transparent;background:linear-gradient(135deg,rgba(169,184,255,.5),transparent 40%,transparent 60%,rgba(169,184,255,.25)) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.p-film-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.p-film-cap{margin:14px 0 0;font-family:var(--gmono);font-size:11.5px;color:#8d93a1;letter-spacing:.02em}
+
+.p-more{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;margin-top:40px}
+.p-more .g-fig{position:relative;top:0}
+
+.p-detail{margin:24px 0 0;border-top:1px solid var(--ln-faint);border-bottom:1px solid var(--ln-faint)}
+.p-detail summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:16px 0;font-family:var(--gmono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ln)}
+.p-detail summary::-webkit-details-marker{display:none}
+.p-detail summary i{width:12px;height:12px;position:relative}
+.p-detail summary i::before,.p-detail summary i::after{content:"";position:absolute;left:0;top:5px;width:12px;height:1.5px;background:var(--ln);transition:transform .3s}
+.p-detail summary i::after{transform:rotate(90deg)}
+.p-detail[open] summary i::after{transform:rotate(0)}
+.p-detail-b{padding:0 0 18px}
+
+.p-end{padding:clamp(90px,10vw,140px) 0 50px;text-align:center}
+.p-end p{max-width:620px;margin:0 auto 30px;font-size:19px;line-height:1.7}
+.p-end .g-actions{justify-content:center}
+.p-privacy{text-transform:none;letter-spacing:.02em;max-width:60ch}
+
+/* figure vocabulary used by project pages */
+.gfig .lnthin{stroke:var(--ln);stroke-width:.5;stroke-opacity:.6}
+.gfig .pin{stroke:#f4f3ef;stroke-width:1.6;stroke-dasharray:2 3}
+.gfig .flow{fill:none;stroke:var(--ln);stroke-width:1.6;stroke-dasharray:6 6}
+.gfig .flow.warnflow{stroke:var(--orange)}
+.gfig .chip.haltbox{fill:rgba(255,138,61,.06);stroke:var(--orange)}
+.gfig .chip.warnbox{fill:rgba(255,138,61,.12);stroke:var(--orange);stroke-width:1.6;stroke-dasharray:5 4}
+.gfig .warnring{stroke:var(--orange);fill:rgba(255,138,61,.06)}
+.gfig .code.small{font-size:12px}
+@media (prefers-reduced-motion:no-preference){
+  .gfig.in .flow{animation:gflow 1.2s linear infinite}
+}
+@keyframes gflow{to{stroke-dashoffset:-24}}
+@media (max-width:1020px){.p-lede{max-width:none}}
+@media (min-width:1021px){.p-page .g-mast{grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr)}}
+.p-ctas .g-btn{padding:12px 16px;font-size:11.5px}
+.p-more{justify-items:center}
+.p-more .g-fig{width:100%;max-width:900px}
+.g figure.lab{--ink:#c3ceff;--line:rgba(169,184,255,.22)}
+
+/* skimmable sections: one sentence, then cards, then optional detail */
+.p-sum{font-size:clamp(20px,1.7vw,24px)!important;line-height:1.45!important;color:#eceef3;max-width:34ch;margin:0 0 28px!important}
+.p-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:0 0 8px}
+.p-card{padding:18px 18px 16px;border:1px solid var(--ln-faint);background:linear-gradient(180deg,rgba(169,184,255,.05),rgba(169,184,255,0));transition:border-color .25s,transform .25s}
+.p-card:hover{border-color:var(--ln-soft);transform:translateY(-2px)}
+.p-card span{display:block;font-family:var(--gmono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ln);margin-bottom:10px}
+.p-card b{display:block;font-family:var(--display,"Instrument Serif",Georgia,serif);font-weight:400;font-size:26px;line-height:1.1;color:var(--ghead);margin-bottom:8px}
+.p-card p{margin:0!important;font-size:15px!important;line-height:1.5!important;color:#aeb4c2}
+.p-card.warn{border-color:rgba(255,138,61,.35)}
+.p-card.warn span,.p-card.warn b{color:var(--orange)}
+.p-steps{list-style:none;counter-reset:st;margin:0 0 10px;padding:0}
+.p-steps li{counter-increment:st;position:relative;padding:12px 0 12px 40px;border-top:1px solid var(--ln-faint);font-size:16.5px;line-height:1.5;color:#d6d8de}
+.p-steps li:last-child{border-bottom:1px solid var(--ln-faint)}
+.p-steps li::before{content:counter(st,decimal-leading-zero);position:absolute;left:0;top:14px;font-family:var(--gmono);font-size:11px;color:var(--ln);letter-spacing:.1em}
+.p-detail-b p{font-size:16.5px!important;line-height:1.65!important;color:#c3c8d2}
+.p-page .p-lede{max-width:30ch;font-size:clamp(19px,1.6vw,22px)}
+.p-note{font-family:var(--gmono);font-size:12.5px!important;line-height:1.7!important;color:#8d93a1;margin-top:18px!important}
+.p-cards.n4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.p-cards.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-ch.wide .g-txt{max-width:1040px}
+.g-ch.wide .p-cards.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:620px){.p-cards.n3,.g-ch.wide .p-cards.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.p-page .p-mast h1{font-size:clamp(46px,5.4vw,84px);line-height:.96}
+@media (min-width:1021px){.p-page .g-mast{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}}

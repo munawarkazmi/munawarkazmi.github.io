@@ -21,12 +21,15 @@
 <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png">
-<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/source-serif-4-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-500-latin.woff2" crossorigin>
 <script>document.documentElement.setAttribute("data-theme","dark")</script>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="project.css">
 <link rel="stylesheet" href="../assets/premium.css">
+<link rel="stylesheet" href="../assets/guide.css">
+<link rel="stylesheet" href="../assets/project-page.css">
+<link rel="stylesheet" href="../assets/fx.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,37 +54,62 @@
 </script>
 </head>
 <body>
-
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><a class="keep" href="../files/Kazmi_Resume.pdf">Resume</a><a class="keep" href="../files/Kazmi_CV.pdf">CV</a></div></div></header>
+<main class="g p-page" id="main-content">
+  <div class="g-bar" aria-hidden="true"><b>EXACT</b><span class="t">exact-predicates</span><a class="hide-s" href="#try">Try it</a><a class="hide-s" href="https://github.com/munawarkazmi/exact-predicates" target="_blank" rel="noopener">GitHub</a><i></i></div>
 
-<main class="wrap" id="main-content">
-  <header class="hero">
-    <div class="live3"><canvas id="scene3" data-scene="predicates" role="img" aria-label="A point moving from one side of a line to the other."></canvas></div>
-    <div class="eyebrow">Numerical Robustness · Computational Geometry · C++ / __int128</div>
-    <p class="fact-line"><span>Sole developer</span><span>Jul to Aug 2026</span><span>complete, 657 cases asserted in CI</span></p>
-    <h1>Predicates that <em>cannot be wrong</em></h1>
-    <p class="lede">Floating point silently corrupts geometric algorithms at exact ties and near-degeneracies, and nothing reports the failure when it happens. This repository proves the danger with committed adversarial inputs, proves the fix with exact arithmetic and an unbounded oracle, and guards the word "exact" with code, not prose.</p>
-    <div class="cta-row">
-      <a class="btn-primary" href="#try">Try it here</a>
-      <a class="btn-secondary" href="https://github.com/munawarkazmi/exact-predicates" target="_blank" rel="noopener">View on GitHub</a>
+  <header class="g-mast p-mast" id="top-project">
+    <div>
+      <div class="g-kicker"><span>Project</span><span>Numerical robustness · computational geometry</span></div>
+      <h1>Predicates that <em>cannot be wrong</em></h1>
+      <p class="p-lede">Floating point gets basic geometry wrong without telling anyone. This proves it, fixes it, and guards the fix.</p>
+      <div class="g-actions p-ctas"><a class="g-btn pri" href="#try">Try it here</a><a class="g-btn" href="https://github.com/munawarkazmi/exact-predicates" target="_blank" rel="noopener">View on GitHub</a></div>
+      <p class="p-sub"><a href="exact-predicates-guide.html">Read the plain-language guide</a><a href="#results">Jump to results</a></p>
+      <p class="p-facts"><span>Sole developer</span><span>Jul to Aug 2026</span><span>Complete, 657 cases asserted in CI</span></p>
     </div>
-    <div class="hero-links">
-      <a href="exact-predicates-guide.html">Read the plain-language guide</a>
-      <a href="#results">Jump to results</a>
-    </div>
-    <div class="metric-row">
-      <div class="metric"><div class="metric-num">657</div><div class="metric-label">committed adversarial cases: float wrong AND exact right, asserted case-by-case in CI</div></div>
-      <div class="metric"><div class="metric-num">0</div><div class="metric-label">disagreements with an unbounded big-integer oracle across 1,554 re-verified cases</div></div>
-      <div class="metric"><div class="metric-num">~2x</div><div class="metric-label">the measured cost of exactness (49.9 vs 27.5 ns orientation, x86-64), not orders of magnitude</div></div>
-    </div>
+    <figure class="g-mast-fig g-fig" style="position:relative;top:0"><svg class="gfig tall" viewBox="-186 26 1101 638" role="img" aria-label="Below, a line through two points and a third point very close to it. Above, the same scene magnified: the line has become a band of rounding uncertainty, and the third point sits inside it, so whether it is left, right or on the line is decided by noise." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><polyline class="guide" points="112.2,176.0 112.2,472.0"/>
+<polyline class="guide" points="597.1,216.0 597.1,512.0"/>
+<polyline class="guide" points="389.3,336.0 389.3,632.0"/>
+<g class="layer" style="--i:0">
+<polygon class="f-side ln" points="112.2,480.0 389.3,640.0 389.3,650.0 112.2,490.0"/>
+<polygon class="f-side ln" points="597.1,520.0 389.3,640.0 389.3,650.0 597.1,530.0"/>
+<polygon class="f-panel ln" points="320.0,360.0 597.1,520.0 389.3,640.0 112.2,480.0"/>
+<polyline class="route-ok" points="160.7,476.0 548.6,524.0"/>
+<circle class="d-start" cx="211.9" cy="482.4" r="5"/>
+<circle class="d-start" cx="497.4" cy="517.6" r="5"/>
+<circle class="d-bad" cx="354.6" cy="500.8" r="4"/>
+<polygon class="lensB" points="375.4,512.0 373.3,513.1 371.0,514.1 368.5,515.0 365.9,515.7 363.2,516.2 360.4,516.6 357.5,516.9 354.6,517.0 351.8,516.9 348.9,516.6 346.1,516.2 343.4,515.7 340.8,515.0 338.3,514.1 336.0,513.1 333.9,512.0 331.9,510.8 330.2,509.4 328.7,508.0 327.5,506.5 326.5,504.9 325.8,503.3 325.4,501.7 325.2,500.0 325.4,498.3 325.8,496.7 326.5,495.1 327.5,493.5 328.7,492.0 330.2,490.6 331.9,489.2 333.9,488.0 336.0,486.9 338.3,485.9 340.8,485.0 343.4,484.3 346.1,483.8 348.9,483.4 351.8,483.1 354.6,483.0 357.5,483.1 360.4,483.4 363.2,483.8 365.9,484.3 368.5,485.0 371.0,485.9 373.3,486.9 375.4,488.0 377.4,489.2 379.1,490.6 380.6,492.0 381.8,493.5 382.8,495.1 383.5,496.7 383.9,498.3 384.0,500.0 383.9,501.7 383.5,503.3 382.8,504.9 381.8,506.5 380.6,508.0 379.1,509.4 377.4,510.8"/>
+<text class="lab" x="637.1" y="534.0" text-anchor="start">FROM ACROSS THE ROOM</text>
+<polyline class="lead" points="627.1,530.0 603.1,520.0" marker-end="url(#arrow)"/>
+</g>
+<g class="layer" style="--i:1">
+<polygon class="f-side ln" points="112.2,160.0 389.3,320.0 389.3,330.0 112.2,170.0"/>
+<polygon class="f-side ln" points="597.1,200.0 389.3,320.0 389.3,330.0 597.1,210.0"/>
+<polygon class="f-panel ln" points="320.0,40.0 597.1,200.0 389.3,320.0 112.2,160.0"/>
+<polygon class="noiseband" points="160.7,132.0 126.0,152.0 548.6,228.0 583.3,208.0"/>
+<polyline class="route-ok" points="143.3,142.0 566.0,218.0"/>
+<circle class="d-bad" cx="349.4" cy="183.0" r="6"/>
+<text class="lab" x="637.1" y="214.0" text-anchor="start">MAGNIFIED: THE LINE IS A BLUR</text>
+<polyline class="lead" points="627.1,210.0 603.1,200.0" marker-end="url(#arrow)"/>
+<text class="lab warn" x="119.4" y="117.0" text-anchor="end">LEFT, RIGHT OR ON? NOISE DECIDES</text>
+<polyline class="lead" points="129.4,113.0 343.4,183.0" marker-end="url(#arrow)"/>
+</g></svg><figcaption><b>FIG_01</b>From a distance, an easy question. Close up, the line is a blur and the point sits inside it.</figcaption></figure>
   </header>
 
-  <section class="block" id="try">
-    <h2>Try the <em>predicates</em></h2>
-    <p>Both versions of the predicate, running here: the double-precision formula exactly as ordinary code writes it, and the exact integer one, on the repository's own adversarial cases. The picture is drawn in doubles, which is why it cannot show you the difference. The verdicts are not.</p>
-    <p class="lab-story">It opens on corpus case 241: three points so nearly in a line that the floating-point determinant lands on the wrong side of zero. Double precision says the turn is clockwise. Exact arithmetic says counterclockwise, and exact is right.</p>
-    <figure class="lab" id="predicatesLab" hidden>
+  <div class="g-rule" aria-hidden="true"></div>
+  <div class="g-nums"><div class="g-num g-rise"><b>657</b><span>adversarial cases: float wrong and exact right</span></div><div class="g-num g-rise"><b>0<small>/1,554</small></b><span>disagreements with an unbounded oracle</span></div><div class="g-num g-rise"><b>2<small>×</small></b><span>the measured cost of exactness</span></div><div class="g-num g-rise"><b>4</b><span>predicates, each with an enforced bound</span></div></div>
+
+  
+<section class="g-lab" id="try" data-chapter="Try the predicates" data-no="01">
+  <div class="g-txt g-rise">
+    <div class="g-badge">Live, running in this page</div>
+    <h2 class="g-h">Watch the arithmetic <em>disagree.</em></h2>
+    <p class="p-sum">Double precision and exact integers, side by side, on the repository’s own adversarial cases.</p>
+    <ol class="p-steps"><li>Step through the committed corpus.</li><li>Compare the two verdicts.</li><li>The picture is drawn in doubles; the verdicts are not.</li></ol>
+    
+  </div>
+  <figure class="lab" id="predicatesLab" hidden>
       <div class="lab-bar">
         <span class="label">Predicate</span>
         <button type="button" class="lab-btn" data-pred="orientation" aria-pressed="true">Orientation</button>
@@ -109,51 +137,121 @@
       <p class="visually-hidden" id="pl-said" aria-live="polite"></p>
       <figcaption class="lab-note">The double version is the same IEEE arithmetic in the same order as the C++ build, so it is wrong in the same places; the exact version uses BigInt where the C++ uses __int128, with the same bounds and the same refusal beyond them. tools/test_predicates_lab.js requires, on every committed case, the committed exact verdict and a wrong float one.</figcaption>
     </figure>
+</section><section class="g-ch" id="s02" data-chapter="The bug that started it" data-no="02"><div class="g-txt g-rise"><div class="g-chno">02 · The bug that started it</div><h2 class="g-h">The bug that <em>started it</em></h2><p class="p-sum">Two equal priorities landed one ulp apart, and a path planner quietly returned worse routes.</p><div class="p-cards n3"><div class="p-card warn"><span>Symptom</span><b>Stale paths</b><p>Nothing in the output explained it.</p></div><div class="p-card"><span>Cause</span><b>One ulp</b><p>Equal keys, unequal floats.</p></div><div class="p-card"><span>Fix</span><b>Exact integers</b><p>Generalised here.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>My <a href="path-planning.html">D* Lite planner</a> froze stale state into paths because two mathematically equal priority keys, computed along different arithmetic routes, landed one ulp apart in floating point, and a vertex the algorithm had to expand got buried behind one it didn't. The fix there was an exact integer cost metric. This repository generalizes that lesson into its own artifact: the classic geometric predicates (orientation, in-circle, segment intersection, and a convex hull built on them) implemented exactly over integer coordinates in <code>__int128</code>, with statically proven bounds.</p>
+    <p>First the danger has to be shown to be real. The committed corpus contains 657 adversarial inputs: Fibonacci triples whose true determinant is exactly &plusmn;1 at coordinate scale ~2<sup>59</sup> (Catalan's identity), near-collinear lattice quadruples whose in-circle determinant collapses into double's rounding noise, parallel segments separated by a determinant of exactly &plusmn;1. CI asserts, on every case, <strong>both</strong> that the naive double version gives the wrong answer <strong>and</strong> that the exact version gives the right one.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_02"><svg class="gfig " viewBox="16 51 648 227" role="img" aria-label="A number line around zero. The true answer is a tiny positive value just right of zero. A wide band of rounding error surrounds it, and what the computer actually returns can land anywhere in that band, on either side of zero." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><rect class="noiseband" x="70" y="90" width="540" height="120" rx="60"/>
+<line class="axis" x1="30" y1="150" x2="650" y2="150"/>
+<line class="tick-s" x1="340.0" y1="140" x2="340.0" y2="160"/>
+<text class="lab mute" x="340.0" y="182.0" text-anchor="middle">0</text>
+<circle class="mk-ach" cx="344.0" cy="150" r="5"/>
+<text class="lab" x="352.0" y="136.0" text-anchor="start">THE TRUE ANSWER, TINY</text>
+<text class="lab warn" x="90.0" y="78.0" text-anchor="start">THE ROUNDING ERROR, MUCH LARGER</text>
+<circle class="mk-bound pop" style="--d:0ms" cx="150" cy="141" r="5"/>
+<circle class="mk-bound pop" style="--d:200ms" cx="260" cy="159" r="5"/>
+<circle class="mk-bound pop" style="--d:400ms" cx="490" cy="141" r="5"/>
+<circle class="mk-bound pop" style="--d:600ms" cx="560" cy="159" r="5"/>
+<text class="lab mute" x="30.0" y="240.0" text-anchor="start">WHAT THE COMPUTER RETURNS CAN LAND ANYWHERE IN THE BAND,</text>
+<text class="lab mute" x="30.0" y="260.0" text-anchor="start">ON EITHER SIDE OF ZERO</text></svg></div><figcaption><b>FIG_02</b>When the answer is smaller than the rounding, the sign is decided by noise.</figcaption></figure></section><section class="g-ch flip" id="s03" data-chapter="Bounds enforced by code" data-no="03"><div class="g-txt g-rise"><div class="g-chno">03 · Bounds enforced by code</div><h2 class="g-h">Bounds enforced <em>by code, not prose</em></h2><p class="p-sum">Every predicate checks its inputs before any arithmetic, and refuses outside the bound.</p><div class="p-cards n3"><div class="p-card"><span>Orientation</span><b>|x| ≤ 2⁶⁰</b><p>Proven by bit arithmetic.</p></div><div class="p-card"><span>In-circle</span><b>|x| ≤ 2²⁸</b><p>Proven by bit arithmetic.</p></div><div class="p-card warn"><span>Outside</span><b>Refused</b><p>Tested one step past the limit.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>Exactness here has a domain: |coordinate| &le; 2<sup>60</sup> for orientation, 2<sup>28</sup> for in-circle, proven by static bit-arithmetic. A documented bound that isn't checked would let an out-of-range input overflow silently and return a confidently wrong answer while the README still said "exact". So every predicate validates its inputs <em>before any arithmetic happens</em>, with a plain magnitude comparison that can never rely on observing the overflow it prevents, and throws on violation. The single most important test in the repository feeds coordinates one past each bound, in every argument position, and asserts the throw fires. For exact predicates over arbitrary doubles, the README names Shewchuk's adaptive predicates and CGAL: reimplementing those would risk looking right while being subtly wrong in the error-bound bookkeeping, the precise anti-pattern this project exists to refute.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_03"><svg class="gfig " viewBox="16 21 696 197" role="img" aria-label="A bar of coordinate sizes. Up to a stated limit, the calculation is done exactly in whole numbers. Past the limit, inputs are refused with an error before any arithmetic happens. A marker one step past the limit shows the refusal firing." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><rect class="zone-yes" x="30.0" y="84.0" width="421.6" height="52.0" />
+<rect class="zone-no" x="451.6" y="84.0" width="198.4" height="52.0" />
+<line class="wall" x1="451.6" y1="60" x2="451.6" y2="160"/>
+<text class="lab" x="240.8" y="115.0" text-anchor="middle">EXACT, IN WHOLE NUMBERS</text>
+<text class="lab warn" x="550.8" y="115.0" text-anchor="middle">REFUSED</text>
+<text class="lab" x="451.6" y="48.0" text-anchor="middle">THE STATED LIMIT, ENFORCED</text>
+<circle class="mk-bound pulse" cx="467.6" cy="154" r="6"/>
+<text class="lab mute" x="479.6" y="180.0" text-anchor="start">ONE STEP PAST: AN ERROR,</text>
+<text class="lab mute" x="479.6" y="200.0" text-anchor="start">BEFORE ANY ARITHMETIC</text>
+<text class="lab mute" x="30.0" y="48.0" text-anchor="start">COORDINATE SIZE →</text></svg></div><figcaption><b>FIG_03</b>Exact inside the line, refused outside it.</figcaption></figure></section><section class="g-ch wide" id="results" data-chapter="Results" data-no="04"><div class="g-txt g-rise"><div class="g-chno">04 · Results</div><h2 class="g-h">The <em>results</em></h2><p class="p-sum">The danger is proved case by case, the fix is checked by an oracle, and the cost is measured.</p><div class="p-cards n4"><div class="p-card"><span>Corpus</span><b>657</b><p>Float wrong, exact right.</p></div><div class="p-card"><span>Oracle</span><b>0 of 1,554</b><p>Disagreements.</p></div><div class="p-card warn"><span>Hulls</span><b>56 of 60</b><p>Approximate ones miss points.</p></div><div class="p-card"><span>Cost</span><b>49.9 vs 27.5 ns</b><p>Exact against float.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>An independent check: a Python big-integer oracle with no coordinate bound re-verifies every committed case (1,554 of them, zero disagreements) and computes answers <em>beyond</em> the C++ bound where the guard refuses, which shows the bound is a restriction of the implementation, not of the problem. CI also regenerates both the corpus and the figure data and diffs them against the committed files, so neither can drift from the code. The cost: exactness runs about 2x slower than the float versions (<code>__int128</code> is cheap), measured and machine-named, because the float versions buy their speed by being wrong.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_04"><svg class="gfig " viewBox="76 103 522 305" role="img" aria-label="Four columns of committed adversarial cases: 400 which-side cases, 154 in-circle cases, 43 segment cases and 60 point-cloud outlines. On every one, the tests require the approximate answer to be wrong and the exact one right." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><g class="layer" style="--i:0">
+<polygon class="f-side2 ln" points="93.0,175.2 120.0,190.8 120.0,315.6 93.0,300.0"/>
+<polygon class="f-side2 ln" points="147.0,175.2 120.0,190.8 120.0,315.6 147.0,300.0"/>
+<polygon class="f-solid ln" points="120.0,159.6 147.0,175.2 120.0,190.8 93.0,175.2"/>
+</g>
+<text class="num" x="120.0" y="157.0" text-anchor="middle">400</text>
+<text class="lab mute" x="120.0" y="339.6" text-anchor="middle">WHICH</text>
+<text class="lab mute" x="120.0" y="357.6" text-anchor="middle">SIDE</text>
+<g class="layer" style="--i:1">
+<polygon class="f-side2 ln" points="232.6,252.0 259.6,267.6 259.6,315.6 232.6,300.0"/>
+<polygon class="f-side2 ln" points="286.6,252.0 259.6,267.6 259.6,315.6 286.6,300.0"/>
+<polygon class="f-tint ln" points="259.6,236.4 286.6,252.0 259.6,267.6 232.6,252.0"/>
+</g>
+<text class="num" x="259.6" y="233.8" text-anchor="middle">154</text>
+<text class="lab mute" x="259.6" y="339.6" text-anchor="middle">IN THE</text>
+<text class="lab mute" x="259.6" y="357.6" text-anchor="middle">CIRCLE</text>
+<g class="layer" style="--i:2">
+<polygon class="f-side2 ln" points="372.2,286.6 399.2,302.2 399.2,315.6 372.2,300.0"/>
+<polygon class="f-side2 ln" points="426.2,286.6 399.2,302.2 399.2,315.6 426.2,300.0"/>
+<polygon class="f-tint ln" points="399.2,271.0 426.2,286.6 399.2,302.2 372.2,286.6"/>
+</g>
+<text class="num" x="399.2" y="268.4" text-anchor="middle">43</text>
+<text class="lab mute" x="399.2" y="339.6" text-anchor="middle">SEGMENTS</text>
+<text class="lab mute" x="399.2" y="357.6" text-anchor="middle">TOUCH</text>
+<g class="layer" style="--i:3">
+<polygon class="f-side2 ln" points="511.8,281.3 538.8,296.9 538.8,315.6 511.8,300.0"/>
+<polygon class="f-side2 ln" points="565.8,281.3 538.8,296.9 538.8,315.6 565.8,300.0"/>
+<polygon class="f-tint ln" points="538.8,265.7 565.8,281.3 538.8,296.9 511.8,281.3"/>
+</g>
+<text class="num" x="538.8" y="263.1" text-anchor="middle">60</text>
+<text class="lab mute" x="538.8" y="339.6" text-anchor="middle">OUTLINE</text>
+<text class="lab mute" x="538.8" y="357.6" text-anchor="middle">OF A CLOUD</text>
+<text class="lab" x="329.4" y="389.6" text-anchor="middle">657 ADVERSARIAL CASES, EACH CHECKED BOTH WAYS</text></svg></div><figcaption><b>FIG_04</b>The committed corpus. Every case must still break the approximate arithmetic, or the build fails.</figcaption></figure></section><div class="p-more g-rise"><figure class="g-fig"><div class="g-plate" data-fig="FIG_05"><svg class="gfig " viewBox="6 -7 679 325" role="img" aria-label="Two outlines around the same cloud of points. With exact arithmetic, a correct convex outline. With approximate arithmetic, a dented outline that leaves one of its own points outside. Drawn to illustrate the two failure kinds counted in the corpus." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><text class="lab" x="40.0" y="20.0" text-anchor="start">EXACT</text>
+<text class="lab mute" x="40.0" y="300.0" text-anchor="start">A CORRECT OUTLINE, EVERY TIME</text>
+<polygon class="hullok draw" points="56.9,200.7 110.0,110.0 200.0,70.0 284.4,79.6 240.0,190.0 150.0,220.0"/>
+<circle class="d-on2" cx="56.9" cy="200.7" r="3.2"/>
+<circle class="d-on2" cx="75.4" cy="192.4" r="3.2"/>
+<circle class="d-on2" cx="95.4" cy="174.6" r="3.2"/>
+<circle class="d-on2" cx="104.9" cy="177.7" r="3.2"/>
+<circle class="d-on2" cx="124.8" cy="158.8" r="3.2"/>
+<circle class="d-on2" cx="150.6" cy="153.4" r="3.2"/>
+<circle class="d-on2" cx="165.6" cy="144.2" r="3.2"/>
+<circle class="d-on2" cx="180.1" cy="129.8" r="3.2"/>
+<circle class="d-on2" cx="197.0" cy="132.0" r="3.2"/>
+<circle class="d-on2" cx="212.6" cy="120.8" r="3.2"/>
+<circle class="d-on2" cx="231.3" cy="100.7" r="3.2"/>
+<circle class="d-on2" cx="249.3" cy="99.9" r="3.2"/>
+<circle class="d-on2" cx="260.7" cy="81.7" r="3.2"/>
+<circle class="d-on2" cx="284.4" cy="79.6" r="3.2"/>
+<circle class="d-on2" cx="110.0" cy="110.0" r="3.2"/>
+<circle class="d-on2" cx="240.0" cy="190.0" r="3.2"/>
+<circle class="d-on2" cx="150.0" cy="220.0" r="3.2"/>
+<circle class="d-on2" cx="200.0" cy="70.0" r="3.2"/>
+<text class="lab warn" x="380.0" y="20.0" text-anchor="start">APPROXIMATE</text>
+<text class="lab mute" x="380.0" y="300.0" text-anchor="start">DENTED, AND A POINT LEFT OUTSIDE</text>
+<polygon class="hullbad draw" points="396.9,200.7 450.0,110.0 530.0,150.0 540.0,70.0 624.4,79.6 490.0,220.0"/>
+<circle class="d-on2" cx="396.9" cy="200.7" r="3.2"/>
+<circle class="d-on2" cx="415.4" cy="192.4" r="3.2"/>
+<circle class="d-on2" cx="435.4" cy="174.6" r="3.2"/>
+<circle class="d-on2" cx="444.9" cy="177.7" r="3.2"/>
+<circle class="d-on2" cx="464.8" cy="158.8" r="3.2"/>
+<circle class="d-on2" cx="490.6" cy="153.4" r="3.2"/>
+<circle class="d-on2" cx="505.6" cy="144.2" r="3.2"/>
+<circle class="d-on2" cx="520.1" cy="129.8" r="3.2"/>
+<circle class="d-on2" cx="537.0" cy="132.0" r="3.2"/>
+<circle class="d-on2" cx="552.6" cy="120.8" r="3.2"/>
+<circle class="d-on2" cx="571.3" cy="100.7" r="3.2"/>
+<circle class="d-on2" cx="589.3" cy="99.9" r="3.2"/>
+<circle class="d-on2" cx="600.7" cy="81.7" r="3.2"/>
+<circle class="d-on2" cx="624.4" cy="79.6" r="3.2"/>
+<circle class="d-on2" cx="450.0" cy="110.0" r="3.2"/>
+<circle class="d-bad" cx="580.0" cy="190.0" r="5"/>
+<circle class="d-on2" cx="490.0" cy="220.0" r="3.2"/>
+<circle class="d-on2" cx="540.0" cy="70.0" r="3.2"/></svg></div><figcaption><b>FIG_05</b>What it looks like when it breaks: the same algorithm, the same points, different arithmetic.</figcaption></figure></div>
+
+  <section class="p-end g-rise">
+    <p>Every adversarial case, every figure, the independent oracle and the timing data regenerate exactly from committed code.</p>
+    <div class="g-actions">
+      <a class="g-btn pri" href="https://github.com/munawarkazmi/exact-predicates" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
+      <a class="g-btn" href="exact-predicates-guide.html">The plain-language guide</a>
+      <a class="g-btn" href="../work.html">All work</a>
+    </div>
   </section>
-
-
-  <section class="block">
-    <h2>The bug that <em>started it</em></h2>
-    <p>My <a href="path-planning.html">D* Lite planner</a> froze stale state into paths because two mathematically equal priority keys, computed along different arithmetic routes, landed one ulp apart in floating point, and a vertex the algorithm had to expand got buried behind one it didn't. The fix there was an exact integer cost metric. This repository generalizes that lesson into its own artifact: the classic geometric predicates (orientation, in-circle, segment intersection, and a convex hull built on them) implemented exactly over integer coordinates in <code>__int128</code>, with statically proven bounds.</p>
-    <p>First the danger has to be shown to be real. The committed corpus contains 657 adversarial inputs: Fibonacci triples whose true determinant is exactly &plusmn;1 at coordinate scale ~2<sup>59</sup> (Catalan's identity), near-collinear lattice quadruples whose in-circle determinant collapses into double's rounding noise, parallel segments separated by a determinant of exactly &plusmn;1. CI asserts, on every case, <strong>both</strong> that the naive double version gives the wrong answer <strong>and</strong> that the exact version gives the right one.</p>
-  </section>
-
-  <section class="block">
-    <h2>Bounds enforced by <em>code, not prose</em></h2>
-    <p>Exactness here has a domain: |coordinate| &le; 2<sup>60</sup> for orientation, 2<sup>28</sup> for in-circle, proven by static bit-arithmetic. A documented bound that isn't checked would let an out-of-range input overflow silently and return a confidently wrong answer while the README still said "exact". So every predicate validates its inputs <em>before any arithmetic happens</em>, with a plain magnitude comparison that can never rely on observing the overflow it prevents, and throws on violation. The single most important test in the repository feeds coordinates one past each bound, in every argument position, and asserts the throw fires. For exact predicates over arbitrary doubles, the README names Shewchuk's adaptive predicates and CGAL: reimplementing those would risk looking right while being subtly wrong in the error-bound bookkeeping, the precise anti-pattern this project exists to refute.</p>
-  </section>
-
-  <section class="block" id="results">
-    <h2>The <em>results</em></h2>
-    <figure>
-      <img width="990" height="550" src="imgp/vanishing_determinant.png" alt="Log-log scatter: Fibonacci triples whose true determinant is exactly plus or minus one; double computes it correctly until coordinates reach about 2 to the 26, then returns zeros and garbage values" loading="lazy">
-      <figcaption>The vanishing determinant: every point's true determinant is exactly &plusmn;1, by construction. Double arithmetic sees it perfectly until the coordinates pass ~2<sup>26</sup>, after which it returns zero or garbage in the 10<sup>15</sup> range. Rendered from committed data that CI drift-checks against the committed generator.</figcaption>
-    </figure>
-    <figure>
-      <img width="990" height="550" src="imgp/incircle_threshold.png" alt="Curve: percentage of near-collinear quadruples where the double in-circle sign is wrong, zero until scale 2 to the 24 and rising to about 7.5 percent at the bound" loading="lazy">
-      <figcaption>Where the bug class actually lives: on the near-collinear in-circle family, double is flawless up to coordinate scale ~2<sup>24</sup> and fails routinely near the bound. Mapping this matters: a corpus built at small scales would have "proven" a danger that doesn't exist there.</figcaption>
-    </figure>
-    <figure>
-      <img width="1155" height="506" src="imgp/hull_breakage.png" alt="Two panels: counts of float-predicate hull invariant violations across 60 configs, and one config's exact residuals all sitting inside double's rounding-noise band" loading="lazy">
-      <figcaption>The same monotone-chain hull algorithm, two predicates, two truths: the float version violates convexity or containment on all 60 committed degenerate configs (left), because the &plusmn;1 residual structure that decides the hull sits entirely inside double's rounding-noise band (right). The exact hull, property-tested on random clouds as well, never violates an invariant.</figcaption>
-    </figure>
-    <p>An independent check: a Python big-integer oracle with no coordinate bound re-verifies every committed case (1,554 of them, zero disagreements) and computes answers <em>beyond</em> the C++ bound where the guard refuses, which shows the bound is a restriction of the implementation, not of the problem. CI also regenerates both the corpus and the figure data and diffs them against the committed files, so neither can drift from the code. The cost: exactness runs about 2x slower than the float versions (<code>__int128</code> is cheap), measured and machine-named, because the float versions buy their speed by being wrong.</p>
-  </section>
-
-  <footer class="footer">
-    <a href="https://github.com/munawarkazmi/exact-predicates" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
-    &ensp;·&ensp;
-    <a href="../work.html">Back to all work</a>
-    <span class="footer-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
+  <footer class="g-foot">
+    <span>exact-predicates · <a href="../work.html">Back to all work</a></span>
+    <span class="p-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
   </footer>
 </main>
-
 <script src="../assets/predicates-lab-data.js" defer></script>
 <script src="../assets/predicates-lab.js" defer></script>
 <script src="../assets/lab-tour.js" defer></script>
-<script src="../assets/motion.js" defer></script>
+<script src="../assets/guide.js" defer></script>
+<script src="../assets/fx.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script src="../assets/three.min.js"></script>
-<script src="../assets/scene.js"></script>
 </body>
 </html>

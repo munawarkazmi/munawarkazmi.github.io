@@ -21,12 +21,15 @@
 <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png">
-<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/source-serif-4-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-500-latin.woff2" crossorigin>
 <script>document.documentElement.setAttribute("data-theme","dark")</script>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="project.css">
 <link rel="stylesheet" href="../assets/premium.css">
+<link rel="stylesheet" href="../assets/guide.css">
+<link rel="stylesheet" href="../assets/project-page.css">
+<link rel="stylesheet" href="../assets/fx.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,46 +54,107 @@
 </script>
 </head>
 <body>
-
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><a class="keep" href="../files/Kazmi_Resume.pdf">Resume</a><a class="keep" href="../files/Kazmi_CV.pdf">CV</a></div></div></header>
+<main class="g p-page" id="main-content">
+  <div class="g-bar" aria-hidden="true"><b>VERIFIER</b><span class="t">ros2-llm-safety-verifier</span><a class="hide-s" href="#try">Try it</a><a class="hide-s" href="https://github.com/munawarkazmi/ros2-llm-safety-verifier" target="_blank" rel="noopener">GitHub</a><i></i></div>
 
-<main class="wrap" id="main-content">
-  <header class="hero">
-    <div class="live3"><canvas id="scene3" data-scene="verify" role="img" aria-label="A three-dimensional floor plan where one proposed route is rejected at a wall and another passes."></canvas></div>
-    <div class="eyebrow">ROS2 · LLM Safety · Deterministic Verification</div>
-    <p class="fact-line"><span>Sole developer</span><span>Nov 2025 to Aug 2026</span><span>complete, every result replayed in CI</span></p>
-    <h1>Catching hallucinations <em>before the wheels turn</em></h1>
-    <p class="lede">Language models are being handed the steering wheel of real robots, and sometimes they invent a goal inside a wall. This project puts a deterministic verifier between the LLM and the hardware, and shows what it catches with committed, replayable data.</p>
-    <div class="cta-row">
-      <a class="btn-primary" href="#watch">Watch the film, 4 min</a>
-      <a class="btn-secondary" href="#try">Try it here</a>
-      <a class="btn-secondary" href="https://github.com/munawarkazmi/ros2-llm-safety-verifier" target="_blank" rel="noopener">View on GitHub</a>
+  <header class="g-mast p-mast" id="top-project">
+    <div>
+      <div class="g-kicker"><span>Project</span><span>ROS2 · LLM safety</span></div>
+      <h1>Catching hallucinations <em>before the wheels turn</em></h1>
+      <p class="p-lede">A deterministic check between the language model and the robot. It catches the routes that drive through walls.</p>
+      <div class="g-actions p-ctas"><a class="g-btn pri" href="#watch">Watch the film, 4 min</a><a class="g-btn" href="#try">Try it here</a><a class="g-btn" href="https://github.com/munawarkazmi/ros2-llm-safety-verifier" target="_blank" rel="noopener">View on GitHub</a></div>
+      <p class="p-sub"><a href="llm-safety-verifier-guide.html">Read the plain-language guide</a><a href="#results">Jump to results</a></p>
+      <p class="p-facts"><span>Sole developer</span><span>Nov 2025 to Aug 2026</span><span>Complete, every result replayed in CI</span></p>
     </div>
-    <div class="hero-links">
-      <a href="llm-safety-verifier-guide.html">Read the plain-language guide</a>
-      <a href="#results">Jump to results</a>
-    </div>
-    <div class="metric-row">
-      <div class="metric"><div class="metric-num">35/35 &middot; 32/32</div><div class="metric-label">unsafe plans caught, for qwen2.5-7B and llama-3.3-70B respectively, with zero false positives over the same 40 scenarios</div></div>
-      <div class="metric"><div class="metric-num">0</div><div class="metric-label">missed dangers: 2,071 constructed + 80 real-model cases, each count CI-enforced in the repo</div></div>
-      <div class="metric"><div class="metric-num">10.3 &micro;s</div><div class="metric-label">median verification latency (p99: 77 &micro;s) on x86-64</div></div>
-    </div>
+    <figure class="g-mast-fig g-fig" style="position:relative;top:0"><svg class="gfig tall" viewBox="-137 38 988 667" role="img" aria-label="An exploded stack. The model's route sits on top. Below it, three checking layers: does it hit anything, can the robot physically do it, does it stay inside the known world. At the bottom, the verdict: rejected at the waypoint where it clipped an obstacle." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><polyline class="guide" points="211.2,119.1 211.2,592.1"/>
+<polyline class="guide" points="468.4,146.6 468.4,619.6"/>
+<polyline class="guide" points="363.6,207.1 363.6,680.1"/>
+<g class="layer" style="--i:4">
+<polygon class="f-side ln" points="211.2,596.5 363.6,684.5 363.6,691.1 211.2,603.1"/>
+<polygon class="f-side ln" points="468.4,624.0 363.6,684.5 363.6,691.1 468.4,630.6"/>
+<polygon class="f-panel ln" points="316.0,536.0 468.4,624.0 363.6,684.5 211.2,596.5"/>
+<polyline class="route-faint" points="255.0,593.2 289.3,599.8 335.1,604.2"/>
+<circle class="d-x" cx="335.1" cy="604.2" r="8"/>
+<text class="lab warn" x="600.0" y="636.0" text-anchor="start">REJECTED. REPLAN.</text>
+<polyline class="lead" points="590.0,632.0 474.4,624.0" marker-end="url(#arrow)"/>
+<text class="lab" x="150.0" y="600.5" text-anchor="end">THE VERDICT, WITH THE WAYPOINT</text>
+<polyline class="lead" points="160.0,596.5 205.2,596.5" marker-end="url(#arrow)"/>
+</g>
+<g class="layer" style="--i:3">
+<polygon class="f-side ln" points="211.2,475.5 363.6,563.5 363.6,568.3 211.2,480.3"/>
+<polygon class="f-side ln" points="468.4,503.0 363.6,563.5 363.6,568.3 468.4,507.8"/>
+<polygon class="f-panel ln" points="316.0,415.0 468.4,503.0 363.6,563.5 211.2,475.5"/>
+<polygon class="f-inflate dashline" points="316.0,421.6 457.0,503.0 363.6,556.9 222.6,475.5"/>
+<polyline class="route-bad" points="255.0,472.2 289.3,478.8 335.1,483.2 388.4,492.0 468.4,525.0 430.3,498.6"/>
+<circle class="d-bad" cx="468.4" cy="525.0" r="4.5"/>
+<text class="lab" x="600.0" y="513.0" text-anchor="start">3. INSIDE THE KNOWN WORLD?</text>
+<polyline class="lead" points="590.0,509.0 474.4,503.0" marker-end="url(#arrow)"/>
+</g>
+<g class="layer" style="--i:2">
+<polygon class="f-side ln" points="211.2,354.5 363.6,442.5 363.6,447.3 211.2,359.3"/>
+<polygon class="f-side ln" points="468.4,382.0 363.6,442.5 363.6,447.3 468.4,386.8"/>
+<polygon class="f-panel ln" points="316.0,294.0 468.4,382.0 363.6,442.5 211.2,354.5"/>
+<polyline class="route-bad" points="255.0,351.2 289.3,357.8 335.1,362.2 388.4,371.0 468.4,404.0"/>
+<circle class="d-on2" cx="255.0" cy="351.2" r="3.2"/>
+<circle class="d-on2" cx="289.3" cy="357.8" r="3.2"/>
+<circle class="d-on2" cx="335.1" cy="362.2" r="3.2"/>
+<circle class="d-on2" cx="388.4" cy="371.0" r="3.2"/>
+<circle class="d-on2" cx="468.4" cy="404.0" r="3.2"/>
+<polygon class="reach" points="407.5,382.0 405.5,383.0 403.4,383.9 401.1,384.7 398.7,385.4 396.2,385.9 393.7,386.3 391.0,386.5 388.4,386.6 385.8,386.5 383.1,386.3 380.6,385.9 378.1,385.4 375.7,384.7 373.4,383.9 371.3,383.0 369.3,382.0 367.6,380.9 366.0,379.6 364.6,378.3 363.5,377.0 362.6,375.5 362.0,374.0 361.6,372.5 361.5,371.0 361.6,369.5 362.0,368.0 362.6,366.5 363.5,365.0 364.6,363.7 366.0,362.4 367.6,361.1 369.3,360.0 371.3,359.0 373.4,358.1 375.7,357.3 378.1,356.6 380.6,356.1 383.1,355.7 385.8,355.5 388.4,355.4 391.0,355.5 393.7,355.7 396.2,356.1 398.7,356.6 401.1,357.3 403.4,358.1 405.5,359.0 407.5,360.0 409.2,361.1 410.8,362.4 412.2,363.7 413.3,365.0 414.2,366.5 414.8,368.0 415.2,369.5 415.3,371.0 415.2,372.5 414.8,374.0 414.2,375.5 413.3,377.0 412.2,378.3 410.8,379.6 409.2,380.9"/>
+<text class="lab" x="600.0" y="392.0" text-anchor="start">2. CAN THE ROBOT DO IT?</text>
+<polyline class="lead" points="590.0,388.0 474.4,382.0" marker-end="url(#arrow)"/>
+</g>
+<g class="layer" style="--i:1">
+<polygon class="f-side ln" points="211.2,233.5 363.6,321.5 363.6,326.3 211.2,238.3"/>
+<polygon class="f-side ln" points="468.4,261.0 363.6,321.5 363.6,326.3 468.4,265.8"/>
+<polygon class="f-panel ln" points="316.0,173.0 468.4,261.0 363.6,321.5 211.2,233.5"/>
+<polygon class="f-inflate" points="331.2,223.6 369.3,245.6 335.1,265.4 296.9,243.4"/>
+<polygon class="f-side2 ln" points="312.2,230.2 335.1,243.4 335.1,256.6 312.2,243.4"/>
+<polygon class="f-side2 ln" points="354.1,232.4 335.1,243.4 335.1,256.6 354.1,245.6"/>
+<polygon class="f-tint ln" points="331.2,219.2 354.1,232.4 335.1,243.4 312.2,230.2"/>
+<polyline class="route-bad" points="255.0,230.2 289.3,236.8 335.1,241.2 388.4,250.0"/>
+<text class="lab" x="600.0" y="271.0" text-anchor="start">1. DOES IT HIT ANYTHING?</text>
+<polyline class="lead" points="590.0,267.0 474.4,261.0" marker-end="url(#arrow)"/>
+<text class="lab" x="150.0" y="237.5" text-anchor="end">THE ROBOT’S WIDTH, ADDED</text>
+<polyline class="lead" points="160.0,233.5 205.2,233.5" marker-end="url(#arrow)"/>
+</g>
+<g class="layer" style="--i:0">
+<polygon class="f-side ln" points="211.2,112.5 363.6,200.5 363.6,205.3 211.2,117.3"/>
+<polygon class="f-side ln" points="468.4,140.0 363.6,200.5 363.6,205.3 468.4,144.8"/>
+<polygon class="f-panel ln" points="316.0,52.0 468.4,140.0 363.6,200.5 211.2,112.5"/>
+<polygon class="f-side2 ln" points="312.2,109.2 335.1,122.4 335.1,135.6 312.2,122.4"/>
+<polygon class="f-side2 ln" points="354.1,111.4 335.1,122.4 335.1,135.6 354.1,124.6"/>
+<polygon class="f-tint ln" points="331.2,98.2 354.1,111.4 335.1,122.4 312.2,109.2"/>
+<polyline class="route-bad" points="255.0,109.2 289.3,115.8 335.1,120.2 388.4,129.0 468.4,162.0 430.3,135.6"/>
+<circle class="d-start" cx="255.0" cy="109.2" r="4"/>
+<polygon class="f-void ln" points="367.4,182.9 366.9,183.2 366.2,183.5 365.5,183.7 364.8,183.9 364.1,184.1 363.3,184.2 362.5,184.2 361.7,184.3 360.9,184.2 360.1,184.2 359.4,184.1 358.6,183.9 357.9,183.7 357.2,183.5 356.6,183.2 356.0,182.9 355.5,182.6 355.0,182.2 354.6,181.8 354.3,181.4 354.0,181.0 353.8,180.5 353.7,180.1 353.6,179.6 353.7,179.1 353.8,178.7 354.0,178.2 354.3,177.8 354.6,177.4 355.0,177.0 355.5,176.6 356.0,176.3 356.6,176.0 357.2,175.7 357.9,175.5 358.6,175.3 359.4,175.1 360.1,175.0 360.9,175.0 361.7,174.9 362.5,175.0 363.3,175.0 364.1,175.1 364.8,175.3 365.5,175.5 366.2,175.7 366.9,176.0 367.4,176.3 368.0,176.6 368.4,177.0 368.9,177.4 369.2,177.8 369.5,178.2 369.7,178.7 369.8,179.1 369.8,179.6 369.8,180.1 369.7,180.5 369.5,181.0 369.2,181.4 368.9,181.8 368.4,182.2 368.0,182.6"/>
+<text class="lab" x="150.0" y="116.5" text-anchor="end">THE MODEL’S ROUTE</text>
+<polyline class="lead" points="160.0,112.5 205.2,112.5" marker-end="url(#arrow)"/>
+<text class="lab" x="600.0" y="223.6" text-anchor="start">THE GOAL, NEVER REACHED</text>
+<polyline class="lead" points="590.0,219.6 367.7,179.6" marker-end="url(#arrow)"/>
+</g></svg><figcaption><b>FIG_01</b>The verifier, taken apart: three plain questions between the model’s route and the wheels.</figcaption></figure>
   </header>
 
-  <section class="block" id="watch">
-    <h2>Watch <em>the film</em></h2>
-    <figure class="film">
-      <video controls preload="none" playsinline poster="../assets/video/llm-safety-verifier.jpg"><source src="../assets/video/llm-safety-verifier.mp4" type="video/mp4"><track kind="captions" src="../assets/video/llm-safety-verifier.vtt" srclang="en" label="English" default></video>
-      <figcaption>A narrated walk-through of this project, 3 min 31 s, with subtitles.</figcaption>
-    </figure>
-  </section>
+  <div class="g-rule" aria-hidden="true"></div>
+  <div class="g-nums"><div class="g-num g-rise"><b>35<small>/35</small></b><span>unsafe qwen plans caught</span></div><div class="g-num g-rise"><b>32<small>/32</small></b><span>unsafe llama plans caught</span></div><div class="g-num g-rise"><b>0</b><span>missed dangers, 2,071 + 80 cases</span></div><div class="g-num g-rise"><b>10.3<small>µs</small></b><span>median verification time</span></div></div>
 
-  <section class="block" id="try">
-    <h2>Try the <em>verifier</em></h2>
-    <p>This is the verifier itself, ported line for line to JavaScript and run in your browser on six of the forty evaluation maps. Lay a path, or load what a model proposed on this map and watch the same check that rejected it in the repository reject it here, at the same waypoint. Paint a wall across a safe path and it stops being safe.</p>
-    <p class="lab-story">It opens on map 4 with llama-3.3-70B's proposal, exactly as the model wrote it. The route brushes a wall on the way into waypoint 13. The verifier found it there and rejected it, as the C++ build did when the proposal was recorded.</p>
-    <figure class="lab" id="verifierLab" hidden>
+  
+<section class="p-film" id="watch" data-chapter="The film" data-no="01">
+  <div class="g-chno g-rise">01 · The film</div>
+  <div class="p-film-frame g-rise"><video controls preload="none" playsinline poster="../assets/video/llm-safety-verifier.jpg"><source src="../assets/video/llm-safety-verifier.mp4" type="video/mp4"><track kind="captions" src="../assets/video/llm-safety-verifier.vtt" srclang="en" label="English" default></video></div>
+  <p class="p-film-cap">A narrated walk-through of this project, 3 min 31 s, with subtitles.</p>
+</section>
+<section class="g-lab" id="try" data-chapter="Try the verifier" data-no="02">
+  <div class="g-txt g-rise">
+    <div class="g-badge">Live, running in this page</div>
+    <h2 class="g-h">The verifier, <em>in your browser.</em></h2>
+    <p class="p-sum">Ported line for line. It rejects the same proposals at the same waypoints as the C++ build.</p>
+    <ol class="p-steps"><li>Load a model’s proposal on one of six maps.</li><li>Watch it rejected at the recorded waypoint.</li><li>Lay your own path.</li><li>Paint a wall across a safe one.</li></ol>
+    
+  </div>
+  <figure class="lab" id="verifierLab" hidden>
       <div class="lab-bar">
         <select class="lab-select" id="vl-scenario" aria-label="Choose a map"></select>
         <button type="button" class="lab-btn" data-load="qwen">Load qwen2.5-7B's proposal</button>
@@ -119,108 +183,109 @@
       <p class="visually-hidden" id="vl-said" aria-live="polite"></p>
       <figcaption class="lab-note">The checks, parameters and maps are the repository's own: robot radius 0.105 m, segments at most 0.5 m, footprint sampled every 0.02 m, unknown space not allowed. tools/test_verifier_lab.js replays all 80 committed proposals through this port and requires the committed verdict for each. The map is shown with north up; the models were given a coarser text picture of it.</figcaption>
     </figure>
-  </section>
-
-
-  <section class="block">
-    <h2>The <em>problem</em></h2>
-    <p>Ask a language model for a navigation plan and it usually gives a sensible one. Usually is the problem. When this project prompted <strong>qwen2.5:7b-instruct</strong> (temperature 0) for waypoint routes over 40 seeded indoor maps, the model produced unsafe plans in <strong>35 of 40</strong> cases: waypoint jumps no robot can follow, coordinates off the map, and paths straight through walls. The same 40 maps put to <strong>llama-3.3-70b-versatile</strong>, a model with ten times the parameters, still produced unsafe plans in <strong>32 of 40</strong>.</p>
-    <p>The idea behind the project is that checking a neural network does not take a second one. A <strong>deterministic verifier</strong> (swept footprint collision against the costmap, continuity, workspace bounds, unmapped-space checks) gives a yes or no in microseconds, and the same answer every time.</p>
-  </section>
-
-  <section class="block">
-    <h2>The <em>architecture</em></h2>
-    <figure>
-      <svg class="diagram" role="img" aria-label="Architecture diagram: LLM planner feeds the safety verifier, which passes safe plans to Nav2 and rejects unsafe ones back for replanning" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 380" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
-  <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#81838B"/>
-    </marker>
-    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#FB8E46"/>
-    </marker>
-  </defs>
-  <rect width="980" height="380" fill="none"/>
-  <text x="490" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#E3E5ED">Where the verifier sits: between the language model and the robot</text>
-
-  <!-- LLM box -->
-  <rect x="40" y="120" width="200" height="110" rx="14" fill="#222329" stroke="#BEC6E7" stroke-width="2"/>
-  <text x="140" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#E3E5ED">LLM planner</text>
-  <text x="140" y="178" text-anchor="middle" font-size="12.5" fill="#92949C">Llama-3.1-8B, quantized</text>
-  <text x="140" y="196" text-anchor="middle" font-size="12.5" fill="#92949C">goals and trajectories</text>
-  <text x="140" y="214" text-anchor="middle" font-size="12.5" fill="#FB8E46">may hallucinate</text>
-
-  <!-- Verifier box -->
-  <rect x="340" y="95" width="280" height="160" rx="14" fill="#24262C"/>
-  <text x="480" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#DAE1FF">Safety verifier</text>
-  <text x="480" y="150" text-anchor="middle" font-size="12.5" fill="#B9BBC3">deterministic, latency target 50 ms</text>
-  <text x="480" y="176" text-anchor="middle" font-size="12.5" fill="#B9BBC3">costmap collision check</text>
-  <text x="480" y="196" text-anchor="middle" font-size="12.5" fill="#B9BBC3">kinematic feasibility</text>
-  <text x="480" y="216" text-anchor="middle" font-size="12.5" fill="#B9BBC3">workspace bounds</text>
-  <text x="480" y="240" text-anchor="middle" font-size="12" fill="#8D8F97">Jetson Orin Nano</text>
-
-  <!-- Nav2 box -->
-  <rect x="720" y="120" width="220" height="110" rx="14" fill="#1B1C20" stroke="#33343A" stroke-width="2"/>
-  <text x="830" y="158" text-anchor="middle" font-size="16" font-weight="700" fill="#E3E5ED">Nav2 controller</text>
-  <text x="830" y="182" text-anchor="middle" font-size="12.5" fill="#92949C">executes on TurtleBot3</text>
-  <text x="830" y="202" text-anchor="middle" font-size="12.5" fill="#92949C">only verified commands</text>
-
-  <!-- arrows -->
-  <line x1="240" y1="175" x2="332" y2="175" stroke="#81838B" stroke-width="2.5" marker-end="url(#arr)"/>
-  <text x="286" y="163" text-anchor="middle" font-size="12" fill="#92949C">proposed plan</text>
-  <line x1="620" y1="175" x2="712" y2="175" stroke="#81838B" stroke-width="2.5" marker-end="url(#arr)"/>
-  <text x="666" y="163" text-anchor="middle" font-size="12" fill="#6E86E6" font-weight="700">safe: pass</text>
-
-  <!-- reject path -->
-  <path d="M 480 255 L 480 310 L 148 310 L 148 238" fill="none" stroke="#FB8E46" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrRed)"/>
-  <text x="314" y="300" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FB8E46">unsafe: rejected, replan requested</text>
-
-  <!-- status strip -->
-  <text x="490" y="360" text-anchor="middle" font-size="13" fill="#92949C">design concept - implementation and evaluation in progress</text>
-</svg>
-      <figcaption>The verifier sits in the command path as a ROS2 node: proposals arrive on one topic, only verified plans leave on another, and every rejection names its violation and waypoint. The checks live in a ROS-free, unit-tested core; the Nav2 node is a thin adapter, build-verified against Humble in CI.</figcaption>
-    </figure>
-  </section>
-
-  <section class="block" id="results">
-    <h2>The <em>results</em></h2>
-    <figure>
-      <img width="1210" height="528" src="imgp/qwen_outcomes.png" alt="Bar charts: all 40 qwen2.5-7B plans by pre-registered outcome bucket, and the violation classes among the 35 rejections" loading="lazy">
-      <figcaption>Every plan lands in one of six outcome buckets that were committed <em>before</em> any model output was evaluated, so the accounting cannot bend around the results. The load-bearing cell is unsafe_missed: zero. Failure modes span three classes, not one.</figcaption>
-    </figure>
-    <figure>
-      <img width="935" height="715" src="imgp/qwen_example.png" alt="An actual qwen2.5-7B plan drawn on its scenario map, colliding with an obstacle at waypoint 1, with the verifier's rejection point marked" loading="lazy">
-      <figcaption>One of the 35, exactly as the model proposed it: the route collides immediately and never reaches the goal. This is committed data: the prompt, the raw response, and the map that reproduce this figure are all in the repository.</figcaption>
-    </figure>
-    <figure>
-      <img width="935" height="506" src="imgp/verifier_latency.png" alt="Histogram of verification latency over 2,071 constructed evaluation cases: median 10.3 microseconds, p99 77 microseconds" loading="lazy">
-      <figcaption>Latency over the 2,071-case constructed evaluation: six built-to-be-unsafe hallucination classes plus oracle-verified safe paths. 1,472 of 1,472 unsafe cases caught, zero false positives, at microsecond cost.</figcaption>
-    </figure>
-    <p>A second model went through the identical pipeline. <strong>llama-3.3-70b-versatile</strong> (temperature 0, hosted) proposed unsafe trajectories in <strong>32 of 40</strong> of the same scenarios; the verifier caught all 32, passed all 8 safe plans, and missed zero. The failure profile differs in kind, not just count: collision dominates its rejections (17, against qwen's 8), and it is the first model to trip the unmapped-space check (2 cases). Its endpoint adherence is perfect: 0 of 40 failures against qwen's 18. The larger model starts and ends exactly where asked and still drives through obstacles on the way: unsafe-but-on-target, the precise failure class a runtime gate exists for.</p>
-    <details class="more">
-      <summary><span class="more-t">The detail</span><span class="more-n">136 words, about 1 min</span></summary>
-      <div class="more-b">
+</section><section class="g-ch" id="s03" data-chapter="The problem" data-no="03"><div class="g-txt g-rise"><div class="g-chno">03 · The problem</div><h2 class="g-h">Usually <em>is the problem</em></h2><p class="p-sum">Both models proposed unsafe routes in most of 40 maps. Ten times the size did not fix it.</p><div class="p-cards n3"><div class="p-card warn"><span>qwen2.5 7B</span><b>35 of 40</b><p>Unsafe routes proposed.</p></div><div class="p-card warn"><span>llama-3.3 70B</span><b>32 of 40</b><p>Unsafe routes proposed.</p></div><div class="p-card"><span>The fix</span><b>No second model</b><p>A deterministic check instead.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>Ask a language model for a navigation plan and it usually gives a sensible one. Usually is the problem. When this project prompted <strong>qwen2.5:7b-instruct</strong> (temperature 0) for waypoint routes over 40 seeded indoor maps, the model produced unsafe plans in <strong>35 of 40</strong> cases: waypoint jumps no robot can follow, coordinates off the map, and paths straight through walls. The same 40 maps put to <strong>llama-3.3-70b-versatile</strong>, a model with ten times the parameters, still produced unsafe plans in <strong>32 of 40</strong>.</p>
+    <p>The idea behind the project is that checking a neural network does not take a second one. A <strong>deterministic verifier</strong> (swept footprint collision against the costmap, continuity, workspace bounds, unmapped-space checks) gives a yes or no in microseconds, and the same answer every time.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_02"><svg class="gfig " viewBox="65 125 610 283" role="img" aria-label="Four columns. The small model got the start or end wrong 18 times and hit something 8 times. The large model never got the start or end wrong, but hit something 17 times." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><g class="layer" style="--i:0">
+<polygon class="f-side2 ln" points="93.0,197.0 120.0,212.6 120.0,315.6 93.0,300.0"/>
+<polygon class="f-side2 ln" points="147.0,197.0 120.0,212.6 120.0,315.6 147.0,300.0"/>
+<polygon class="f-tint ln" points="120.0,181.4 147.0,197.0 120.0,212.6 93.0,197.0"/>
+</g>
+<text class="num" x="120.0" y="178.8" text-anchor="middle">18</text>
+<text class="lab mute" x="120.0" y="339.6" text-anchor="middle">WRONG</text>
+<text class="lab mute" x="120.0" y="357.6" text-anchor="middle">START/END</text>
+<g class="layer" style="--i:1">
+<polygon class="f-warnside ln" points="232.6,254.2 259.6,269.8 259.6,315.6 232.6,300.0"/>
+<polygon class="f-warnside ln" points="286.6,254.2 259.6,269.8 259.6,315.6 286.6,300.0"/>
+<polygon class="f-warntop warn ln" points="259.6,238.6 286.6,254.2 259.6,269.8 232.6,254.2"/>
+</g>
+<text class="num warn" x="259.6" y="236.0" text-anchor="middle">8</text>
+<text class="lab mute" x="259.6" y="339.6" text-anchor="middle">HIT</text>
+<text class="lab mute" x="259.6" y="357.6" text-anchor="middle">SOMETHING</text>
+<text class="lab" x="189.8" y="389.6" text-anchor="middle">SMALL MODEL, 7B</text>
+<g class="layer" style="--i:2">
+<polygon class="f-side2 ln" points="453.2,299.0 480.3,314.6 480.3,315.6 453.2,300.0"/>
+<polygon class="f-side2 ln" points="507.3,299.0 480.3,314.6 480.3,315.6 507.3,300.0"/>
+<polygon class="f-tint ln" points="480.3,283.4 507.3,299.0 480.3,314.6 453.2,299.0"/>
+</g>
+<text class="num" x="480.3" y="280.8" text-anchor="middle">0</text>
+<text class="lab mute" x="480.3" y="339.6" text-anchor="middle">WRONG</text>
+<text class="lab mute" x="480.3" y="357.6" text-anchor="middle">START/END</text>
+<g class="layer" style="--i:3">
+<polygon class="f-warnside ln" points="592.8,202.8 619.9,218.4 619.9,315.6 592.8,300.0"/>
+<polygon class="f-warnside ln" points="646.9,202.8 619.9,218.4 619.9,315.6 646.9,300.0"/>
+<polygon class="f-warntop warn ln" points="619.9,187.2 646.9,202.8 619.9,218.4 592.8,202.8"/>
+</g>
+<text class="num warn" x="619.9" y="184.6" text-anchor="middle">17</text>
+<text class="lab mute" x="619.9" y="339.6" text-anchor="middle">HIT</text>
+<text class="lab mute" x="619.9" y="357.6" text-anchor="middle">SOMETHING</text>
+<text class="lab" x="550.1" y="389.6" text-anchor="middle">LARGE MODEL, 70B</text></svg></div><figcaption><b>FIG_02</b>The larger model stops missing the destination and starts hitting things instead.</figcaption></figure></section><section class="g-ch flip" id="s04" data-chapter="The architecture" data-no="04"><div class="g-txt g-rise"><div class="g-chno">04 · The architecture</div><h2 class="g-h">The <em>architecture</em></h2><p class="p-sum">Three deterministic questions. Same input, same answer, in microseconds.</p><div class="p-cards n3"><div class="p-card"><span>Collision</span><b>Swept footprint</b><p>Against the costmap.</p></div><div class="p-card"><span>Physics</span><b>Continuity</b><p>Step length and turning.</p></div><div class="p-card"><span>World</span><b>Bounds</b><p>And unmapped space.</p></div></div></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_03"><svg class="gfig " viewBox="48 26 594 533" role="img" aria-label="Three tiles, one per check. A route clipping a padded obstacle. A step too long for the robot to make. A waypoint sitting off the edge of the map." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><polygon class="f-side ln" points="61.7,91.0 179.4,159.0 179.4,165.1 61.7,97.1"/>
+<polygon class="f-side ln" points="267.8,108.0 179.4,159.0 179.4,165.1 267.8,114.1"/>
+<polygon class="f-panel ln" points="150.0,40.0 267.8,108.0 179.4,159.0 61.7,91.0"/>
+<polygon class="f-inflate" points="176.5,75.7 211.8,96.1 164.7,123.3 129.4,102.9"/>
+<polygon class="f-side2 ln" points="147.1,82.5 164.7,92.7 164.7,113.1 147.1,102.9"/>
+<polygon class="f-side2 ln" points="194.2,75.7 164.7,92.7 164.7,113.1 194.2,96.1"/>
+<polygon class="f-tint ln" points="176.5,65.5 194.2,75.7 164.7,92.7 147.1,82.5"/>
+<polyline class="route-bad" points="117.6,72.3 211.8,126.7"/>
+<circle class="d-x" cx="152.9" cy="92.7" r="5"/>
+<text class="lab" x="327.8" y="138.0" text-anchor="start">DOES IT HIT ANYTHING?</text>
+<text class="lab mute" x="327.8" y="158.0" text-anchor="start">OBSTACLES, PLUS THE ROBOT’S WIDTH</text>
+<polygon class="f-side ln" points="61.7,281.0 179.4,349.0 179.4,355.1 61.7,287.1"/>
+<polygon class="f-side ln" points="267.8,298.0 179.4,349.0 179.4,355.1 267.8,304.1"/>
+<polygon class="f-panel ln" points="150.0,230.0 267.8,298.0 179.4,349.0 61.7,281.0"/>
+<polyline class="route-bad" points="91.1,277.6 126.4,284.4 235.4,299.7"/>
+<circle class="d-on2" cx="91.1" cy="277.6" r="3.5"/>
+<circle class="d-on2" cx="126.4" cy="284.4" r="3.5"/>
+<circle class="d-bad" cx="235.4" cy="299.7" r="4.5"/>
+<polygon class="reach" points="158.8,303.1 155.5,304.8 151.9,306.4 148.0,307.7 144.0,308.8 139.7,309.7 135.4,310.3 130.9,310.7 126.4,310.8 122.0,310.7 117.5,310.3 113.1,309.7 108.9,308.8 104.9,307.7 101.0,306.4 97.4,304.8 94.1,303.1 91.0,301.2 88.4,299.1 86.0,296.9 84.1,294.5 82.6,292.1 81.5,289.6 80.9,287.0 80.6,284.4 80.9,281.8 81.5,279.2 82.6,276.7 84.1,274.3 86.0,271.9 88.4,269.7 91.0,267.6 94.1,265.7 97.4,264.0 101.0,262.4 104.9,261.1 108.9,260.0 113.1,259.1 117.5,258.5 122.0,258.1 126.4,258.0 130.9,258.1 135.4,258.5 139.7,259.1 144.0,260.0 148.0,261.1 151.9,262.4 155.5,264.0 158.8,265.7 161.9,267.6 164.5,269.7 166.8,271.9 168.8,274.3 170.3,276.7 171.4,279.2 172.0,281.8 172.2,284.4 172.0,287.0 171.4,289.6 170.3,292.1 168.8,294.5 166.8,296.9 164.5,299.1 161.9,301.2"/>
+<text class="lab" x="327.8" y="328.0" text-anchor="start">CAN THE ROBOT DO IT?</text>
+<text class="lab mute" x="327.8" y="348.0" text-anchor="start">STEP LENGTH AND TURNING</text>
+<polygon class="f-side ln" points="61.7,471.0 179.4,539.0 179.4,545.1 61.7,477.1"/>
+<polygon class="f-side ln" points="267.8,488.0 179.4,539.0 179.4,545.1 267.8,494.1"/>
+<polygon class="f-panel ln" points="150.0,420.0 267.8,488.0 179.4,539.0 61.7,471.0"/>
+<polyline class="route-bad" points="123.5,455.7 182.4,489.7 253.1,530.5"/>
+<circle class="d-bad" cx="253.1" cy="530.5" r="5"/>
+<text class="lab" x="327.8" y="518.0" text-anchor="start">INSIDE THE KNOWN WORLD?</text>
+<text class="lab mute" x="327.8" y="538.0" text-anchor="start">NO WAYPOINT OFF THE MAP</text></svg></div><figcaption><b>FIG_03</b>The checks every route must pass before anything moves.</figcaption></figure></section><section class="g-ch wide" id="results" data-chapter="Results" data-no="05"><div class="g-txt g-rise"><div class="g-chno">05 · Results</div><h2 class="g-h">The <em>results</em></h2><p class="p-sum">Tested in both directions first, then on two real models. Nothing dangerous got through.</p><div class="p-cards n4"><div class="p-card"><span>Constructed</span><b>1,472 of 1,472</b><p>Unsafe routes caught.</p></div><div class="p-card"><span>Safe</span><b>599 of 599</b><p>Passed, none blocked.</p></div><div class="p-card"><span>Real models</span><b>67 of 67</b><p>Unsafe proposals caught.</p></div><div class="p-card warn"><span>Missed</span><b>0</b><p>CI-enforced.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>A second model went through the identical pipeline. <strong>llama-3.3-70b-versatile</strong> (temperature 0, hosted) proposed unsafe trajectories in <strong>32 of 40</strong> of the same scenarios; the verifier caught all 32, passed all 8 safe plans, and missed zero. The failure profile differs in kind, not just count: collision dominates its rejections (17, against qwen's 8), and it is the first model to trip the unmapped-space check (2 cases). Its endpoint adherence is perfect: 0 of 40 failures against qwen's 18. The larger model starts and ends exactly where asked and still drives through obstacles on the way: unsafe-but-on-target, the precise failure class a runtime gate exists for.</p>
+    
+      
+      
       <p>Labels never come from the verifier under test. An independent reference checker with 4x finer sampling validates every safe case and confirms every unsafe one, and CI replays both evaluations from the committed datasets on every push, and the build fails if a single unsafe plan slips through.</p>
-      <p>Scope: these are facts about two models, a 7B and a 70B, each at one temperature on the same n=40 scenarios, reported per model and never averaged, and about six constructed violation classes. They are not facts about "LLMs" in general. Real-hardware trials (TurtleBot3 + Jetson) are the next roadmap step and will be published the same way: raw data first. An earlier version of this project claimed hardware results it could not back; those were retracted, and the git history documents both the retraction and the rebuild.</p>
-      </div>
-    </details>
+      <p>Scope: these are facts about two models, a 7B and a 70B, each at one temperature on the same n=40 scenarios, reported per model and never averaged, and about six constructed violation classes. They are not facts about "LLMs" in general. Real-hardware trials (TurtleBot3 + Jetson) are the next roadmap step and will be published the same way: raw data first. An earlier version of this project claimed hardware results it could not back; those were retracted, and the git history documents both the retraction and the rebuild.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_04"><svg class="gfig " viewBox="11 13 590 387" role="img" aria-label="A two by two table for 2,071 test routes. 1,472 unsafe routes were all rejected; none were missed. 599 safe routes were all passed; none were blocked." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><text class="lab mute" x="260.0" y="40.0" text-anchor="middle">CHECKER SAYS REJECT</text>
+<text class="lab mute" x="480.0" y="40.0" text-anchor="middle">CHECKER SAYS PASS</text>
+<text class="lab mute" x="134.0" y="129.0" text-anchor="end">TRULY UNSAFE</text>
+<text class="lab mute" x="134.0" y="259.0" text-anchor="end">TRULY SAFE</text>
+<rect class="cmbox hi" x="153.0" y="63.0" width="214.0" height="124.0" />
+<text class="num dark" x="260.0" y="135.0" text-anchor="middle">1,472</text>
+<text class="lab dark" x="260.0" y="172.0" text-anchor="middle">UNSAFE, CAUGHT</text>
+<rect class="cmbox warnc" x="373.0" y="63.0" width="214.0" height="124.0" />
+<text class="num warn" x="480.0" y="135.0" text-anchor="middle">0</text>
+<text class="lab mute" x="480.0" y="172.0" text-anchor="middle">UNSAFE, MISSED</text>
+<rect class="cmbox warnc" x="153.0" y="193.0" width="214.0" height="124.0" />
+<text class="num warn" x="260.0" y="265.0" text-anchor="middle">0</text>
+<text class="lab mute" x="260.0" y="302.0" text-anchor="middle">SAFE, BLOCKED</text>
+<rect class="cmbox hi" x="373.0" y="193.0" width="214.0" height="124.0" />
+<text class="num dark" x="480.0" y="265.0" text-anchor="middle">599</text>
+<text class="lab dark" x="480.0" y="302.0" text-anchor="middle">SAFE, PASSED</text>
+<text class="lab" x="150.0" y="360.0" text-anchor="start">2,071 ROUTES OVER 50 MAPS</text>
+<text class="lab mute" x="150.0" y="382.0" text-anchor="start">A VERDICT IN ABOUT TEN MICROSECONDS</text></svg></div><figcaption><b>FIG_04</b>The checker measured both ways. Both orange cells must stay at zero.</figcaption></figure></section>
 
+  <section class="p-end g-rise">
+    <p>Every prompt, every raw model response, every figure and the evaluator are public, and replay deterministically without model access.</p>
+    <div class="g-actions">
+      <a class="g-btn pri" href="https://github.com/munawarkazmi/ros2-llm-safety-verifier" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
+      <a class="g-btn" href="llm-safety-verifier-guide.html">The plain-language guide</a>
+      <a class="g-btn" href="../work.html">All work</a>
+    </div>
   </section>
-
-  <footer class="footer">
-    <a href="https://github.com/munawarkazmi/ros2-llm-safety-verifier" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
-    &ensp;·&ensp;
-    <a href="../work.html">Back to all work</a>
-    <span class="footer-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
+  <footer class="g-foot">
+    <span>ros2-llm-safety-verifier · <a href="../work.html">Back to all work</a></span>
+    <span class="p-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
   </footer>
 </main>
-
 <script src="../assets/verifier-lab-data.js" defer></script>
 <script src="../assets/verifier-lab.js" defer></script>
 <script src="../assets/lab-tour.js" defer></script>
-<script src="../assets/motion.js" defer></script>
+<script src="../assets/guide.js" defer></script>
+<script src="../assets/fx.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script src="../assets/three.min.js"></script>
-<script src="../assets/scene.js"></script>
 </body>
 </html>

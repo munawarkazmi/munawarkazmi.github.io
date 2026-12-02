@@ -21,12 +21,15 @@
 <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png">
-<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/source-serif-4-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-500-latin.woff2" crossorigin>
 <script>document.documentElement.setAttribute("data-theme","dark")</script>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="project.css">
 <link rel="stylesheet" href="../assets/premium.css">
+<link rel="stylesheet" href="../assets/guide.css">
+<link rel="stylesheet" href="../assets/project-page.css">
+<link rel="stylesheet" href="../assets/fx.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,46 +54,577 @@
 </script>
 </head>
 <body>
-
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><a class="keep" href="../files/Kazmi_Resume.pdf">Resume</a><a class="keep" href="../files/Kazmi_CV.pdf">CV</a></div></div></header>
+<main class="g p-page" id="main-content">
+  <div class="g-bar" aria-hidden="true"><b>BOUNDS</b><span class="t">legibility-bounds</span><a class="hide-s" href="#try">Try it</a><a class="hide-s" href="https://github.com/munawarkazmi/legibility-bounds" target="_blank" rel="noopener">GitHub</a><i></i></div>
 
-<main class="wrap" id="main-content">
-  <header class="hero">
-    <div class="live3"><canvas id="scene3" data-scene="research" role="img" aria-label="Several candidate paths curving round a wall to one of two goals."></canvas></div>
-    <div class="eyebrow">Human-Robot Interaction · Certified Bounds · Computational Geometry</div>
-    <p class="fact-line"><span>Sole author</span><span>Aug 2026</span><span>submitted to IEEE RA-L, preprint on Zenodo</span></p>
-    <h1>Proving what <em>no robot could</em> achieve</h1>
-    <p class="lede">Your planner scores 0.58 in a test room. Is the room hard, or did your planner do badly in it? Nobody could tell, because searching only ever proves that something exists, never that nothing better does. This proves the other half: a level no trajectory can reach, whatever anyone tries next.</p>
-    <div class="cta-row">
-      <a class="btn-primary" href="#watch">Watch the film, 2 min</a>
-      <a class="btn-secondary" href="#try">Try it here</a>
-      <a class="btn-secondary" href="https://github.com/munawarkazmi/legibility-bounds" target="_blank" rel="noopener">View on GitHub</a>
+  <header class="g-mast p-mast" id="top-project">
+    <div>
+      <div class="g-kicker"><span>Project</span><span>Certified bounds on legible motion</span></div>
+      <h1>Proving what <em>no robot could</em> achieve</h1>
+      <p class="p-lede">Searching proves a trajectory exists. This proves the other half: a level no trajectory can reach.</p>
+      <div class="g-actions p-ctas"><a class="g-btn pri" href="#watch">Watch the film, 2 min</a><a class="g-btn" href="#try">Try it here</a><a class="g-btn" href="https://github.com/munawarkazmi/legibility-bounds" target="_blank" rel="noopener">View on GitHub</a></div>
+      <p class="p-sub"><a href="legibility-bounds-guide.html">Read the plain-language guide</a><a href="#results">Jump to results</a></p>
+      <p class="p-facts"><span>Sole author</span><span>Aug 2026</span><span>Submitted to IEEE RA-L, preprint on Zenodo</span></p>
     </div>
-    <div class="hero-links">
-      <a href="legibility-bounds-guide.html">Read the plain-language guide</a>
-      <a href="#results">Jump to results</a>
-    </div>
-    <div class="metric-row">
-      <div class="metric"><div class="metric-num">32/32</div><div class="metric-label">certified intervals holding across every world and budget pair, zero violations</div></div>
-      <div class="metric"><div class="metric-num">0.0064</div><div class="metric-label">narrowest gap anywhere between what exists and what is impossible</div></div>
-      <div class="metric"><div class="metric-num">13/32</div><div class="metric-label">cases where the constructed trajectory beats the vendored local search, by up to 0.1485</div></div>
-    </div>
+    <figure class="g-mast-fig g-fig" style="position:relative;top:0"><svg class="gfig tall" viewBox="-112 26 953 382" role="img" aria-label="A room seen from above at an angle. The floor is shaded by how strongly a watcher would believe the robot is heading for goal A. A dashed lens marks everywhere the robot could be halfway through its journey. A solid route swings wide early towards goal A." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><g class="layer" style="--i:0">
+<polygon class="f-side ln" points="57.5,180.0 403.9,380.0 403.9,392.0 57.5,192.0"/>
+<polygon class="f-side ln" points="646.4,240.0 403.9,380.0 403.9,392.0 646.4,252.0"/>
+<polygon class="f-panel ln" points="300.0,40.0 646.4,240.0 403.9,380.0 57.5,180.0"/>
+<polygon points="300.0,40.0 308.7,45.0 300.0,50.0 291.3,45.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="291.3,45.0 300.0,50.0 291.3,55.0 282.7,50.0" style="fill:rgba(111,135,255,0.46)"/>
+<polygon points="282.7,50.0 291.3,55.0 282.7,60.0 274.0,55.0" style="fill:rgba(111,135,255,0.43)"/>
+<polygon points="274.0,55.0 282.7,60.0 274.0,65.0 265.4,60.0" style="fill:rgba(111,135,255,0.40)"/>
+<polygon points="265.4,60.0 274.0,65.0 265.4,70.0 256.7,65.0" style="fill:rgba(111,135,255,0.37)"/>
+<polygon points="256.7,65.0 265.4,70.0 256.7,75.0 248.0,70.0" style="fill:rgba(111,135,255,0.35)"/>
+<polygon points="248.0,70.0 256.7,75.0 248.0,80.0 239.4,75.0" style="fill:rgba(111,135,255,0.31)"/>
+<polygon points="239.4,75.0 248.0,80.0 239.4,85.0 230.7,80.0" style="fill:rgba(111,135,255,0.28)"/>
+<polygon points="230.7,80.0 239.4,85.0 230.7,90.0 222.1,85.0" style="fill:rgba(111,135,255,0.25)"/>
+<polygon points="222.1,85.0 230.7,90.0 222.1,95.0 213.4,90.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="213.4,90.0 222.1,95.0 213.4,100.0 204.7,95.0" style="fill:rgba(111,135,255,0.18)"/>
+<polygon points="204.7,95.0 213.4,100.0 204.7,105.0 196.1,100.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="196.1,100.0 204.7,105.0 196.1,110.0 187.4,105.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="308.7,45.0 317.3,50.0 308.7,55.0 300.0,50.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="300.0,50.0 308.7,55.0 300.0,60.0 291.3,55.0" style="fill:rgba(111,135,255,0.46)"/>
+<polygon points="291.3,55.0 300.0,60.0 291.3,65.0 282.7,60.0" style="fill:rgba(111,135,255,0.44)"/>
+<polygon points="282.7,60.0 291.3,65.0 282.7,70.0 274.0,65.0" style="fill:rgba(111,135,255,0.41)"/>
+<polygon points="274.0,65.0 282.7,70.0 274.0,75.0 265.4,70.0" style="fill:rgba(111,135,255,0.38)"/>
+<polygon points="265.4,70.0 274.0,75.0 265.4,80.0 256.7,75.0" style="fill:rgba(111,135,255,0.35)"/>
+<polygon points="256.7,75.0 265.4,80.0 256.7,85.0 248.0,80.0" style="fill:rgba(111,135,255,0.32)"/>
+<polygon points="248.0,80.0 256.7,85.0 248.0,90.0 239.4,85.0" style="fill:rgba(111,135,255,0.29)"/>
+<polygon points="239.4,85.0 248.0,90.0 239.4,95.0 230.7,90.0" style="fill:rgba(111,135,255,0.25)"/>
+<polygon points="230.7,90.0 239.4,95.0 230.7,100.0 222.1,95.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="222.1,95.0 230.7,100.0 222.1,105.0 213.4,100.0" style="fill:rgba(111,135,255,0.18)"/>
+<polygon points="213.4,100.0 222.1,105.0 213.4,110.0 204.7,105.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="204.7,105.0 213.4,110.0 204.7,115.0 196.1,110.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="317.3,50.0 326.0,55.0 317.3,60.0 308.7,55.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="308.7,55.0 317.3,60.0 308.7,65.0 300.0,60.0" style="fill:rgba(111,135,255,0.47)"/>
+<polygon points="300.0,60.0 308.7,65.0 300.0,70.0 291.3,65.0" style="fill:rgba(111,135,255,0.44)"/>
+<polygon points="291.3,65.0 300.0,70.0 291.3,75.0 282.7,70.0" style="fill:rgba(111,135,255,0.42)"/>
+<polygon points="282.7,70.0 291.3,75.0 282.7,80.0 274.0,75.0" style="fill:rgba(111,135,255,0.39)"/>
+<polygon points="274.0,75.0 282.7,80.0 274.0,85.0 265.4,80.0" style="fill:rgba(111,135,255,0.36)"/>
+<polygon points="265.4,80.0 274.0,85.0 265.4,90.0 256.7,85.0" style="fill:rgba(111,135,255,0.32)"/>
+<polygon points="256.7,85.0 265.4,90.0 256.7,95.0 248.0,90.0" style="fill:rgba(111,135,255,0.29)"/>
+<polygon points="248.0,90.0 256.7,95.0 248.0,100.0 239.4,95.0" style="fill:rgba(111,135,255,0.26)"/>
+<polygon points="239.4,95.0 248.0,100.0 239.4,105.0 230.7,100.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="230.7,100.0 239.4,105.0 230.7,110.0 222.1,105.0" style="fill:rgba(111,135,255,0.18)"/>
+<polygon points="222.1,105.0 230.7,110.0 222.1,115.0 213.4,110.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="213.4,110.0 222.1,115.0 213.4,120.0 204.7,115.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="326.0,55.0 334.6,60.0 326.0,65.0 317.3,60.0" style="fill:rgba(111,135,255,0.50)"/>
+<polygon points="317.3,60.0 326.0,65.0 317.3,70.0 308.7,65.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="308.7,65.0 317.3,70.0 308.7,75.0 300.0,70.0" style="fill:rgba(111,135,255,0.45)"/>
+<polygon points="300.0,70.0 308.7,75.0 300.0,80.0 291.3,75.0" style="fill:rgba(111,135,255,0.42)"/>
+<polygon points="291.3,75.0 300.0,80.0 291.3,85.0 282.7,80.0" style="fill:rgba(111,135,255,0.39)"/>
+<polygon points="282.7,80.0 291.3,85.0 282.7,90.0 274.0,85.0" style="fill:rgba(111,135,255,0.36)"/>
+<polygon points="274.0,85.0 282.7,90.0 274.0,95.0 265.4,90.0" style="fill:rgba(111,135,255,0.33)"/>
+<polygon points="265.4,90.0 274.0,95.0 265.4,100.0 256.7,95.0" style="fill:rgba(111,135,255,0.29)"/>
+<polygon points="256.7,95.0 265.4,100.0 256.7,105.0 248.0,100.0" style="fill:rgba(111,135,255,0.26)"/>
+<polygon points="248.0,100.0 256.7,105.0 248.0,110.0 239.4,105.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="239.4,105.0 248.0,110.0 239.4,115.0 230.7,110.0" style="fill:rgba(111,135,255,0.19)"/>
+<polygon points="230.7,110.0 239.4,115.0 230.7,120.0 222.1,115.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="222.1,115.0 230.7,120.0 222.1,125.0 213.4,120.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="334.6,60.0 343.3,65.0 334.6,70.0 326.0,65.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="326.0,65.0 334.6,70.0 326.0,75.0 317.3,70.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="317.3,70.0 326.0,75.0 317.3,80.0 308.7,75.0" style="fill:rgba(111,135,255,0.46)"/>
+<polygon points="308.7,75.0 317.3,80.0 308.7,85.0 300.0,80.0" style="fill:rgba(111,135,255,0.43)"/>
+<polygon points="300.0,80.0 308.7,85.0 300.0,90.0 291.3,85.0" style="fill:rgba(111,135,255,0.40)"/>
+<polygon points="291.3,85.0 300.0,90.0 291.3,95.0 282.7,90.0" style="fill:rgba(111,135,255,0.37)"/>
+<polygon points="282.7,90.0 291.3,95.0 282.7,100.0 274.0,95.0" style="fill:rgba(111,135,255,0.33)"/>
+<polygon points="274.0,95.0 282.7,100.0 274.0,105.0 265.4,100.0" style="fill:rgba(111,135,255,0.30)"/>
+<polygon points="265.4,100.0 274.0,105.0 265.4,110.0 256.7,105.0" style="fill:rgba(111,135,255,0.26)"/>
+<polygon points="256.7,105.0 265.4,110.0 256.7,115.0 248.0,110.0" style="fill:rgba(111,135,255,0.23)"/>
+<polygon points="248.0,110.0 256.7,115.0 248.0,120.0 239.4,115.0" style="fill:rgba(111,135,255,0.19)"/>
+<polygon points="239.4,115.0 248.0,120.0 239.4,125.0 230.7,120.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="230.7,120.0 239.4,125.0 230.7,130.0 222.1,125.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="343.3,65.0 352.0,70.0 343.3,75.0 334.6,70.0" style="fill:rgba(111,135,255,0.52)"/>
+<polygon points="334.6,70.0 343.3,75.0 334.6,80.0 326.0,75.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="326.0,75.0 334.6,80.0 326.0,85.0 317.3,80.0" style="fill:rgba(111,135,255,0.47)"/>
+<polygon points="317.3,80.0 326.0,85.0 317.3,90.0 308.7,85.0" style="fill:rgba(111,135,255,0.44)"/>
+<polygon points="308.7,85.0 317.3,90.0 308.7,95.0 300.0,90.0" style="fill:rgba(111,135,255,0.41)"/>
+<polygon points="300.0,90.0 308.7,95.0 300.0,100.0 291.3,95.0" style="fill:rgba(111,135,255,0.37)"/>
+<polygon points="291.3,95.0 300.0,100.0 291.3,105.0 282.7,100.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="282.7,100.0 291.3,105.0 282.7,110.0 274.0,105.0" style="fill:rgba(111,135,255,0.30)"/>
+<polygon points="274.0,105.0 282.7,110.0 274.0,115.0 265.4,110.0" style="fill:rgba(111,135,255,0.27)"/>
+<polygon points="265.4,110.0 274.0,115.0 265.4,120.0 256.7,115.0" style="fill:rgba(111,135,255,0.23)"/>
+<polygon points="256.7,115.0 265.4,120.0 256.7,125.0 248.0,120.0" style="fill:rgba(111,135,255,0.19)"/>
+<polygon points="248.0,120.0 256.7,125.0 248.0,130.0 239.4,125.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="239.4,125.0 248.0,130.0 239.4,135.0 230.7,130.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="352.0,70.0 360.6,75.0 352.0,80.0 343.3,75.0" style="fill:rgba(111,135,255,0.52)"/>
+<polygon points="343.3,75.0 352.0,80.0 343.3,85.0 334.6,80.0" style="fill:rgba(111,135,255,0.50)"/>
+<polygon points="334.6,80.0 343.3,85.0 334.6,90.0 326.0,85.0" style="fill:rgba(111,135,255,0.47)"/>
+<polygon points="326.0,85.0 334.6,90.0 326.0,95.0 317.3,90.0" style="fill:rgba(111,135,255,0.44)"/>
+<polygon points="317.3,90.0 326.0,95.0 317.3,100.0 308.7,95.0" style="fill:rgba(111,135,255,0.41)"/>
+<polygon points="308.7,95.0 317.3,100.0 308.7,105.0 300.0,100.0" style="fill:rgba(111,135,255,0.38)"/>
+<polygon points="300.0,100.0 308.7,105.0 300.0,110.0 291.3,105.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="291.3,105.0 300.0,110.0 291.3,115.0 282.7,110.0" style="fill:rgba(111,135,255,0.31)"/>
+<polygon points="282.7,110.0 291.3,115.0 282.7,120.0 274.0,115.0" style="fill:rgba(111,135,255,0.27)"/>
+<polygon points="274.0,115.0 282.7,120.0 274.0,125.0 265.4,120.0" style="fill:rgba(111,135,255,0.23)"/>
+<polygon points="265.4,120.0 274.0,125.0 265.4,130.0 256.7,125.0" style="fill:rgba(111,135,255,0.19)"/>
+<polygon points="256.7,125.0 265.4,130.0 256.7,135.0 248.0,130.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="248.0,130.0 256.7,135.0 248.0,140.0 239.4,135.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="360.6,75.0 369.3,80.0 360.6,85.0 352.0,80.0" style="fill:rgba(111,135,255,0.53)"/>
+<polygon points="352.0,80.0 360.6,85.0 352.0,90.0 343.3,85.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="343.3,85.0 352.0,90.0 343.3,95.0 334.6,90.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="334.6,90.0 343.3,95.0 334.6,100.0 326.0,95.0" style="fill:rgba(111,135,255,0.45)"/>
+<polygon points="326.0,95.0 334.6,100.0 326.0,105.0 317.3,100.0" style="fill:rgba(111,135,255,0.42)"/>
+<polygon points="317.3,100.0 326.0,105.0 317.3,110.0 308.7,105.0" style="fill:rgba(111,135,255,0.39)"/>
+<polygon points="308.7,105.0 317.3,110.0 308.7,115.0 300.0,110.0" style="fill:rgba(111,135,255,0.35)"/>
+<polygon points="300.0,110.0 308.7,115.0 300.0,120.0 291.3,115.0" style="fill:rgba(111,135,255,0.31)"/>
+<polygon points="291.3,115.0 300.0,120.0 291.3,125.0 282.7,120.0" style="fill:rgba(111,135,255,0.27)"/>
+<polygon points="282.7,120.0 291.3,125.0 282.7,130.0 274.0,125.0" style="fill:rgba(111,135,255,0.23)"/>
+<polygon points="274.0,125.0 282.7,130.0 274.0,135.0 265.4,130.0" style="fill:rgba(111,135,255,0.19)"/>
+<polygon points="265.4,130.0 274.0,135.0 265.4,140.0 256.7,135.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="256.7,135.0 265.4,140.0 256.7,145.0 248.0,140.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="369.3,80.0 377.9,85.0 369.3,90.0 360.6,85.0" style="fill:rgba(111,135,255,0.54)"/>
+<polygon points="360.6,85.0 369.3,90.0 360.6,95.0 352.0,90.0" style="fill:rgba(111,135,255,0.52)"/>
+<polygon points="352.0,90.0 360.6,95.0 352.0,100.0 343.3,95.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="343.3,95.0 352.0,100.0 343.3,105.0 334.6,100.0" style="fill:rgba(111,135,255,0.46)"/>
+<polygon points="334.6,100.0 343.3,105.0 334.6,110.0 326.0,105.0" style="fill:rgba(111,135,255,0.43)"/>
+<polygon points="326.0,105.0 334.6,110.0 326.0,115.0 317.3,110.0" style="fill:rgba(111,135,255,0.39)"/>
+<polygon points="317.3,110.0 326.0,115.0 317.3,120.0 308.7,115.0" style="fill:rgba(111,135,255,0.36)"/>
+<polygon points="308.7,115.0 317.3,120.0 308.7,125.0 300.0,120.0" style="fill:rgba(111,135,255,0.32)"/>
+<polygon points="300.0,120.0 308.7,125.0 300.0,130.0 291.3,125.0" style="fill:rgba(111,135,255,0.28)"/>
+<polygon points="291.3,125.0 300.0,130.0 291.3,135.0 282.7,130.0" style="fill:rgba(111,135,255,0.24)"/>
+<polygon points="282.7,130.0 291.3,135.0 282.7,140.0 274.0,135.0" style="fill:rgba(111,135,255,0.20)"/>
+<polygon points="274.0,135.0 282.7,140.0 274.0,145.0 265.4,140.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="265.4,140.0 274.0,145.0 265.4,150.0 256.7,145.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="377.9,85.0 386.6,90.0 377.9,95.0 369.3,90.0" style="fill:rgba(111,135,255,0.55)"/>
+<polygon points="369.3,90.0 377.9,95.0 369.3,100.0 360.6,95.0" style="fill:rgba(111,135,255,0.53)"/>
+<polygon points="360.6,95.0 369.3,100.0 360.6,105.0 352.0,100.0" style="fill:rgba(111,135,255,0.50)"/>
+<polygon points="352.0,100.0 360.6,105.0 352.0,110.0 343.3,105.0" style="fill:rgba(111,135,255,0.47)"/>
+<polygon points="343.3,105.0 352.0,110.0 343.3,115.0 334.6,110.0" style="fill:rgba(111,135,255,0.44)"/>
+<polygon points="334.6,110.0 343.3,115.0 334.6,120.0 326.0,115.0" style="fill:rgba(111,135,255,0.40)"/>
+<polygon points="326.0,115.0 334.6,120.0 326.0,125.0 317.3,120.0" style="fill:rgba(111,135,255,0.36)"/>
+<polygon points="317.3,120.0 326.0,125.0 317.3,130.0 308.7,125.0" style="fill:rgba(111,135,255,0.32)"/>
+<polygon points="308.7,125.0 317.3,130.0 308.7,135.0 300.0,130.0" style="fill:rgba(111,135,255,0.28)"/>
+<polygon points="300.0,130.0 308.7,135.0 300.0,140.0 291.3,135.0" style="fill:rgba(111,135,255,0.24)"/>
+<polygon points="291.3,135.0 300.0,140.0 291.3,145.0 282.7,140.0" style="fill:rgba(111,135,255,0.20)"/>
+<polygon points="282.7,140.0 291.3,145.0 282.7,150.0 274.0,145.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="274.0,145.0 282.7,150.0 274.0,155.0 265.4,150.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="386.6,90.0 395.3,95.0 386.6,100.0 377.9,95.0" style="fill:rgba(111,135,255,0.56)"/>
+<polygon points="377.9,95.0 386.6,100.0 377.9,105.0 369.3,100.0" style="fill:rgba(111,135,255,0.53)"/>
+<polygon points="369.3,100.0 377.9,105.0 369.3,110.0 360.6,105.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="360.6,105.0 369.3,110.0 360.6,115.0 352.0,110.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="352.0,110.0 360.6,115.0 352.0,120.0 343.3,115.0" style="fill:rgba(111,135,255,0.44)"/>
+<polygon points="343.3,115.0 352.0,120.0 343.3,125.0 334.6,120.0" style="fill:rgba(111,135,255,0.41)"/>
+<polygon points="334.6,120.0 343.3,125.0 334.6,130.0 326.0,125.0" style="fill:rgba(111,135,255,0.37)"/>
+<polygon points="326.0,125.0 334.6,130.0 326.0,135.0 317.3,130.0" style="fill:rgba(111,135,255,0.33)"/>
+<polygon points="317.3,130.0 326.0,135.0 317.3,140.0 308.7,135.0" style="fill:rgba(111,135,255,0.29)"/>
+<polygon points="308.7,135.0 317.3,140.0 308.7,145.0 300.0,140.0" style="fill:rgba(111,135,255,0.24)"/>
+<polygon points="300.0,140.0 308.7,145.0 300.0,150.0 291.3,145.0" style="fill:rgba(111,135,255,0.20)"/>
+<polygon points="291.3,145.0 300.0,150.0 291.3,155.0 282.7,150.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="282.7,150.0 291.3,155.0 282.7,160.0 274.0,155.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="395.3,95.0 403.9,100.0 395.3,105.0 386.6,100.0" style="fill:rgba(111,135,255,0.57)"/>
+<polygon points="386.6,100.0 395.3,105.0 386.6,110.0 377.9,105.0" style="fill:rgba(111,135,255,0.54)"/>
+<polygon points="377.9,105.0 386.6,110.0 377.9,115.0 369.3,110.0" style="fill:rgba(111,135,255,0.52)"/>
+<polygon points="369.3,110.0 377.9,115.0 369.3,120.0 360.6,115.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="360.6,115.0 369.3,120.0 360.6,125.0 352.0,120.0" style="fill:rgba(111,135,255,0.45)"/>
+<polygon points="352.0,120.0 360.6,125.0 352.0,130.0 343.3,125.0" style="fill:rgba(111,135,255,0.42)"/>
+<polygon points="343.3,125.0 352.0,130.0 343.3,135.0 334.6,130.0" style="fill:rgba(111,135,255,0.38)"/>
+<polygon points="334.6,130.0 343.3,135.0 334.6,140.0 326.0,135.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="326.0,135.0 334.6,140.0 326.0,145.0 317.3,140.0" style="fill:rgba(111,135,255,0.29)"/>
+<polygon points="317.3,140.0 326.0,145.0 317.3,150.0 308.7,145.0" style="fill:rgba(111,135,255,0.25)"/>
+<polygon points="308.7,145.0 317.3,150.0 308.7,155.0 300.0,150.0" style="fill:rgba(111,135,255,0.20)"/>
+<polygon points="300.0,150.0 308.7,155.0 300.0,160.0 291.3,155.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="291.3,155.0 300.0,160.0 291.3,165.0 282.7,160.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="403.9,100.0 412.6,105.0 403.9,110.0 395.3,105.0" style="fill:rgba(111,135,255,0.58)"/>
+<polygon points="395.3,105.0 403.9,110.0 395.3,115.0 386.6,110.0" style="fill:rgba(111,135,255,0.55)"/>
+<polygon points="386.6,110.0 395.3,115.0 386.6,120.0 377.9,115.0" style="fill:rgba(111,135,255,0.53)"/>
+<polygon points="377.9,115.0 386.6,120.0 377.9,125.0 369.3,120.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="369.3,120.0 377.9,125.0 369.3,130.0 360.6,125.0" style="fill:rgba(111,135,255,0.46)"/>
+<polygon points="360.6,125.0 369.3,130.0 360.6,135.0 352.0,130.0" style="fill:rgba(111,135,255,0.42)"/>
+<polygon points="352.0,130.0 360.6,135.0 352.0,140.0 343.3,135.0" style="fill:rgba(111,135,255,0.38)"/>
+<polygon points="343.3,135.0 352.0,140.0 343.3,145.0 334.6,140.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="334.6,140.0 343.3,145.0 334.6,150.0 326.0,145.0" style="fill:rgba(111,135,255,0.30)"/>
+<polygon points="326.0,145.0 334.6,150.0 326.0,155.0 317.3,150.0" style="fill:rgba(111,135,255,0.25)"/>
+<polygon points="317.3,150.0 326.0,155.0 317.3,160.0 308.7,155.0" style="fill:rgba(111,135,255,0.20)"/>
+<polygon points="308.7,155.0 317.3,160.0 308.7,165.0 300.0,160.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="300.0,160.0 308.7,165.0 300.0,170.0 291.3,165.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="412.6,105.0 421.2,110.0 412.6,115.0 403.9,110.0" style="fill:rgba(111,135,255,0.59)"/>
+<polygon points="403.9,110.0 412.6,115.0 403.9,120.0 395.3,115.0" style="fill:rgba(111,135,255,0.56)"/>
+<polygon points="395.3,115.0 403.9,120.0 395.3,125.0 386.6,120.0" style="fill:rgba(111,135,255,0.54)"/>
+<polygon points="386.6,120.0 395.3,125.0 386.6,130.0 377.9,125.0" style="fill:rgba(111,135,255,0.50)"/>
+<polygon points="377.9,125.0 386.6,130.0 377.9,135.0 369.3,130.0" style="fill:rgba(111,135,255,0.47)"/>
+<polygon points="369.3,130.0 377.9,135.0 369.3,140.0 360.6,135.0" style="fill:rgba(111,135,255,0.43)"/>
+<polygon points="360.6,135.0 369.3,140.0 360.6,145.0 352.0,140.0" style="fill:rgba(111,135,255,0.39)"/>
+<polygon points="352.0,140.0 360.6,145.0 352.0,150.0 343.3,145.0" style="fill:rgba(111,135,255,0.35)"/>
+<polygon points="343.3,145.0 352.0,150.0 343.3,155.0 334.6,150.0" style="fill:rgba(111,135,255,0.30)"/>
+<polygon points="334.6,150.0 343.3,155.0 334.6,160.0 326.0,155.0" style="fill:rgba(111,135,255,0.25)"/>
+<polygon points="326.0,155.0 334.6,160.0 326.0,165.0 317.3,160.0" style="fill:rgba(111,135,255,0.21)"/>
+<polygon points="317.3,160.0 326.0,165.0 317.3,170.0 308.7,165.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="308.7,165.0 317.3,170.0 308.7,175.0 300.0,170.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="421.2,110.0 429.9,115.0 421.2,120.0 412.6,115.0" style="fill:rgba(111,135,255,0.60)"/>
+<polygon points="412.6,115.0 421.2,120.0 412.6,125.0 403.9,120.0" style="fill:rgba(111,135,255,0.57)"/>
+<polygon points="403.9,120.0 412.6,125.0 403.9,130.0 395.3,125.0" style="fill:rgba(111,135,255,0.55)"/>
+<polygon points="395.3,125.0 403.9,130.0 395.3,135.0 386.6,130.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="386.6,130.0 395.3,135.0 386.6,140.0 377.9,135.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="377.9,135.0 386.6,140.0 377.9,145.0 369.3,140.0" style="fill:rgba(111,135,255,0.44)"/>
+<polygon points="369.3,140.0 377.9,145.0 369.3,150.0 360.6,145.0" style="fill:rgba(111,135,255,0.40)"/>
+<polygon points="360.6,145.0 369.3,150.0 360.6,155.0 352.0,150.0" style="fill:rgba(111,135,255,0.36)"/>
+<polygon points="352.0,150.0 360.6,155.0 352.0,160.0 343.3,155.0" style="fill:rgba(111,135,255,0.31)"/>
+<polygon points="343.3,155.0 352.0,160.0 343.3,165.0 334.6,160.0" style="fill:rgba(111,135,255,0.26)"/>
+<polygon points="334.6,160.0 343.3,165.0 334.6,170.0 326.0,165.0" style="fill:rgba(111,135,255,0.21)"/>
+<polygon points="326.0,165.0 334.6,170.0 326.0,175.0 317.3,170.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="317.3,170.0 326.0,175.0 317.3,180.0 308.7,175.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="429.9,115.0 438.6,120.0 429.9,125.0 421.2,120.0" style="fill:rgba(111,135,255,0.61)"/>
+<polygon points="421.2,120.0 429.9,125.0 421.2,130.0 412.6,125.0" style="fill:rgba(111,135,255,0.58)"/>
+<polygon points="412.6,125.0 421.2,130.0 412.6,135.0 403.9,130.0" style="fill:rgba(111,135,255,0.56)"/>
+<polygon points="403.9,130.0 412.6,135.0 403.9,140.0 395.3,135.0" style="fill:rgba(111,135,255,0.52)"/>
+<polygon points="395.3,135.0 403.9,140.0 395.3,145.0 386.6,140.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="386.6,140.0 395.3,145.0 386.6,150.0 377.9,145.0" style="fill:rgba(111,135,255,0.45)"/>
+<polygon points="377.9,145.0 386.6,150.0 377.9,155.0 369.3,150.0" style="fill:rgba(111,135,255,0.41)"/>
+<polygon points="369.3,150.0 377.9,155.0 369.3,160.0 360.6,155.0" style="fill:rgba(111,135,255,0.36)"/>
+<polygon points="360.6,155.0 369.3,160.0 360.6,165.0 352.0,160.0" style="fill:rgba(111,135,255,0.31)"/>
+<polygon points="352.0,160.0 360.6,165.0 352.0,170.0 343.3,165.0" style="fill:rgba(111,135,255,0.26)"/>
+<polygon points="343.3,165.0 352.0,170.0 343.3,175.0 334.6,170.0" style="fill:rgba(111,135,255,0.21)"/>
+<polygon points="334.6,170.0 343.3,175.0 334.6,180.0 326.0,175.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="326.0,175.0 334.6,180.0 326.0,185.0 317.3,180.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="438.6,120.0 447.2,125.0 438.6,130.0 429.9,125.0" style="fill:rgba(111,135,255,0.62)"/>
+<polygon points="429.9,125.0 438.6,130.0 429.9,135.0 421.2,130.0" style="fill:rgba(111,135,255,0.59)"/>
+<polygon points="421.2,130.0 429.9,135.0 421.2,140.0 412.6,135.0" style="fill:rgba(111,135,255,0.57)"/>
+<polygon points="412.6,135.0 421.2,140.0 412.6,145.0 403.9,140.0" style="fill:rgba(111,135,255,0.54)"/>
+<polygon points="403.9,140.0 412.6,145.0 403.9,150.0 395.3,145.0" style="fill:rgba(111,135,255,0.50)"/>
+<polygon points="395.3,145.0 403.9,150.0 395.3,155.0 386.6,150.0" style="fill:rgba(111,135,255,0.46)"/>
+<polygon points="386.6,150.0 395.3,155.0 386.6,160.0 377.9,155.0" style="fill:rgba(111,135,255,0.42)"/>
+<polygon points="377.9,155.0 386.6,160.0 377.9,165.0 369.3,160.0" style="fill:rgba(111,135,255,0.37)"/>
+<polygon points="369.3,160.0 377.9,165.0 369.3,170.0 360.6,165.0" style="fill:rgba(111,135,255,0.32)"/>
+<polygon points="360.6,165.0 369.3,170.0 360.6,175.0 352.0,170.0" style="fill:rgba(111,135,255,0.27)"/>
+<polygon points="352.0,170.0 360.6,175.0 352.0,180.0 343.3,175.0" style="fill:rgba(111,135,255,0.21)"/>
+<polygon points="343.3,175.0 352.0,180.0 343.3,185.0 334.6,180.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="334.6,180.0 343.3,185.0 334.6,190.0 326.0,185.0" style="fill:rgba(111,135,255,0.10)"/>
+<polygon points="447.2,125.0 455.9,130.0 447.2,135.0 438.6,130.0" style="fill:rgba(111,135,255,0.63)"/>
+<polygon points="438.6,130.0 447.2,135.0 438.6,140.0 429.9,135.0" style="fill:rgba(111,135,255,0.61)"/>
+<polygon points="429.9,135.0 438.6,140.0 429.9,145.0 421.2,140.0" style="fill:rgba(111,135,255,0.58)"/>
+<polygon points="421.2,140.0 429.9,145.0 421.2,150.0 412.6,145.0" style="fill:rgba(111,135,255,0.55)"/>
+<polygon points="412.6,145.0 421.2,150.0 412.6,155.0 403.9,150.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="403.9,150.0 412.6,155.0 403.9,160.0 395.3,155.0" style="fill:rgba(111,135,255,0.47)"/>
+<polygon points="395.3,155.0 403.9,160.0 395.3,165.0 386.6,160.0" style="fill:rgba(111,135,255,0.43)"/>
+<polygon points="386.6,160.0 395.3,165.0 386.6,170.0 377.9,165.0" style="fill:rgba(111,135,255,0.38)"/>
+<polygon points="377.9,165.0 386.6,170.0 377.9,175.0 369.3,170.0" style="fill:rgba(111,135,255,0.33)"/>
+<polygon points="369.3,170.0 377.9,175.0 369.3,180.0 360.6,175.0" style="fill:rgba(111,135,255,0.27)"/>
+<polygon points="360.6,175.0 369.3,180.0 360.6,185.0 352.0,180.0" style="fill:rgba(111,135,255,0.21)"/>
+<polygon points="352.0,180.0 360.6,185.0 352.0,190.0 343.3,185.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="343.3,185.0 352.0,190.0 343.3,195.0 334.6,190.0" style="fill:rgba(111,135,255,0.10)"/>
+<polygon points="455.9,130.0 464.5,135.0 455.9,140.0 447.2,135.0" style="fill:rgba(111,135,255,0.64)"/>
+<polygon points="447.2,135.0 455.9,140.0 447.2,145.0 438.6,140.0" style="fill:rgba(111,135,255,0.62)"/>
+<polygon points="438.6,140.0 447.2,145.0 438.6,150.0 429.9,145.0" style="fill:rgba(111,135,255,0.59)"/>
+<polygon points="429.9,145.0 438.6,150.0 429.9,155.0 421.2,150.0" style="fill:rgba(111,135,255,0.56)"/>
+<polygon points="421.2,150.0 429.9,155.0 421.2,160.0 412.6,155.0" style="fill:rgba(111,135,255,0.52)"/>
+<polygon points="412.6,155.0 421.2,160.0 412.6,165.0 403.9,160.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="403.9,160.0 412.6,165.0 403.9,170.0 395.3,165.0" style="fill:rgba(111,135,255,0.44)"/>
+<polygon points="395.3,165.0 403.9,170.0 395.3,175.0 386.6,170.0" style="fill:rgba(111,135,255,0.39)"/>
+<polygon points="386.6,170.0 395.3,175.0 386.6,180.0 377.9,175.0" style="fill:rgba(111,135,255,0.33)"/>
+<polygon points="377.9,175.0 386.6,180.0 377.9,185.0 369.3,180.0" style="fill:rgba(111,135,255,0.28)"/>
+<polygon points="369.3,180.0 377.9,185.0 369.3,190.0 360.6,185.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="360.6,185.0 369.3,190.0 360.6,195.0 352.0,190.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="352.0,190.0 360.6,195.0 352.0,200.0 343.3,195.0" style="fill:rgba(111,135,255,0.10)"/>
+<polygon points="464.5,135.0 473.2,140.0 464.5,145.0 455.9,140.0" style="fill:rgba(111,135,255,0.65)"/>
+<polygon points="455.9,140.0 464.5,145.0 455.9,150.0 447.2,145.0" style="fill:rgba(111,135,255,0.63)"/>
+<polygon points="447.2,145.0 455.9,150.0 447.2,155.0 438.6,150.0" style="fill:rgba(111,135,255,0.60)"/>
+<polygon points="438.6,150.0 447.2,155.0 438.6,160.0 429.9,155.0" style="fill:rgba(111,135,255,0.57)"/>
+<polygon points="429.9,155.0 438.6,160.0 429.9,165.0 421.2,160.0" style="fill:rgba(111,135,255,0.54)"/>
+<polygon points="421.2,160.0 429.9,165.0 421.2,170.0 412.6,165.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="412.6,165.0 421.2,170.0 412.6,175.0 403.9,170.0" style="fill:rgba(111,135,255,0.45)"/>
+<polygon points="403.9,170.0 412.6,175.0 403.9,180.0 395.3,175.0" style="fill:rgba(111,135,255,0.40)"/>
+<polygon points="395.3,175.0 403.9,180.0 395.3,185.0 386.6,180.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="386.6,180.0 395.3,185.0 386.6,190.0 377.9,185.0" style="fill:rgba(111,135,255,0.28)"/>
+<polygon points="377.9,185.0 386.6,190.0 377.9,195.0 369.3,190.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="369.3,190.0 377.9,195.0 369.3,200.0 360.6,195.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="360.6,195.0 369.3,200.0 360.6,205.0 352.0,200.0" style="fill:rgba(111,135,255,0.10)"/>
+<polygon points="473.2,140.0 481.9,145.0 473.2,150.0 464.5,145.0" style="fill:rgba(111,135,255,0.66)"/>
+<polygon points="464.5,145.0 473.2,150.0 464.5,155.0 455.9,150.0" style="fill:rgba(111,135,255,0.64)"/>
+<polygon points="455.9,150.0 464.5,155.0 455.9,160.0 447.2,155.0" style="fill:rgba(111,135,255,0.61)"/>
+<polygon points="447.2,155.0 455.9,160.0 447.2,165.0 438.6,160.0" style="fill:rgba(111,135,255,0.58)"/>
+<polygon points="438.6,160.0 447.2,165.0 438.6,170.0 429.9,165.0" style="fill:rgba(111,135,255,0.55)"/>
+<polygon points="429.9,165.0 438.6,170.0 429.9,175.0 421.2,170.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="421.2,170.0 429.9,175.0 421.2,180.0 412.6,175.0" style="fill:rgba(111,135,255,0.46)"/>
+<polygon points="412.6,175.0 421.2,180.0 412.6,185.0 403.9,180.0" style="fill:rgba(111,135,255,0.41)"/>
+<polygon points="403.9,180.0 412.6,185.0 403.9,190.0 395.3,185.0" style="fill:rgba(111,135,255,0.35)"/>
+<polygon points="395.3,185.0 403.9,190.0 395.3,195.0 386.6,190.0" style="fill:rgba(111,135,255,0.29)"/>
+<polygon points="386.6,190.0 395.3,195.0 386.6,200.0 377.9,195.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="377.9,195.0 386.6,200.0 377.9,205.0 369.3,200.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="369.3,200.0 377.9,205.0 369.3,210.0 360.6,205.0" style="fill:rgba(111,135,255,0.09)"/>
+<polygon points="481.9,145.0 490.5,150.0 481.9,155.0 473.2,150.0" style="fill:rgba(111,135,255,0.67)"/>
+<polygon points="473.2,150.0 481.9,155.0 473.2,160.0 464.5,155.0" style="fill:rgba(111,135,255,0.65)"/>
+<polygon points="464.5,155.0 473.2,160.0 464.5,165.0 455.9,160.0" style="fill:rgba(111,135,255,0.63)"/>
+<polygon points="455.9,160.0 464.5,165.0 455.9,170.0 447.2,165.0" style="fill:rgba(111,135,255,0.60)"/>
+<polygon points="447.2,165.0 455.9,170.0 447.2,175.0 438.6,170.0" style="fill:rgba(111,135,255,0.56)"/>
+<polygon points="438.6,170.0 447.2,175.0 438.6,180.0 429.9,175.0" style="fill:rgba(111,135,255,0.52)"/>
+<polygon points="429.9,175.0 438.6,180.0 429.9,185.0 421.2,180.0" style="fill:rgba(111,135,255,0.47)"/>
+<polygon points="421.2,180.0 429.9,185.0 421.2,190.0 412.6,185.0" style="fill:rgba(111,135,255,0.42)"/>
+<polygon points="412.6,185.0 421.2,190.0 412.6,195.0 403.9,190.0" style="fill:rgba(111,135,255,0.36)"/>
+<polygon points="403.9,190.0 412.6,195.0 403.9,200.0 395.3,195.0" style="fill:rgba(111,135,255,0.29)"/>
+<polygon points="395.3,195.0 403.9,200.0 395.3,205.0 386.6,200.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="386.6,200.0 395.3,205.0 386.6,210.0 377.9,205.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="377.9,205.0 386.6,210.0 377.9,215.0 369.3,210.0" style="fill:rgba(111,135,255,0.09)"/>
+<polygon points="490.5,150.0 499.2,155.0 490.5,160.0 481.9,155.0" style="fill:rgba(111,135,255,0.69)"/>
+<polygon points="481.9,155.0 490.5,160.0 481.9,165.0 473.2,160.0" style="fill:rgba(111,135,255,0.67)"/>
+<polygon points="473.2,160.0 481.9,165.0 473.2,170.0 464.5,165.0" style="fill:rgba(111,135,255,0.64)"/>
+<polygon points="464.5,165.0 473.2,170.0 464.5,175.0 455.9,170.0" style="fill:rgba(111,135,255,0.61)"/>
+<polygon points="455.9,170.0 464.5,175.0 455.9,180.0 447.2,175.0" style="fill:rgba(111,135,255,0.58)"/>
+<polygon points="447.2,175.0 455.9,180.0 447.2,185.0 438.6,180.0" style="fill:rgba(111,135,255,0.53)"/>
+<polygon points="438.6,180.0 447.2,185.0 438.6,190.0 429.9,185.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="429.9,185.0 438.6,190.0 429.9,195.0 421.2,190.0" style="fill:rgba(111,135,255,0.43)"/>
+<polygon points="421.2,190.0 429.9,195.0 421.2,200.0 412.6,195.0" style="fill:rgba(111,135,255,0.36)"/>
+<polygon points="412.6,195.0 421.2,200.0 412.6,205.0 403.9,200.0" style="fill:rgba(111,135,255,0.30)"/>
+<polygon points="403.9,200.0 412.6,205.0 403.9,210.0 395.3,205.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="395.3,205.0 403.9,210.0 395.3,215.0 386.6,210.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="386.6,210.0 395.3,215.0 386.6,220.0 377.9,215.0" style="fill:rgba(111,135,255,0.09)"/>
+<polygon points="499.2,155.0 507.8,160.0 499.2,165.0 490.5,160.0" style="fill:rgba(111,135,255,0.70)"/>
+<polygon points="490.5,160.0 499.2,165.0 490.5,170.0 481.9,165.0" style="fill:rgba(111,135,255,0.68)"/>
+<polygon points="481.9,165.0 490.5,170.0 481.9,175.0 473.2,170.0" style="fill:rgba(111,135,255,0.66)"/>
+<polygon points="473.2,170.0 481.9,175.0 473.2,180.0 464.5,175.0" style="fill:rgba(111,135,255,0.63)"/>
+<polygon points="464.5,175.0 473.2,180.0 464.5,185.0 455.9,180.0" style="fill:rgba(111,135,255,0.59)"/>
+<polygon points="455.9,180.0 464.5,185.0 455.9,190.0 447.2,185.0" style="fill:rgba(111,135,255,0.55)"/>
+<polygon points="447.2,185.0 455.9,190.0 447.2,195.0 438.6,190.0" style="fill:rgba(111,135,255,0.50)"/>
+<polygon points="438.6,190.0 447.2,195.0 438.6,200.0 429.9,195.0" style="fill:rgba(111,135,255,0.44)"/>
+<polygon points="429.9,195.0 438.6,200.0 429.9,205.0 421.2,200.0" style="fill:rgba(111,135,255,0.37)"/>
+<polygon points="421.2,200.0 429.9,205.0 421.2,210.0 412.6,205.0" style="fill:rgba(111,135,255,0.30)"/>
+<polygon points="412.6,205.0 421.2,210.0 412.6,215.0 403.9,210.0" style="fill:rgba(111,135,255,0.23)"/>
+<polygon points="403.9,210.0 412.6,215.0 403.9,220.0 395.3,215.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="507.8,160.0 516.5,165.0 507.8,170.0 499.2,165.0" style="fill:rgba(111,135,255,0.71)"/>
+<polygon points="499.2,165.0 507.8,170.0 499.2,175.0 490.5,170.0" style="fill:rgba(111,135,255,0.69)"/>
+<polygon points="490.5,170.0 499.2,175.0 490.5,180.0 481.9,175.0" style="fill:rgba(111,135,255,0.67)"/>
+<polygon points="481.9,175.0 490.5,180.0 481.9,185.0 473.2,180.0" style="fill:rgba(111,135,255,0.64)"/>
+<polygon points="473.2,180.0 481.9,185.0 473.2,190.0 464.5,185.0" style="fill:rgba(111,135,255,0.61)"/>
+<polygon points="464.5,185.0 473.2,190.0 464.5,195.0 455.9,190.0" style="fill:rgba(111,135,255,0.56)"/>
+<polygon points="455.9,190.0 464.5,195.0 455.9,200.0 447.2,195.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="447.2,195.0 455.9,200.0 447.2,205.0 438.6,200.0" style="fill:rgba(111,135,255,0.45)"/>
+<polygon points="438.6,200.0 447.2,205.0 438.6,210.0 429.9,205.0" style="fill:rgba(111,135,255,0.38)"/>
+<polygon points="429.9,205.0 438.6,210.0 429.9,215.0 421.2,210.0" style="fill:rgba(111,135,255,0.31)"/>
+<polygon points="421.2,210.0 429.9,215.0 421.2,220.0 412.6,215.0" style="fill:rgba(111,135,255,0.23)"/>
+<polygon points="412.6,215.0 421.2,220.0 412.6,225.0 403.9,220.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="516.5,165.0 525.2,170.0 516.5,175.0 507.8,170.0" style="fill:rgba(111,135,255,0.72)"/>
+<polygon points="507.8,170.0 516.5,175.0 507.8,180.0 499.2,175.0" style="fill:rgba(111,135,255,0.70)"/>
+<polygon points="499.2,175.0 507.8,180.0 499.2,185.0 490.5,180.0" style="fill:rgba(111,135,255,0.68)"/>
+<polygon points="490.5,180.0 499.2,185.0 490.5,190.0 481.9,185.0" style="fill:rgba(111,135,255,0.66)"/>
+<polygon points="481.9,185.0 490.5,190.0 481.9,195.0 473.2,190.0" style="fill:rgba(111,135,255,0.62)"/>
+<polygon points="473.2,190.0 481.9,195.0 473.2,200.0 464.5,195.0" style="fill:rgba(111,135,255,0.58)"/>
+<polygon points="464.5,195.0 473.2,200.0 464.5,205.0 455.9,200.0" style="fill:rgba(111,135,255,0.53)"/>
+<polygon points="455.9,200.0 464.5,205.0 455.9,210.0 447.2,205.0" style="fill:rgba(111,135,255,0.46)"/>
+<polygon points="447.2,205.0 455.9,210.0 447.2,215.0 438.6,210.0" style="fill:rgba(111,135,255,0.39)"/>
+<polygon points="438.6,210.0 447.2,215.0 438.6,220.0 429.9,215.0" style="fill:rgba(111,135,255,0.31)"/>
+<polygon points="429.9,215.0 438.6,220.0 429.9,225.0 421.2,220.0" style="fill:rgba(111,135,255,0.23)"/>
+<polygon points="421.2,220.0 429.9,225.0 421.2,230.0 412.6,225.0" style="fill:rgba(111,135,255,0.14)"/>
+<polygon points="525.2,170.0 533.8,175.0 525.2,180.0 516.5,175.0" style="fill:rgba(111,135,255,0.73)"/>
+<polygon points="516.5,175.0 525.2,180.0 516.5,185.0 507.8,180.0" style="fill:rgba(111,135,255,0.72)"/>
+<polygon points="507.8,180.0 516.5,185.0 507.8,190.0 499.2,185.0" style="fill:rgba(111,135,255,0.70)"/>
+<polygon points="499.2,185.0 507.8,190.0 499.2,195.0 490.5,190.0" style="fill:rgba(111,135,255,0.67)"/>
+<polygon points="490.5,190.0 499.2,195.0 490.5,200.0 481.9,195.0" style="fill:rgba(111,135,255,0.64)"/>
+<polygon points="481.9,195.0 490.5,200.0 481.9,205.0 473.2,200.0" style="fill:rgba(111,135,255,0.60)"/>
+<polygon points="473.2,200.0 481.9,205.0 473.2,210.0 464.5,205.0" style="fill:rgba(111,135,255,0.54)"/>
+<polygon points="464.5,205.0 473.2,210.0 464.5,215.0 455.9,210.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="455.9,210.0 464.5,215.0 455.9,220.0 447.2,215.0" style="fill:rgba(111,135,255,0.40)"/>
+<polygon points="447.2,215.0 455.9,220.0 447.2,225.0 438.6,220.0" style="fill:rgba(111,135,255,0.31)"/>
+<polygon points="438.6,220.0 447.2,225.0 438.6,230.0 429.9,225.0" style="fill:rgba(111,135,255,0.23)"/>
+<polygon points="429.9,225.0 438.6,230.0 429.9,235.0 421.2,230.0" style="fill:rgba(111,135,255,0.14)"/>
+<polygon points="533.8,175.0 542.5,180.0 533.8,185.0 525.2,180.0" style="fill:rgba(111,135,255,0.74)"/>
+<polygon points="525.2,180.0 533.8,185.0 525.2,190.0 516.5,185.0" style="fill:rgba(111,135,255,0.73)"/>
+<polygon points="516.5,185.0 525.2,190.0 516.5,195.0 507.8,190.0" style="fill:rgba(111,135,255,0.71)"/>
+<polygon points="507.8,190.0 516.5,195.0 507.8,200.0 499.2,195.0" style="fill:rgba(111,135,255,0.69)"/>
+<polygon points="499.2,195.0 507.8,200.0 499.2,205.0 490.5,200.0" style="fill:rgba(111,135,255,0.66)"/>
+<polygon points="490.5,200.0 499.2,205.0 490.5,210.0 481.9,205.0" style="fill:rgba(111,135,255,0.62)"/>
+<polygon points="481.9,205.0 490.5,210.0 481.9,215.0 473.2,210.0" style="fill:rgba(111,135,255,0.56)"/>
+<polygon points="473.2,210.0 481.9,215.0 473.2,220.0 464.5,215.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="464.5,215.0 473.2,220.0 464.5,225.0 455.9,220.0" style="fill:rgba(111,135,255,0.41)"/>
+<polygon points="455.9,220.0 464.5,225.0 455.9,230.0 447.2,225.0" style="fill:rgba(111,135,255,0.32)"/>
+<polygon points="447.2,225.0 455.9,230.0 447.2,235.0 438.6,230.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="438.6,230.0 447.2,235.0 438.6,240.0 429.9,235.0" style="fill:rgba(111,135,255,0.13)"/>
+<polygon points="542.5,180.0 551.1,185.0 542.5,190.0 533.8,185.0" style="fill:rgba(111,135,255,0.75)"/>
+<polygon points="533.8,185.0 542.5,190.0 533.8,195.0 525.2,190.0" style="fill:rgba(111,135,255,0.74)"/>
+<polygon points="525.2,190.0 533.8,195.0 525.2,200.0 516.5,195.0" style="fill:rgba(111,135,255,0.73)"/>
+<polygon points="516.5,195.0 525.2,200.0 516.5,205.0 507.8,200.0" style="fill:rgba(111,135,255,0.71)"/>
+<polygon points="507.8,200.0 516.5,205.0 507.8,210.0 499.2,205.0" style="fill:rgba(111,135,255,0.68)"/>
+<polygon points="499.2,205.0 507.8,210.0 499.2,215.0 490.5,210.0" style="fill:rgba(111,135,255,0.63)"/>
+<polygon points="490.5,210.0 499.2,215.0 490.5,220.0 481.9,215.0" style="fill:rgba(111,135,255,0.58)"/>
+<polygon points="481.9,215.0 490.5,220.0 481.9,225.0 473.2,220.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="473.2,220.0 481.9,225.0 473.2,230.0 464.5,225.0" style="fill:rgba(111,135,255,0.42)"/>
+<polygon points="464.5,225.0 473.2,230.0 464.5,235.0 455.9,230.0" style="fill:rgba(111,135,255,0.32)"/>
+<polygon points="455.9,230.0 464.5,235.0 455.9,240.0 447.2,235.0" style="fill:rgba(111,135,255,0.22)"/>
+<polygon points="447.2,235.0 455.9,240.0 447.2,245.0 438.6,240.0" style="fill:rgba(111,135,255,0.12)"/>
+<polygon points="551.1,185.0 559.8,190.0 551.1,195.0 542.5,190.0" style="fill:rgba(111,135,255,0.76)"/>
+<polygon points="542.5,190.0 551.1,195.0 542.5,200.0 533.8,195.0" style="fill:rgba(111,135,255,0.75)"/>
+<polygon points="533.8,195.0 542.5,200.0 533.8,205.0 525.2,200.0" style="fill:rgba(111,135,255,0.74)"/>
+<polygon points="525.2,200.0 533.8,205.0 525.2,210.0 516.5,205.0" style="fill:rgba(111,135,255,0.72)"/>
+<polygon points="516.5,205.0 525.2,210.0 516.5,215.0 507.8,210.0" style="fill:rgba(111,135,255,0.69)"/>
+<polygon points="507.8,210.0 516.5,215.0 507.8,220.0 499.2,215.0" style="fill:rgba(111,135,255,0.65)"/>
+<polygon points="499.2,215.0 507.8,220.0 499.2,225.0 490.5,220.0" style="fill:rgba(111,135,255,0.60)"/>
+<polygon points="490.5,220.0 499.2,225.0 490.5,230.0 481.9,225.0" style="fill:rgba(111,135,255,0.53)"/>
+<polygon points="481.9,225.0 490.5,230.0 481.9,235.0 473.2,230.0" style="fill:rgba(111,135,255,0.43)"/>
+<polygon points="473.2,230.0 481.9,235.0 473.2,240.0 464.5,235.0" style="fill:rgba(111,135,255,0.33)"/>
+<polygon points="464.5,235.0 473.2,240.0 464.5,245.0 455.9,240.0" style="fill:rgba(111,135,255,0.21)"/>
+<polygon points="455.9,240.0 464.5,245.0 455.9,250.0 447.2,245.0" style="fill:rgba(111,135,255,0.11)"/>
+<polygon points="559.8,190.0 568.5,195.0 559.8,200.0 551.1,195.0" style="fill:rgba(111,135,255,0.77)"/>
+<polygon points="551.1,195.0 559.8,200.0 551.1,205.0 542.5,200.0" style="fill:rgba(111,135,255,0.77)"/>
+<polygon points="542.5,200.0 551.1,205.0 542.5,210.0 533.8,205.0" style="fill:rgba(111,135,255,0.75)"/>
+<polygon points="533.8,205.0 542.5,210.0 533.8,215.0 525.2,210.0" style="fill:rgba(111,135,255,0.74)"/>
+<polygon points="525.2,210.0 533.8,215.0 525.2,220.0 516.5,215.0" style="fill:rgba(111,135,255,0.71)"/>
+<polygon points="516.5,215.0 525.2,220.0 516.5,225.0 507.8,220.0" style="fill:rgba(111,135,255,0.68)"/>
+<polygon points="507.8,220.0 516.5,225.0 507.8,230.0 499.2,225.0" style="fill:rgba(111,135,255,0.62)"/>
+<polygon points="499.2,225.0 507.8,230.0 499.2,235.0 490.5,230.0" style="fill:rgba(111,135,255,0.55)"/>
+<polygon points="490.5,230.0 499.2,235.0 490.5,240.0 481.9,235.0" style="fill:rgba(111,135,255,0.45)"/>
+<polygon points="481.9,235.0 490.5,240.0 481.9,245.0 473.2,240.0" style="fill:rgba(111,135,255,0.33)"/>
+<polygon points="473.2,240.0 481.9,245.0 473.2,250.0 464.5,245.0" style="fill:rgba(111,135,255,0.21)"/>
+<polygon points="464.5,245.0 473.2,250.0 464.5,255.0 455.9,250.0" style="fill:rgba(111,135,255,0.09)"/>
+<polygon points="568.5,195.0 577.1,200.0 568.5,205.0 559.8,200.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="559.8,200.0 568.5,205.0 559.8,210.0 551.1,205.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="551.1,205.0 559.8,210.0 551.1,215.0 542.5,210.0" style="fill:rgba(111,135,255,0.77)"/>
+<polygon points="542.5,210.0 551.1,215.0 542.5,220.0 533.8,215.0" style="fill:rgba(111,135,255,0.75)"/>
+<polygon points="533.8,215.0 542.5,220.0 533.8,225.0 525.2,220.0" style="fill:rgba(111,135,255,0.73)"/>
+<polygon points="525.2,220.0 533.8,225.0 525.2,230.0 516.5,225.0" style="fill:rgba(111,135,255,0.70)"/>
+<polygon points="516.5,225.0 525.2,230.0 516.5,235.0 507.8,230.0" style="fill:rgba(111,135,255,0.65)"/>
+<polygon points="507.8,230.0 516.5,235.0 507.8,240.0 499.2,235.0" style="fill:rgba(111,135,255,0.57)"/>
+<polygon points="499.2,235.0 507.8,240.0 499.2,245.0 490.5,240.0" style="fill:rgba(111,135,255,0.46)"/>
+<polygon points="490.5,240.0 499.2,245.0 490.5,250.0 481.9,245.0" style="fill:rgba(111,135,255,0.33)"/>
+<polygon points="481.9,245.0 490.5,250.0 481.9,255.0 473.2,250.0" style="fill:rgba(111,135,255,0.20)"/>
+<polygon points="577.1,200.0 585.8,205.0 577.1,210.0 568.5,205.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="568.5,205.0 577.1,210.0 568.5,215.0 559.8,210.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="559.8,210.0 568.5,215.0 559.8,220.0 551.1,215.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="551.1,215.0 559.8,220.0 551.1,225.0 542.5,220.0" style="fill:rgba(111,135,255,0.77)"/>
+<polygon points="542.5,220.0 551.1,225.0 542.5,230.0 533.8,225.0" style="fill:rgba(111,135,255,0.75)"/>
+<polygon points="533.8,225.0 542.5,230.0 533.8,235.0 525.2,230.0" style="fill:rgba(111,135,255,0.72)"/>
+<polygon points="525.2,230.0 533.8,235.0 525.2,240.0 516.5,235.0" style="fill:rgba(111,135,255,0.67)"/>
+<polygon points="516.5,235.0 525.2,240.0 516.5,245.0 507.8,240.0" style="fill:rgba(111,135,255,0.59)"/>
+<polygon points="507.8,240.0 516.5,245.0 507.8,250.0 499.2,245.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="499.2,245.0 507.8,250.0 499.2,255.0 490.5,250.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="490.5,250.0 499.2,255.0 490.5,260.0 481.9,255.0" style="fill:rgba(111,135,255,0.18)"/>
+<polygon points="585.8,205.0 594.4,210.0 585.8,215.0 577.1,210.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="577.1,210.0 585.8,215.0 577.1,220.0 568.5,215.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="568.5,215.0 577.1,220.0 568.5,225.0 559.8,220.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="559.8,220.0 568.5,225.0 559.8,230.0 551.1,225.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="551.1,225.0 559.8,230.0 551.1,235.0 542.5,230.0" style="fill:rgba(111,135,255,0.77)"/>
+<polygon points="542.5,230.0 551.1,235.0 542.5,240.0 533.8,235.0" style="fill:rgba(111,135,255,0.74)"/>
+<polygon points="533.8,235.0 542.5,240.0 533.8,245.0 525.2,240.0" style="fill:rgba(111,135,255,0.69)"/>
+<polygon points="525.2,240.0 533.8,245.0 525.2,250.0 516.5,245.0" style="fill:rgba(111,135,255,0.61)"/>
+<polygon points="516.5,245.0 525.2,250.0 516.5,255.0 507.8,250.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="507.8,250.0 516.5,255.0 507.8,260.0 499.2,255.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="499.2,255.0 507.8,260.0 499.2,265.0 490.5,260.0" style="fill:rgba(111,135,255,0.17)"/>
+<polygon points="594.4,210.0 603.1,215.0 594.4,220.0 585.8,215.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="585.8,215.0 594.4,220.0 585.8,225.0 577.1,220.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="577.1,220.0 585.8,225.0 577.1,230.0 568.5,225.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="568.5,225.0 577.1,230.0 568.5,235.0 559.8,230.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="559.8,230.0 568.5,235.0 559.8,240.0 551.1,235.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="551.1,235.0 559.8,240.0 551.1,245.0 542.5,240.0" style="fill:rgba(111,135,255,0.76)"/>
+<polygon points="542.5,240.0 551.1,245.0 542.5,250.0 533.8,245.0" style="fill:rgba(111,135,255,0.71)"/>
+<polygon points="533.8,245.0 542.5,250.0 533.8,255.0 525.2,250.0" style="fill:rgba(111,135,255,0.63)"/>
+<polygon points="525.2,250.0 533.8,255.0 525.2,260.0 516.5,255.0" style="fill:rgba(111,135,255,0.50)"/>
+<polygon points="516.5,255.0 525.2,260.0 516.5,265.0 507.8,260.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="507.8,260.0 516.5,265.0 507.8,270.0 499.2,265.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="603.1,215.0 611.8,220.0 603.1,225.0 594.4,220.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="594.4,220.0 603.1,225.0 594.4,230.0 585.8,225.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="585.8,225.0 594.4,230.0 585.8,235.0 577.1,230.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="577.1,230.0 585.8,235.0 577.1,240.0 568.5,235.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="568.5,235.0 577.1,240.0 568.5,245.0 559.8,240.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="559.8,240.0 568.5,245.0 559.8,250.0 551.1,245.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="551.1,245.0 559.8,250.0 551.1,255.0 542.5,250.0" style="fill:rgba(111,135,255,0.72)"/>
+<polygon points="542.5,250.0 551.1,255.0 542.5,260.0 533.8,255.0" style="fill:rgba(111,135,255,0.64)"/>
+<polygon points="533.8,255.0 542.5,260.0 533.8,265.0 525.2,260.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="525.2,260.0 533.8,265.0 525.2,270.0 516.5,265.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="516.5,265.0 525.2,270.0 516.5,275.0 507.8,270.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="611.8,220.0 620.4,225.0 611.8,230.0 603.1,225.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="603.1,225.0 611.8,230.0 603.1,235.0 594.4,230.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="594.4,230.0 603.1,235.0 594.4,240.0 585.8,235.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="585.8,235.0 594.4,240.0 585.8,245.0 577.1,240.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="577.1,240.0 585.8,245.0 577.1,250.0 568.5,245.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="568.5,245.0 577.1,250.0 568.5,255.0 559.8,250.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="559.8,250.0 568.5,255.0 559.8,260.0 551.1,255.0" style="fill:rgba(111,135,255,0.72)"/>
+<polygon points="551.1,255.0 559.8,260.0 551.1,265.0 542.5,260.0" style="fill:rgba(111,135,255,0.64)"/>
+<polygon points="542.5,260.0 551.1,265.0 542.5,270.0 533.8,265.0" style="fill:rgba(111,135,255,0.51)"/>
+<polygon points="533.8,265.0 542.5,270.0 533.8,275.0 525.2,270.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="525.2,270.0 533.8,275.0 525.2,280.0 516.5,275.0" style="fill:rgba(111,135,255,0.15)"/>
+<polygon points="620.4,225.0 629.1,230.0 620.4,235.0 611.8,230.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="611.8,230.0 620.4,235.0 611.8,240.0 603.1,235.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="603.1,235.0 611.8,240.0 603.1,245.0 594.4,240.0" style="fill:rgba(111,135,255,0.80)"/>
+<polygon points="594.4,240.0 603.1,245.0 594.4,250.0 585.8,245.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="585.8,245.0 594.4,250.0 585.8,255.0 577.1,250.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="577.1,250.0 585.8,255.0 577.1,260.0 568.5,255.0" style="fill:rgba(111,135,255,0.76)"/>
+<polygon points="568.5,255.0 577.1,260.0 568.5,265.0 559.8,260.0" style="fill:rgba(111,135,255,0.71)"/>
+<polygon points="559.8,260.0 568.5,265.0 559.8,270.0 551.1,265.0" style="fill:rgba(111,135,255,0.63)"/>
+<polygon points="551.1,265.0 559.8,270.0 551.1,275.0 542.5,270.0" style="fill:rgba(111,135,255,0.50)"/>
+<polygon points="542.5,270.0 551.1,275.0 542.5,280.0 533.8,275.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="533.8,275.0 542.5,280.0 533.8,285.0 525.2,280.0" style="fill:rgba(111,135,255,0.16)"/>
+<polygon points="629.1,230.0 637.7,235.0 629.1,240.0 620.4,235.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="620.4,235.0 629.1,240.0 620.4,245.0 611.8,240.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="611.8,240.0 620.4,245.0 611.8,250.0 603.1,245.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="603.1,245.0 611.8,250.0 603.1,255.0 594.4,250.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="594.4,250.0 603.1,255.0 594.4,260.0 585.8,255.0" style="fill:rgba(111,135,255,0.77)"/>
+<polygon points="585.8,255.0 594.4,260.0 585.8,265.0 577.1,260.0" style="fill:rgba(111,135,255,0.74)"/>
+<polygon points="577.1,260.0 585.8,265.0 577.1,270.0 568.5,265.0" style="fill:rgba(111,135,255,0.69)"/>
+<polygon points="568.5,265.0 577.1,270.0 568.5,275.0 559.8,270.0" style="fill:rgba(111,135,255,0.61)"/>
+<polygon points="559.8,270.0 568.5,275.0 559.8,280.0 551.1,275.0" style="fill:rgba(111,135,255,0.49)"/>
+<polygon points="551.1,275.0 559.8,280.0 551.1,285.0 542.5,280.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="542.5,280.0 551.1,285.0 542.5,290.0 533.8,285.0" style="fill:rgba(111,135,255,0.17)"/>
+<polygon points="637.7,235.0 646.4,240.0 637.7,245.0 629.1,240.0" style="fill:rgba(111,135,255,0.79)"/>
+<polygon points="629.1,240.0 637.7,245.0 629.1,250.0 620.4,245.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="620.4,245.0 629.1,250.0 620.4,255.0 611.8,250.0" style="fill:rgba(111,135,255,0.78)"/>
+<polygon points="611.8,250.0 620.4,255.0 611.8,260.0 603.1,255.0" style="fill:rgba(111,135,255,0.77)"/>
+<polygon points="603.1,255.0 611.8,260.0 603.1,265.0 594.4,260.0" style="fill:rgba(111,135,255,0.75)"/>
+<polygon points="594.4,260.0 603.1,265.0 594.4,270.0 585.8,265.0" style="fill:rgba(111,135,255,0.72)"/>
+<polygon points="585.8,265.0 594.4,270.0 585.8,275.0 577.1,270.0" style="fill:rgba(111,135,255,0.67)"/>
+<polygon points="577.1,270.0 585.8,275.0 577.1,280.0 568.5,275.0" style="fill:rgba(111,135,255,0.59)"/>
+<polygon points="568.5,275.0 577.1,280.0 568.5,285.0 559.8,280.0" style="fill:rgba(111,135,255,0.48)"/>
+<polygon points="559.8,280.0 568.5,285.0 559.8,290.0 551.1,285.0" style="fill:rgba(111,135,255,0.34)"/>
+<polygon points="551.1,285.0 559.8,290.0 551.1,295.0 542.5,290.0" style="fill:rgba(111,135,255,0.18)"/>
+<polyline class="grid" points="334.6,60.0 92.2,200.0"/>
+<polyline class="grid" points="369.3,80.0 126.8,220.0"/>
+<polyline class="grid" points="403.9,100.0 161.4,240.0"/>
+<polyline class="grid" points="438.6,120.0 196.1,260.0"/>
+<polyline class="grid" points="473.2,140.0 230.7,280.0"/>
+<polyline class="grid" points="507.8,160.0 265.4,300.0"/>
+<polyline class="grid" points="542.5,180.0 300.0,320.0"/>
+<polyline class="grid" points="577.1,200.0 334.6,340.0"/>
+<polyline class="grid" points="611.8,220.0 369.3,360.0"/>
+<polyline class="grid" points="265.4,60.0 611.8,260.0"/>
+<polyline class="grid" points="230.7,80.0 577.1,280.0"/>
+<polyline class="grid" points="196.1,100.0 542.5,300.0"/>
+<polyline class="grid" points="161.4,120.0 507.8,320.0"/>
+<polyline class="grid" points="126.8,140.0 473.2,340.0"/>
+<polyline class="grid" points="92.2,160.0 438.6,360.0"/>
+</g>
+<g class="layer" style="--i:1">
+<polygon class="f-inflate dashline" points="325.9,137.7 339.4,128.2 353.9,119.1 369.5,110.7 386.1,103.0 403.6,95.9 421.9,89.6 440.9,84.0 460.6,79.1 480.8,75.1 501.4,71.9 502.6,72.5 508.8,84.3 513.6,96.3 517.0,108.5 518.8,120.8 519.2,133.1 518.1,145.4 515.5,157.6 511.4,169.7 505.9,181.6 498.9,193.3 490.6,204.6 480.9,215.6 469.9,226.2 457.7,236.3 444.2,245.8 429.7,254.9 414.1,263.3 397.5,271.0 380.0,278.1 361.7,284.4 342.7,290.0 323.0,294.9 302.8,298.9 282.2,302.1 281.0,301.5 274.8,289.7 270.0,277.7 266.6,265.5 264.8,253.2 264.4,240.9 265.5,228.6 268.1,216.4 272.2,204.3 277.7,192.4 284.7,180.7 293.0,169.4 302.7,158.4 313.7,147.8"/>
+<polyline class="route-faint" points="213.4,130.0 570.2,244.0"/>
+<polyline class="route-on draw" points="213.4,130.0 226.0,127.6 238.5,125.5 250.7,123.8 262.8,122.3 274.6,121.2 286.3,120.4 297.8,119.8 309.0,119.6 320.1,119.6 331.0,120.0 341.7,120.6 352.2,121.5 362.5,122.7 372.7,124.1 382.6,125.8 392.4,127.8 401.9,130.0 411.3,132.5 420.5,135.3 429.5,138.2 438.3,141.5 446.9,145.0 455.3,148.7 463.6,152.6 471.6,156.8 479.5,161.2 487.2,165.8 494.7,170.6 502.0,175.7 509.1,180.9 516.0,186.4 522.8,192.0 529.4,197.9 535.7,203.9 541.9,210.1 548.0,216.6 553.8,223.2 559.4,229.9 564.9,236.9 570.2,244.0"/>
+<polygon class="f-void ln" points="582.7,251.2 581.4,251.9 580.0,252.5 578.5,253.0 576.9,253.4 575.3,253.7 573.6,254.0 571.9,254.1 570.2,254.2 568.5,254.1 566.8,254.0 565.1,253.7 563.5,253.4 561.9,253.0 560.4,252.5 559.0,251.9 557.7,251.2 556.6,250.5 555.5,249.7 554.6,248.8 553.9,247.9 553.3,247.0 552.9,246.0 552.6,245.0 552.6,244.0 552.6,243.0 552.9,242.0 553.3,241.0 553.9,240.1 554.6,239.2 555.5,238.3 556.6,237.5 557.7,236.8 559.0,236.1 560.4,235.5 561.9,235.0 563.5,234.6 565.1,234.3 566.8,234.0 568.5,233.9 570.2,233.8 571.9,233.9 573.6,234.0 575.3,234.3 576.9,234.6 578.5,235.0 580.0,235.5 581.4,236.1 582.7,236.8 583.8,237.5 584.9,238.3 585.8,239.2 586.5,240.1 587.1,241.0 587.5,242.0 587.8,243.0 587.8,244.0 587.8,245.0 587.5,246.0 587.1,247.0 586.5,247.9 585.8,248.8 584.9,249.7 583.8,250.5"/>
+<polygon class="f-void ln" points="503.0,297.2 501.7,297.9 500.3,298.5 498.8,299.0 497.3,299.4 495.6,299.7 494.0,300.0 492.3,300.1 490.5,300.2 488.8,300.1 487.1,300.0 485.4,299.7 483.8,299.4 482.2,299.0 480.7,298.5 479.3,297.9 478.1,297.2 476.9,296.5 475.9,295.7 475.0,294.8 474.2,293.9 473.6,293.0 473.2,292.0 473.0,291.0 472.9,290.0 473.0,289.0 473.2,288.0 473.6,287.0 474.2,286.1 475.0,285.2 475.9,284.3 476.9,283.5 478.1,282.8 479.3,282.1 480.7,281.5 482.2,281.0 483.8,280.6 485.4,280.3 487.1,280.0 488.8,279.9 490.5,279.8 492.3,279.9 494.0,280.0 495.6,280.3 497.3,280.6 498.8,281.0 500.3,281.5 501.7,282.1 503.0,282.8 504.2,283.5 505.2,284.3 506.1,285.2 506.8,286.1 507.4,287.0 507.8,288.0 508.1,289.0 508.2,290.0 508.1,291.0 507.8,292.0 507.4,293.0 506.8,293.9 506.1,294.8 505.2,295.7 504.2,296.5"/>
+<polygon class="f-void ln" points="423.3,343.2 422.0,343.9 420.6,344.5 419.2,345.0 417.6,345.4 416.0,345.7 414.3,346.0 412.6,346.1 410.9,346.2 409.1,346.1 407.4,346.0 405.7,345.7 404.1,345.4 402.5,345.0 401.1,344.5 399.7,343.9 398.4,343.2 397.2,342.5 396.2,341.7 395.3,340.8 394.6,339.9 394.0,339.0 393.6,338.0 393.3,337.0 393.2,336.0 393.3,335.0 393.6,334.0 394.0,333.0 394.6,332.1 395.3,331.2 396.2,330.3 397.2,329.5 398.4,328.8 399.7,328.1 401.1,327.5 402.5,327.0 404.1,326.6 405.7,326.3 407.4,326.0 409.1,325.9 410.9,325.8 412.6,325.9 414.3,326.0 416.0,326.3 417.6,326.6 419.2,327.0 420.6,327.5 422.0,328.1 423.3,328.8 424.5,329.5 425.5,330.3 426.4,331.2 427.1,332.1 427.7,333.0 428.1,334.0 428.4,335.0 428.5,336.0 428.4,337.0 428.1,338.0 427.7,339.0 427.1,339.9 426.4,340.8 425.5,341.7 424.5,342.5"/>
+<circle class="d-bad" cx="570.2" cy="244.0" r="5"/>
+<circle class="d-start" cx="213.4" cy="130.0" r="6"/>
+</g>
+<g class="layer" style="--i:2">
+<text class="lab warn" x="644.8" y="238.0" text-anchor="start">GOAL A, THE TRUE ONE</text>
+<polyline class="lead" points="634.8,234.0 576.2,244.0" marker-end="url(#arrow)"/>
+<text class="lab" x="475.5" y="390.0" text-anchor="start">GOALS B AND C</text>
+<polyline class="lead" points="465.5,386.0 416.9,336.0" marker-end="url(#arrow)"/>
+<polyline class="lead" points="490.5,290.0 465.5,386.0"/>
+<text class="lab" x="148.8" y="118.0" text-anchor="end">THE ROBOT STARTS HERE</text>
+<polyline class="lead" points="158.8,114.0 207.4,130.0" marker-end="url(#arrow)"/>
+<text class="lab" x="202.3" y="304.0" text-anchor="end">EVERYWHERE IT COULD BE AT HALFWAY</text>
+<polyline class="lead" points="212.3,300.0 352.9,206.0" marker-end="url(#arrow)"/>
+<text class="lab" x="448.6" y="78.0" text-anchor="start">THE CLEAREST ROUTE</text>
+<polyline class="lead" points="438.6,74.0 425.5,115.0" marker-end="url(#arrow)"/>
+</g></svg><figcaption><b>FIG_01</b>One room, read three ways: the watcher’s belief on the floor, where the robot could be at halfway, and the clearest route.</figcaption></figure>
   </header>
 
-  <section class="block" id="watch">
-    <h2>Watch <em>the film</em></h2>
-    <figure class="film">
-      <video controls preload="none" playsinline poster="../assets/video/legibility-bounds.jpg"><source src="../assets/video/legibility-bounds.mp4" type="video/mp4"><track kind="captions" src="../assets/video/legibility-bounds.vtt" srclang="en" label="English" default></video>
-      <figcaption>A narrated walk-through of this project, 2 min 1 s, with subtitles.</figcaption>
-    </figure>
-  </section>
+  <div class="g-rule" aria-hidden="true"></div>
+  <div class="g-nums"><div class="g-num g-rise"><b>32<small>/32</small></b><span>certified intervals, zero violations</span></div><div class="g-num g-rise"><b>0.0064</b><span>narrowest gap, exists to impossible</span></div><div class="g-num g-rise"><b>13<small>/32</small></b><span>cases where the built route beats search</span></div><div class="g-num g-rise"><b>3<small>/8</small></b><span>keep-out zones with a certified price</span></div></div>
 
-  <section class="block" id="try">
-    <h2>Read the <em>intervals</em></h2>
-    <p>The 32 certified intervals, as committed, with one thing the chart above cannot do: type in the legibility a planner reached and the band says what the number means. Inside the band, the planner is within a stated distance of the best anything can do. Below it, there is a trajectory that is known to beat it. Above it is impossible, and the page says so.</p>
-    <p class="lab-story">It opens on fan_middle at a 25 per cent budget with a planner score of 0.47 typed in. That lands inside the band: above the floor a known trajectory sets, and within 0.021 of a ceiling nothing can cross. Change the number and the verdict moves with it.</p>
-    <figure class="lab" id="boundsLab" hidden>
+  
+<section class="p-film" id="watch" data-chapter="The film" data-no="01">
+  <div class="g-chno g-rise">01 · The film</div>
+  <div class="p-film-frame g-rise"><video controls preload="none" playsinline poster="../assets/video/legibility-bounds.jpg"><source src="../assets/video/legibility-bounds.mp4" type="video/mp4"><track kind="captions" src="../assets/video/legibility-bounds.vtt" srclang="en" label="English" default></video></div>
+  <p class="p-film-cap">A narrated walk-through of this project, 2 min 1 s, with subtitles.</p>
+</section>
+<section class="g-lab" id="try" data-chapter="Read the intervals" data-no="02">
+  <div class="g-txt g-rise">
+    <div class="g-badge">Live, running in this page</div>
+    <h2 class="g-h">Grade a planner <em>against the ceiling.</em></h2>
+    <p class="p-sum">Type the legibility your planner reached. The band tells you what that number means.</p>
+    <ol class="p-steps"><li>Pick a world and a path budget.</li><li>Type a planner’s score.</li><li>Inside the band: near the best anything can do.</li><li>Above it: impossible, and the page says so.</li></ol>
+    
+  </div>
+  <figure class="lab" id="boundsLab" hidden>
       <div class="lab-bar">
         <select class="lab-select" id="bl-world" aria-label="World"></select>
         <span class="lab-budgets" id="bl-budgets" role="group" aria-label="Path budget"></span>
@@ -109,48 +643,55 @@
       <p class="visually-hidden" id="bl-said" aria-live="polite"></p>
       <figcaption class="lab-note">The intervals are the committed results/suite_bounds.json, not recomputed here: each ceiling is a lattice relaxation that takes up to about 23 seconds of Python per world. tools/test_bounds_lab.js requires the data served on this page to equal the committed suite row for row, every interval to be a certificate, and the summary line to give the figures stated above.</figcaption>
     </figure>
-  </section>
-
-
-  <section class="block">
-    <h2>The <em>problem</em></h2>
-    <p>Legibility is Dragan's, formalised at HRI 2013: a trajectory is legible when it deviates from the efficient path early enough that someone watching can infer the goal sooner than efficiency alone would allow. My <a href="legible-motion-bench.html">legible-motion-bench</a> measures what a planner achieved against that objective, and what it paid in path length and constraint violations to get there.</p>
-    <details class="more">
-      <summary><span class="more-t">The detail</span><span class="more-n">156 words, about 1 min</span></summary>
-      <div class="more-b">
+</section><section class="g-ch" id="s03" data-chapter="The problem" data-no="03"><div class="g-txt g-rise"><div class="g-chno">03 · The problem</div><h2 class="g-h">Hard world, <em>or weak planner?</em></h2><p class="p-sum">A score of 0.58 means nothing until you know the ceiling. Search can never give you one.</p><div class="p-cards n3"><div class="p-card"><span>Search</span><b>Lower bound</b><p>Proves something this good exists.</p></div><div class="p-card"><span>Missing</span><b>Upper bound</b><p>Proves nothing better can exist.</p></div><div class="p-card"><span>This work</span><b>Both ends</b><p>With the gap between them published.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>Legibility is Dragan's, formalised at HRI 2013: a trajectory is legible when it deviates from the efficient path early enough that someone watching can infer the goal sooner than efficiency alone would allow. My <a href="legible-motion-bench.html">legible-motion-bench</a> measures what a planner achieved against that objective, and what it paid in path length and constraint violations to get there.</p>
+    
+      
+      
       <p>Every method in this space works the same way. It optimises, and it reports the clarity it found. That is a lower bound and nothing more: proof that some trajectory reaches 0.58, and silence on whether 0.60 or 0.90 was ever available. So when a number comes back low, two completely different explanations fit it equally well. The world may be genuinely hard, its goals so nearly collinear from the start that no motion within the budget separates them. Or the world may be easy and the planner poor. A scenario designer needs to tell those apart, and a search cannot do it, because a better optimiser tomorrow could always overturn the verdict.</p>
-      <p>This project supplies the missing half. For a world, a path budget and a stated observer it returns two numbers: a trajectory that exists, and a wall no trajectory within that budget can cross. The gap between them is reported rather than hidden.</p>
-      </div>
-    </details>
-
-  </section>
-
-  <section class="block">
-    <h2>Why the bound <em>holds</em></h2>
-    <p>The upper end is the half no search can supply, because it quantifies over every admissible trajectory rather than over the ones somebody happened to try. No better optimiser weakens it. Two observations make that tractable.</p>
-    <details class="more">
-      <summary><span class="more-t">The detail</span><span class="more-n">170 words, about 1 min</span></summary>
-      <div class="more-b">
+      <p>This project supplies the missing half. For a world, a path budget and a stated observer it returns two numbers: a trajectory that exists, and a wall no trajectory within that budget can cross. The gap between them is reported rather than hidden.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_02"><svg class="gfig " viewBox="-7 16 562 384" role="img" aria-label="Two bars, each reaching 0.58. Over the first, an unknown ceiling sits just above at 0.61: a hard room. Over the second the ceiling sits far above at 0.92: a weak planner. The score alone cannot tell them apart." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><rect class="bar-ghost" x="40.0" y="30.0" width="70.0" height="260.0" />
+<line class="dimln warnd" x1="26" y1="131.4" x2="124" y2="131.4"/>
+<text class="lab warn" x="132.0" y="135.4" text-anchor="start">CEILING 0.61?</text>
+<rect class="bar-solid grow" x="40.0" y="139.2" width="70.0" height="150.8" />
+<text class="num dark" x="75.0" y="185.2" text-anchor="middle">0.58</text>
+<text class="lab" x="75.0" y="320.0" text-anchor="middle">A HARD ROOM</text>
+<text class="lab mute" x="75.0" y="338.0" text-anchor="middle">NEARLY THE BEST</text>
+<rect class="bar-ghost" x="330.0" y="30.0" width="70.0" height="260.0" />
+<line class="dimln warnd" x1="316" y1="50.8" x2="414" y2="50.8"/>
+<text class="lab warn" x="422.0" y="54.8" text-anchor="start">CEILING 0.92?</text>
+<rect class="bar-solid grow" x="330.0" y="139.2" width="70.0" height="150.8" />
+<text class="num dark" x="365.0" y="185.2" text-anchor="middle">0.58</text>
+<text class="lab" x="365.0" y="320.0" text-anchor="middle">A WEAK PLANNER</text>
+<text class="lab mute" x="365.0" y="338.0" text-anchor="middle">FAR FROM IT</text>
+<text class="lab" x="260.0" y="382.0" text-anchor="middle">THE SAME SCORE. A SEARCH CANNOT TELL THEM APART.</text></svg></div><figcaption><b>FIG_02</b>The same 0.58 in a hard world and in an easy world with a weak planner. Without a ceiling, they look identical.</figcaption></figure></section><section class="g-ch flip" id="s04" data-chapter="Why the bound holds" data-no="04"><div class="g-txt g-rise"><div class="g-chno">04 · Why the bound holds</div><h2 class="g-h">Why the <em>bound holds</em></h2><p class="p-sum">Belief becomes a fixed map of the room, so it can be maximised over every route at once.</p><div class="p-cards n4"><div class="p-card"><span>Insight 1</span><b>Path cancels</b><p>Belief depends only on position.</p></div><div class="p-card"><span>Insight 2</span><b>Time cancels</b><p>Duration drops out of the weighting.</p></div><div class="p-card"><span>Obstacles</span><b>Odds, not belief</b><p>Survives the geodesic metric.</p></div><div class="p-card"><span>Lower end</span><b>Built, not searched</b><p>Threaded through the best cells.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>The upper end is the half no search can supply, because it quantifies over every admissible trajectory rather than over the ones somebody happened to try. No better optimiser weakens it. Two observations make that tractable.</p>
+    
+      
+      
       <p>The first is that <strong>path length cancels out of the observer's belief</strong>. What remains is a fixed field over the world: a quantity that can be computed once, independently of which trajectory is eventually drawn through it, and then maximised over the whole admissible set at once.</p>
       <p>The second concerns obstacles. The usual argument leans on the metric behaving well, and beside an obstacle the geodesic metric breaks that assumption. Rewriting belief as <strong>odds against the true goal</strong> restores it, so the bound survives in exactly the cluttered worlds that matter, rather than holding only in the open ones where the question is easy anyway.</p>
-      <p>The lower end is not searched for. It is constructed: threaded from the bound's own high-belief cells and then pulled back until it fits the path budget. That construction beats the vendored local search in 13 of 32 cases, by as much as 0.1485. It is not merely a formality to make the interval close; it is often the better trajectory of the two.</p>
-      </div>
-    </details>
-
-
-  </section>
-
-  <section class="block" id="results">
-    <h2>The <em>results</em></h2>
-    <figure>
-      <img width="1736" height="813" src="imgp/legibility-bounds-intervals.png" alt="Certified legibility intervals for eight worlds: each band runs from a circle marking a trajectory that exists to a diamond marking a bound nothing can exceed, with the shortest path marked separately for contrast" loading="lazy">
-      <figcaption>Every band is a certified interval. The circle is a trajectory that exists, the diamond is a wall nothing can cross, and the tick is the shortest path for contrast. The optimum lies inside every band, and no bound is violated.</figcaption>
-    </figure>
-    <p>Eight worlds (<code>door_pair</code>, <code>pillar_aisle</code>, <code>open_pair</code>, <code>keep_out_shortcut</code>, <code>narrow_gap</code>, <code>fan_outer</code>, <code>wall_choice</code> and <code>fan_middle</code>), each swept across a range of path budgets. Every row below shows a world at the budget where its interval is widest, which is the least flattering way to present the result:</p>
-    <details class="more">
-      <summary><span class="more-t">The detail</span><span class="more-n">110 words, about 1 min</span></summary>
-      <div class="more-b">
-      <div class="data-table-scroll">
+      <p>The lower end is not searched for. It is constructed: threaded from the bound's own high-belief cells and then pulled back until it fits the path budget. That construction beats the vendored local search in 13 of 32 cases, by as much as 0.1485. It is not merely a formality to make the interval close; it is often the better trajectory of the two.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_03"><svg class="gfig " viewBox="-24 26 781 454" role="img" aria-label="Three nested lens shapes between a start and a goal: where the robot could be a quarter of the way, halfway, and three quarters of the way through a journey of limited length. Each lens is the overlap of a circle around the start and a circle around the goal." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><polygon class="f-side ln" points="-10.2,196.0 440.1,456.0 440.1,466.4 -10.2,206.4"/>
+<polygon class="f-side ln" points="710.3,300.0 440.1,456.0 440.1,466.4 710.3,310.4"/>
+<polygon class="f-panel ln" points="260.0,40.0 710.3,300.0 440.1,456.0 -10.2,196.0"/>
+<g class="layer" style="--i:0">
+<polygon class="lensA" points="199.7,133.3 226.3,120.8 254.3,109.5 283.6,99.3 312.8,95.1 319.0,100.6 324.5,106.4 329.3,112.3 333.4,118.5 336.7,124.8 339.3,131.2 341.1,137.7 342.1,144.3 342.3,150.8 341.7,157.4 340.3,164.0 338.1,170.4 335.2,176.8 331.4,183.0 327.0,189.1 321.8,194.9 315.9,200.6 309.4,206.0 302.2,211.1 294.5,215.9 286.1,220.4 277.3,224.5 267.9,228.3 258.1,231.7 248.0,234.7 237.5,237.2 226.7,239.4 215.7,241.1 204.5,242.4 193.2,243.2 181.8,243.5 170.4,243.4 159.0,242.8 147.8,241.8 136.7,240.3 125.8,238.4 115.1,236.0 104.8,233.2 94.8,230.0 85.2,226.5 92.6,209.6 110.2,192.7 129.8,176.5 151.3,161.2 174.7,146.7"/>
+</g>
+<g class="layer" style="--i:1">
+<polygon class="lensB" points="306.9,204.4 324.6,196.2 343.3,188.6 362.8,181.8 383.1,175.8 404.1,170.7 425.7,166.4 447.7,163.0 470.1,160.5 492.7,158.9 504.4,165.6 501.6,178.7 497.3,191.6 491.4,204.3 484.0,216.8 475.0,228.9 464.7,240.6 452.9,251.9 439.9,262.7 425.5,273.0 410.0,282.6 393.3,291.6 375.6,299.8 356.9,307.4 337.3,314.2 317.0,320.2 296.0,325.3 274.5,329.6 252.4,333.0 230.0,335.5 207.4,337.1 195.7,330.4 198.5,317.3 202.9,304.4 208.8,291.7 216.2,279.2 225.1,267.1 235.4,255.4 247.2,244.1 260.3,233.3 274.6,223.0 290.2,213.4"/>
+</g>
+<g class="layer" style="--i:2">
+<polygon class="lensA" points="414.0,275.6 422.9,271.5 432.2,267.7 442.0,264.3 452.2,261.3 462.7,258.8 473.4,256.6 484.4,254.9 495.6,253.6 507.0,252.8 518.3,252.5 529.7,252.6 541.1,253.2 552.4,254.2 563.5,255.7 574.4,257.6 585.0,260.0 595.4,262.8 605.3,266.0 614.9,269.5 607.6,286.4 589.9,303.3 570.3,319.5 548.8,334.8 525.5,349.3 500.5,362.7 473.9,375.2 445.9,386.5 416.5,396.7 387.4,400.9 381.2,395.4 375.6,389.6 370.8,383.7 366.7,377.5 363.4,371.2 360.8,364.8 359.1,358.3 358.1,351.7 357.9,345.2 358.5,338.6 359.8,332.0 362.0,325.6 365.0,319.2 368.7,313.0 373.1,306.9 378.3,301.1 384.2,295.4 390.7,290.0 397.9,284.9 405.7,280.1"/>
+</g>
+<circle class="d-start" cx="178.9" cy="149.2" r="5"/>
+<circle class="d-start" cx="521.2" cy="346.8" r="5"/>
+<text class="lab" x="515.2" y="134.0" text-anchor="start">THE ROBOT MUST BE IN HERE</text>
+<polyline class="lead" points="505.2,130.0 446.1,196.0" marker-end="url(#arrow)"/>
+<text class="lab" x="104.9" y="122.0" text-anchor="end">START</text>
+<polyline class="lead" points="114.9,118.0 172.9,149.2" marker-end="url(#arrow)"/>
+<text class="lab" x="605.2" y="392.0" text-anchor="start">GOAL</text>
+<polyline class="lead" points="595.2,388.0 527.2,346.8" marker-end="url(#arrow)"/></svg></div><figcaption><b>FIG_03</b>Where the robot can be a quarter, half and three quarters of the way, given its budget. The bound takes the best belief inside each lens.</figcaption></figure></section><section class="g-ch wide" id="results" data-chapter="Results" data-no="05"><div class="g-txt g-rise"><div class="g-chno">05 · Results</div><h2 class="g-h">The <em>results</em></h2><p class="p-sum">Eight worlds, four budgets each. Every one of the 32 intervals holds.</p><div class="p-cards n4"><div class="p-card"><span>Hold</span><b>32 of 32</b><p>Zero violations.</p></div><div class="p-card"><span>Tightest</span><b>0.0064</b><p>wall_choice at 1.5.</p></div><div class="p-card"><span>Widest</span><b>0.0567</b><p>fan_middle at 1.25.</p></div><div class="p-card"><span>Built wins</span><b>13 of 32</b><p>By up to 0.1485.</p></div></div><details class="p-detail"><summary><span>The widest interval in each world</span><i></i></summary><div class="p-detail-b"><p>Eight worlds (<code>door_pair</code>, <code>pillar_aisle</code>, <code>open_pair</code>, <code>keep_out_shortcut</code>, <code>narrow_gap</code>, <code>fan_outer</code>, <code>wall_choice</code> and <code>fan_middle</code>), each swept across a range of path budgets. Every row below shows a world at the budget where its interval is widest, which is the least flattering way to present the result:</p>
+    
+      
+      
+      
       <table class="data-table">
         <caption>The widest interval in each world</caption>
         <thead><tr><th>World</th><th>Budget</th><th>Achieved</th><th>Bound</th><th>Gap</th></tr></thead>
@@ -162,56 +703,157 @@
           <tr><td>wall_choice</td><td>1.10</td><td>0.5787</td><td>0.5915</td><td>0.0128</td></tr>
         </tbody>
       </table>
-    </div>
-      <p>All 32 world and budget pairs hold, with zero violations. The narrowest gap anywhere in the suite is 0.0064. Read a row as a sentence: in <code>fan_middle</code> at a 25 per cent budget, a trajectory scoring 0.4343 exists, nothing can exceed 0.4909, and the true optimum is somewhere in between. A planner returning 0.43 in that world is not doing badly. The world is hard, and now that can be stated rather than suspected.</p>
-      </div>
-    </details>
-
-  </section>
-
-  <section class="block">
-    <h2>What safety <em>costs</em></h2>
-    <p>The same argument settles a question that comparison cannot. Adding a keep-out zone and observing that the constrained planner scores lower does not establish that the constraint cost anything: the constrained search may simply have been the worse search. Two searches can never separate those.</p>
-    <p>A bound can. If the certified ceiling with the constraint sits below the achieved floor without it, the price is real and no future optimiser recovers it. Applied to eight keep-out pairs, <strong>3 certify a positive price</strong>. The other <strong>5 certify nothing, and are reported as nothing</strong>: not as a small effect, not as a trend, but as an absence of evidence in either direction. That distinction is the reason for building the instrument.</p>
-  </section>
-
-  <section class="block">
-    <h2>What is <em>not</em> settled</h2>
-    <p>Where the remaining width lives was measured rather than argued. Refining the lattice closes 55 to 79 per cent of it, which means most of the gap is discretisation and will yield to compute.</p>
-    <details class="more">
-      <summary><span class="more-t">The detail</span><span class="more-n">470 words, about 2 min</span></summary>
-      <div class="more-b">
+    
+      <p>All 32 world and budget pairs hold, with zero violations. The narrowest gap anywhere in the suite is 0.0064. Read a row as a sentence: in <code>fan_middle</code> at a 25 per cent budget, a trajectory scoring 0.4343 exists, nothing can exceed 0.4909, and the true optimum is somewhere in between. A planner returning 0.43 in that world is not doing badly. The world is hard, and now that can be stated rather than suspected.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_04"><svg class="gfig " viewBox="-14 -14 742 625" role="img" aria-label="Thirty-two certified intervals, four per room for eight rooms, at path budgets of 1.05, 1.1, 1.25 and 1.5. Each interval runs from a trajectory that exists to a level nothing can exceed, with a tick at the shortest route. Rooms differ widely: fan_middle sits near 0.45 to 0.54, while door_pair and pillar_aisle reach above 0.85." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><line class="gridv" x1="200.0" y1="20" x2="200.0" y2="532"/>
+<text class="lab mute" x="200.0" y="556.0" text-anchor="middle">0.4</text>
+<line class="gridv" x1="300.0" y1="20" x2="300.0" y2="532"/>
+<text class="lab mute" x="300.0" y="556.0" text-anchor="middle">0.5</text>
+<line class="gridv" x1="400.0" y1="20" x2="400.0" y2="532"/>
+<text class="lab mute" x="400.0" y="556.0" text-anchor="middle">0.6</text>
+<line class="gridv" x1="500.0" y1="20" x2="500.0" y2="532"/>
+<text class="lab mute" x="500.0" y="556.0" text-anchor="middle">0.7</text>
+<line class="gridv" x1="600.0" y1="20" x2="600.0" y2="532"/>
+<text class="lab mute" x="600.0" y="556.0" text-anchor="middle">0.8</text>
+<line class="gridv" x1="700.0" y1="20" x2="700.0" y2="532"/>
+<text class="lab mute" x="700.0" y="556.0" text-anchor="middle">0.9</text>
+<text class="lab" x="182.0" y="56.0" text-anchor="end">DOOR PAIR</text>
+<g class="layer" style="--i:0"><line class="band" x1="581.9" y1="38" x2="606.9" y2="38"/><line class="tick-s" x1="520.4" y1="34" x2="520.4" y2="42"/><circle class="mk-ach" cx="581.9" cy="38" r="3.4"/><polygon class="mk-bound" points="606.9,34 610.9,38 606.9,42 602.9,38"/></g>
+<g class="layer" style="--i:0"><line class="band" x1="595.1" y1="49" x2="616.7" y2="49"/><line class="tick-s" x1="520.4" y1="45" x2="520.4" y2="53"/><circle class="mk-ach" cx="595.1" cy="49" r="3.4"/><polygon class="mk-bound" points="616.7,45 620.7,49 616.7,53 612.7,49"/></g>
+<g class="layer" style="--i:0"><line class="band" x1="650.5" y1="60" x2="657.1" y2="60"/><line class="tick-s" x1="520.4" y1="56" x2="520.4" y2="64"/><circle class="mk-ach" cx="650.5" cy="60" r="3.4"/><polygon class="mk-bound" points="657.1,56 661.1,60 657.1,64 653.1,60"/></g>
+<g class="layer" style="--i:0"><line class="band" x1="650.7" y1="71" x2="677.6" y2="71"/><line class="tick-s" x1="520.4" y1="67" x2="520.4" y2="75"/><circle class="mk-ach" cx="650.7" cy="71" r="3.4"/><polygon class="mk-bound" points="677.6,67 681.6,71 677.6,75 673.6,71"/></g>
+<text class="lab" x="182.0" y="120.0" text-anchor="end">FAN MIDDLE</text>
+<g class="layer" style="--i:1"><line class="band" x1="234.3" y1="102" x2="248.7" y2="102"/><line class="tick-s" x1="234.2" y1="98" x2="234.2" y2="106"/><circle class="mk-ach" cx="234.3" cy="102" r="3.4"/><polygon class="mk-bound" points="248.7,98 252.7,102 248.7,106 244.7,102"/></g>
+<g class="layer" style="--i:1"><line class="band" x1="234.3" y1="113" x2="259.3" y2="113"/><line class="tick-s" x1="234.2" y1="109" x2="234.2" y2="117"/><circle class="mk-ach" cx="234.3" cy="113" r="3.4"/><polygon class="mk-bound" points="259.3,109 263.3,113 259.3,117 255.3,113"/></g>
+<g class="layer" style="--i:1"><line class="band" x1="234.3" y1="124" x2="290.9" y2="124"/><line class="tick-s" x1="234.2" y1="120" x2="234.2" y2="128"/><circle class="mk-ach" cx="234.3" cy="124" r="3.4"/><polygon class="mk-bound" points="290.9,120 294.9,124 290.9,128 286.9,124"/></g>
+<g class="layer" style="--i:1"><line class="band" x1="324.8" y1="135" x2="339.4" y2="135"/><line class="tick-s" x1="234.2" y1="131" x2="234.2" y2="139"/><circle class="mk-ach" cx="324.8" cy="135" r="3.4"/><polygon class="mk-bound" points="339.4,131 343.4,135 339.4,139 335.4,135"/></g>
+<text class="lab" x="182.0" y="184.0" text-anchor="end">FAN OUTER</text>
+<g class="layer" style="--i:2"><line class="band" x1="411.2" y1="166" x2="439.3" y2="166"/><line class="tick-s" x1="301.4" y1="162" x2="301.4" y2="170"/><circle class="mk-ach" cx="411.2" cy="166" r="3.4"/><polygon class="mk-bound" points="439.3,162 443.3,166 439.3,170 435.3,166"/></g>
+<g class="layer" style="--i:2"><line class="band" x1="441.0" y1="177" x2="469.2" y2="177"/><line class="tick-s" x1="301.4" y1="173" x2="301.4" y2="181"/><circle class="mk-ach" cx="441.0" cy="177" r="3.4"/><polygon class="mk-bound" points="469.2,173 473.2,177 469.2,181 465.2,177"/></g>
+<g class="layer" style="--i:2"><line class="band" x1="489.3" y1="188" x2="505.5" y2="188"/><line class="tick-s" x1="301.4" y1="184" x2="301.4" y2="192"/><circle class="mk-ach" cx="489.3" cy="188" r="3.4"/><polygon class="mk-bound" points="505.5,184 509.5,188 505.5,192 501.5,188"/></g>
+<g class="layer" style="--i:2"><line class="band" x1="518.1" y1="199" x2="540.3" y2="199"/><line class="tick-s" x1="301.4" y1="195" x2="301.4" y2="203"/><circle class="mk-ach" cx="518.1" cy="199" r="3.4"/><polygon class="mk-bound" points="540.3,195 544.3,199 540.3,203 536.3,199"/></g>
+<text class="lab" x="182.0" y="248.0" text-anchor="end">KEEP OUT SHORTCUT</text>
+<g class="layer" style="--i:3"><line class="band" x1="587.0" y1="230" x2="606.8" y2="230"/><line class="tick-s" x1="496.8" y1="226" x2="496.8" y2="234"/><circle class="mk-ach" cx="587.0" cy="230" r="3.4"/><polygon class="mk-bound" points="606.8,226 610.8,230 606.8,234 602.8,230"/></g>
+<g class="layer" style="--i:3"><line class="band" x1="607.9" y1="241" x2="624.7" y2="241"/><line class="tick-s" x1="496.8" y1="237" x2="496.8" y2="245"/><circle class="mk-ach" cx="607.9" cy="241" r="3.4"/><polygon class="mk-bound" points="624.7,237 628.7,241 624.7,245 620.7,241"/></g>
+<g class="layer" style="--i:3"><line class="band" x1="638.6" y1="252" x2="645.3" y2="252"/><line class="tick-s" x1="496.8" y1="248" x2="496.8" y2="256"/><circle class="mk-ach" cx="638.6" cy="252" r="3.4"/><polygon class="mk-bound" points="645.3,248 649.3,252 645.3,256 641.3,252"/></g>
+<g class="layer" style="--i:3"><line class="band" x1="659.4" y1="263" x2="666.9" y2="263"/><line class="tick-s" x1="496.8" y1="259" x2="496.8" y2="267"/><circle class="mk-ach" cx="659.4" cy="263" r="3.4"/><polygon class="mk-bound" points="666.9,259 670.9,263 666.9,267 662.9,263"/></g>
+<text class="lab" x="182.0" y="312.0" text-anchor="end">NARROW GAP</text>
+<g class="layer" style="--i:4"><line class="band" x1="466.1" y1="294" x2="492.9" y2="294"/><line class="tick-s" x1="405.5" y1="290" x2="405.5" y2="298"/><circle class="mk-ach" cx="466.1" cy="294" r="3.4"/><polygon class="mk-bound" points="492.9,290 496.9,294 492.9,298 488.9,294"/></g>
+<g class="layer" style="--i:4"><line class="band" x1="476.4" y1="305" x2="503.2" y2="305"/><line class="tick-s" x1="405.5" y1="301" x2="405.5" y2="309"/><circle class="mk-ach" cx="476.4" cy="305" r="3.4"/><polygon class="mk-bound" points="503.2,301 507.2,305 503.2,309 499.2,305"/></g>
+<g class="layer" style="--i:4"><line class="band" x1="489.8" y1="316" x2="524.8" y2="316"/><line class="tick-s" x1="405.5" y1="312" x2="405.5" y2="320"/><circle class="mk-ach" cx="489.8" cy="316" r="3.4"/><polygon class="mk-bound" points="524.8,312 528.8,316 524.8,320 520.8,316"/></g>
+<g class="layer" style="--i:4"><line class="band" x1="558.4" y1="327" x2="604.1" y2="327"/><line class="tick-s" x1="405.5" y1="323" x2="405.5" y2="331"/><circle class="mk-ach" cx="558.4" cy="327" r="3.4"/><polygon class="mk-bound" points="604.1,323 608.1,327 604.1,331 600.1,327"/></g>
+<text class="lab" x="182.0" y="376.0" text-anchor="end">OPEN PAIR</text>
+<g class="layer" style="--i:5"><line class="band" x1="587.0" y1="358" x2="606.8" y2="358"/><line class="tick-s" x1="496.8" y1="354" x2="496.8" y2="362"/><circle class="mk-ach" cx="587.0" cy="358" r="3.4"/><polygon class="mk-bound" points="606.8,354 610.8,358 606.8,362 602.8,358"/></g>
+<g class="layer" style="--i:5"><line class="band" x1="607.9" y1="369" x2="624.7" y2="369"/><line class="tick-s" x1="496.8" y1="365" x2="496.8" y2="373"/><circle class="mk-ach" cx="607.9" cy="369" r="3.4"/><polygon class="mk-bound" points="624.7,365 628.7,369 624.7,373 620.7,369"/></g>
+<g class="layer" style="--i:5"><line class="band" x1="638.6" y1="380" x2="645.3" y2="380"/><line class="tick-s" x1="496.8" y1="376" x2="496.8" y2="384"/><circle class="mk-ach" cx="638.6" cy="380" r="3.4"/><polygon class="mk-bound" points="645.3,376 649.3,380 645.3,384 641.3,380"/></g>
+<g class="layer" style="--i:5"><line class="band" x1="659.4" y1="391" x2="666.9" y2="391"/><line class="tick-s" x1="496.8" y1="387" x2="496.8" y2="395"/><circle class="mk-ach" cx="659.4" cy="391" r="3.4"/><polygon class="mk-bound" points="666.9,387 670.9,391 666.9,395 662.9,391"/></g>
+<text class="lab" x="182.0" y="440.0" text-anchor="end">PILLAR AISLE</text>
+<g class="layer" style="--i:6"><line class="band" x1="602.2" y1="422" x2="620.5" y2="422"/><line class="tick-s" x1="522.2" y1="418" x2="522.2" y2="426"/><circle class="mk-ach" cx="602.2" cy="422" r="3.4"/><polygon class="mk-bound" points="620.5,418 624.5,422 620.5,426 616.5,422"/></g>
+<g class="layer" style="--i:6"><line class="band" x1="620.8" y1="433" x2="635.6" y2="433"/><line class="tick-s" x1="522.2" y1="429" x2="522.2" y2="437"/><circle class="mk-ach" cx="620.8" cy="433" r="3.4"/><polygon class="mk-bound" points="635.6,429 639.6,433 635.6,437 631.6,433"/></g>
+<g class="layer" style="--i:6"><line class="band" x1="648.0" y1="444" x2="655.1" y2="444"/><line class="tick-s" x1="522.2" y1="440" x2="522.2" y2="448"/><circle class="mk-ach" cx="648.0" cy="444" r="3.4"/><polygon class="mk-bound" points="655.1,440 659.1,444 655.1,448 651.1,444"/></g>
+<g class="layer" style="--i:6"><line class="band" x1="668.2" y1="455" x2="675.4" y2="455"/><line class="tick-s" x1="522.2" y1="451" x2="522.2" y2="459"/><circle class="mk-ach" cx="668.2" cy="455" r="3.4"/><polygon class="mk-bound" points="675.4,451 679.4,455 675.4,459 671.4,455"/></g>
+<text class="lab" x="182.0" y="504.0" text-anchor="end">WALL CHOICE</text>
+<g class="layer" style="--i:7"><line class="band" x1="369.1" y1="486" x2="380.4" y2="486"/><line class="tick-s" x1="345.7" y1="482" x2="345.7" y2="490"/><circle class="mk-ach" cx="369.1" cy="486" r="3.4"/><polygon class="mk-bound" points="380.4,482 384.4,486 380.4,490 376.4,486"/></g>
+<g class="layer" style="--i:7"><line class="band" x1="378.7" y1="497" x2="391.5" y2="497"/><line class="tick-s" x1="345.7" y1="493" x2="345.7" y2="501"/><circle class="mk-ach" cx="378.7" cy="497" r="3.4"/><polygon class="mk-bound" points="391.5,493 395.5,497 391.5,501 387.5,497"/></g>
+<g class="layer" style="--i:7"><line class="band" x1="408.4" y1="508" x2="420.3" y2="508"/><line class="tick-s" x1="345.7" y1="504" x2="345.7" y2="512"/><circle class="mk-ach" cx="408.4" cy="508" r="3.4"/><polygon class="mk-bound" points="420.3,504 424.3,508 420.3,512 416.3,508"/></g>
+<g class="layer" style="--i:7"><line class="band" x1="600.4" y1="519" x2="606.8" y2="519"/><line class="tick-s" x1="345.7" y1="515" x2="345.7" y2="523"/><circle class="mk-ach" cx="600.4" cy="519" r="3.4"/><polygon class="mk-bound" points="606.8,515 610.8,519 606.8,523 602.8,519"/></g>
+<circle class="mk-ach" cx="200" cy="588" r="5"/>
+<text class="lab" x="212.0" y="593.0" text-anchor="start">EXISTS</text>
+<polygon class="mk-bound" points="320,582 326,588 320,594 314,588"/>
+<text class="lab" x="334.0" y="593.0" text-anchor="start">NOTHING EXCEEDS</text>
+<line class="tick-s" x1="510" y1="582" x2="510" y2="594"/>
+<text class="lab mute" x="522.0" y="593.0" text-anchor="start">SHORTEST ROUTE</text></svg></div><figcaption><b>FIG_04</b>All 32 certified intervals from the committed results file. The true optimum lies inside every band.</figcaption></figure></section><section class="g-ch" id="s06" data-chapter="What safety costs" data-no="06"><div class="g-txt g-rise"><div class="g-chno">06 · What safety costs</div><h2 class="g-h">What safety <em>costs</em></h2><p class="p-sum">Two searches cannot price a safety rule. A bound can.</p><div class="p-cards n3"><div class="p-card"><span>Certified</span><b>3 of 8</b><p>Keep-out zones with a real price.</p></div><div class="p-card"><span>Largest</span><b>0.0464</b><p>pillar_aisle at 1.05.</p></div><div class="p-card"><span>Reported as</span><b>Nothing</b><p>The other 5, not as zero.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>The same argument settles a question that comparison cannot. Adding a keep-out zone and observing that the constrained planner scores lower does not establish that the constraint cost anything: the constrained search may simply have been the worse search. Two searches can never separate those.</p>
+    <p>A bound can. If the certified ceiling with the constraint sits below the achieved floor without it, the price is real and no future optimiser recovers it. Applied to eight keep-out pairs, <strong>3 certify a positive price</strong>. The other <strong>5 certify nothing, and are reported as nothing</strong>: not as a small effect, not as a trend, but as an absence of evidence in either direction. That distinction is the reason for building the instrument.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_05"><svg class="gfig " viewBox="8 3 657 353" role="img" aria-label="Three cases where respecting a keep-out region has a certified minimum price. In each, an achievable unrestricted value sits above the ceiling for every safe route, and the gap between them is the price: 0.0464, 0.0128 and 0.0070." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><line class="gridv" x1="40.0" y1="10" x2="40.0" y2="316"/>
+<text class="lab mute" x="40.0" y="338.0" text-anchor="middle">0.70</text>
+<line class="gridv" x1="215.0" y1="10" x2="215.0" y2="316"/>
+<text class="lab mute" x="215.0" y="338.0" text-anchor="middle">0.75</text>
+<line class="gridv" x1="390.0" y1="10" x2="390.0" y2="316"/>
+<text class="lab mute" x="390.0" y="338.0" text-anchor="middle">0.80</text>
+<line class="gridv" x1="565.0" y1="10" x2="565.0" y2="316"/>
+<text class="lab mute" x="565.0" y="338.0" text-anchor="middle">0.85</text>
+<text class="lab" x="40.0" y="30.0" text-anchor="start">PILLAR AISLE  ·  BUDGET 1.05</text>
+<g class="layer" style="--i:0">
+<rect class="bar-ghost2" x="40.0" y="42.0" width="195.3" height="18.0" />
+<rect class="bar-solid" x="40.0" y="66.0" width="357.7" height="18.0" />
+<rect class="zone-no" x="235.3" y="38.0" width="162.4" height="50.0" />
+</g>
+<text class="lab mute" x="227.3" y="56.0" text-anchor="end">SAFE CEILING</text>
+<text class="lab dark" x="48.0" y="80.0" text-anchor="start">ACHIEVABLE</text>
+<text class="lab warn" x="407.7" y="70.0" text-anchor="start">PRICE ≥ 0.0464</text>
+<text class="lab" x="40.0" y="122.0" text-anchor="start">KEEP-OUT SHORTCUT  ·  BUDGET 1.25</text>
+<g class="layer" style="--i:1">
+<rect class="bar-ghost2" x="40.0" y="134.0" width="428.8" height="18.0" />
+<rect class="bar-solid" x="40.0" y="158.0" width="473.6" height="18.0" />
+<rect class="zone-no" x="468.8" y="130.0" width="44.8" height="50.0" />
+</g>
+<text class="lab mute" x="460.8" y="148.0" text-anchor="end">SAFE CEILING</text>
+<text class="lab dark" x="48.0" y="172.0" text-anchor="start">ACHIEVABLE</text>
+<text class="lab warn" x="523.6" y="162.0" text-anchor="start">PRICE ≥ 0.0128</text>
+<text class="lab" x="40.0" y="214.0" text-anchor="start">KEEP-OUT SHORTCUT  ·  BUDGET 1.10</text>
+<g class="layer" style="--i:2">
+<rect class="bar-ghost2" x="40.0" y="226.0" width="353.1" height="18.0" />
+<rect class="bar-solid" x="40.0" y="250.0" width="377.6" height="18.0" />
+<rect class="zone-no" x="393.1" y="222.0" width="24.5" height="50.0" />
+</g>
+<text class="lab mute" x="385.1" y="240.0" text-anchor="end">SAFE CEILING</text>
+<text class="lab dark" x="48.0" y="264.0" text-anchor="start">ACHIEVABLE</text>
+<text class="lab warn" x="427.6" y="254.0" text-anchor="start">PRICE ≥ 0.0070</text></svg></div><figcaption><b>FIG_05</b>When the safe ceiling sits below what is achievable without the rule, the gap is a price no future optimiser recovers.</figcaption></figure></section><section class="g-ch flip" id="s07" data-chapter="What is not settled" data-no="07"><div class="g-txt g-rise"><div class="g-chno">07 · What is not settled</div><h2 class="g-h">What is <em>not settled</em></h2><p class="p-sum">The remaining width was measured, not argued. Most of it is the grid.</p><div class="p-cards n3"><div class="p-card"><span>Grid</span><b>55 to 79%</b><p>Of the gap closes with refinement.</p></div><div class="p-card"><span>Constant</span><b>1.6%</b><p>All a sharper proof bought.</p></div><div class="p-card warn"><span>Open</span><b>3.49 to 6.14</b><p>Where the true constant lies.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>Where the remaining width lives was measured rather than argued. Refining the lattice closes 55 to 79 per cent of it, which means most of the gap is discretisation and will yield to compute.</p>
+    
+      
+      
       <p>What was thought to survive was one loose constant in the obstacle argument, and this page used to name it as the highest-leverage improvement outstanding. That was wrong, and the way it was wrong is worth stating. A sharper argument brought the wrapping factor from 9.28 cell radii to 6.14, which closed 1.6 per cent of the suite's total width: twenty of the thirty two pairs draw nothing from that argument at all and cannot move however tight it becomes. Refinement is worth some forty times as much.</p>
       <p>The looseness had also been measured against a quantity the bound does not claim, between two arbitrary points of a cell rather than from a point to its own lattice point, and sampled from a box wider than the cell. Both flattered it. Corrected, the constant is loose by a factor of 6.2 rather than 3.7, and no sampled point in any world tested is separated from its own lattice point at all, so the wrapping argument never binds here. Where the width in the obstacle worlds actually lives is therefore an open question again, which is a worse position than this page previously claimed and a truer one.</p>
       <p>The ceiling on all of it: the observer model is exactly specified and exactly reproducible, and it has never been validated against people. These are therefore certified bounds on a <em>stated objective</em>, not on what a human watching the robot would actually infer. The proof is only as meaningful as the definition it quantifies over, and saying so is part of the result.</p>
       <p>The work is now written up as a six-page draft, <a href="../files/legibility-bounds-paper.pdf" target="_blank" rel="noopener">readable here</a>. It states the same headline numbers as this page (8 scenarios at 4 cost ceilings, a widest gap of 0.0567, no bound violated) and carries its own limitations section rather than leaving them to a reviewer to find. That section now includes the correction described above, and the configuration that bounds what any sharper constant could ever be worth. It was submitted to IEEE Robotics and Automation Letters in August 2026, and it is citable: DOI <a href="https://doi.org/10.5281/zenodo.21834955" target="_blank" rel="noopener">10.5281/zenodo.21834955</a>, archived under CC BY 4.0 with the code and the plain-language guide recorded as related works. That DOI resolves to whichever version is current, so a link through it does not go stale when the paper is revised. The first version predates the correction above, and still gives the wrapping factor as 9.28 and calls a sharper constant the highest-leverage improvement outstanding. It remains citable at <a href="https://doi.org/10.5281/zenodo.21834956" target="_blank" rel="noopener">10.5281/zenodo.21834956</a> rather than being quietly replaced.</p>
       <p>It was written alongside the code rather than after it, with a working log that records the state of each part. Nothing is marked done that cannot be inspected in the repository.</p>
-      <p><a href="../files/legibility-bounds-paper.pdf" target="_blank" rel="noopener">Read the preprint (PDF) &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://doi.org/10.5281/zenodo.21834955" target="_blank" rel="noopener">Cite via DOI &nearr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/munawarkazmi/legibility-bounds/blob/main/STATUS.md" target="_blank" rel="noopener">Working log &nearr;</a></p>
-      </div>
-    </details>
+      <p><a href="../files/legibility-bounds-paper.pdf" target="_blank" rel="noopener">Read the preprint (PDF) &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://doi.org/10.5281/zenodo.21834955" target="_blank" rel="noopener">Cite via DOI &nearr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/munawarkazmi/legibility-bounds/blob/main/STATUS.md" target="_blank" rel="noopener">Working log &nearr;</a></p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_06"><svg class="gfig " viewBox="-45 -13 765 261" role="img" aria-label="A number line in cell-widths. The worst detour actually measured is 0.99. The nastiest legal room forces 3.49. Today's proof promises 6.14, and the earlier proof promised 9.28. Only the stretch from 3.49 to 6.14 is slack a sharper proof could recover." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><line class="axis" x1="30" y1="110" x2="650" y2="110"/>
+<line class="axis" x1="30.0" y1="106" x2="30.0" y2="114"/>
+<text class="lab mute" x="30.0" y="206.0" text-anchor="middle">0</text>
+<line class="axis" x1="154.0" y1="106" x2="154.0" y2="114"/>
+<text class="lab mute" x="154.0" y="206.0" text-anchor="middle">2</text>
+<line class="axis" x1="278.0" y1="106" x2="278.0" y2="114"/>
+<text class="lab mute" x="278.0" y="206.0" text-anchor="middle">4</text>
+<line class="axis" x1="402.0" y1="106" x2="402.0" y2="114"/>
+<text class="lab mute" x="402.0" y="206.0" text-anchor="middle">6</text>
+<line class="axis" x1="526.0" y1="106" x2="526.0" y2="114"/>
+<text class="lab mute" x="526.0" y="206.0" text-anchor="middle">8</text>
+<line class="axis" x1="650.0" y1="106" x2="650.0" y2="114"/>
+<text class="lab mute" x="650.0" y="206.0" text-anchor="middle">10</text>
+<rect class="zone-no" x="91.4" y="92.0" width="155.0" height="36.0" />
+<rect class="zone-yes" x="246.4" y="92.0" width="164.3" height="36.0" />
+<text class="lab warn" x="91.4" y="150.0" text-anchor="start">0.99 TO 3.49: NOT SLACK. NO PROOF CAN TAKE IT.</text>
+<text class="lab" x="246.4" y="172.0" text-anchor="start">3.49 TO 6.14: WHAT A SHARPER PROOF COULD WIN</text>
+<line class="lead" x1="91.4" y1="90" x2="91.4" y2="72"/>
+<circle class="mk-ach" cx="91.4" cy="110" r="5"/>
+<text class="lab mute" x="91.4" y="58.0" text-anchor="middle">0.99  WORST DETOUR MEASURED</text>
+<line class="lead" x1="246.4" y1="90" x2="246.4" y2="28"/>
+<circle class="mk-ach" cx="246.4" cy="110" r="5"/>
+<text class="lab warn" x="246.4" y="14.0" text-anchor="middle">3.49  THE NASTIEST LEGAL ROOM</text>
+<line class="lead" x1="410.7" y1="90" x2="410.7" y2="72"/>
+<circle class="mk-ach" cx="410.7" cy="110" r="5"/>
+<text class="lab " x="410.7" y="58.0" text-anchor="middle">6.14  THE PROOF TODAY</text>
+<line class="lead" x1="605.4" y1="90" x2="605.4" y2="28"/>
+<circle class="mk-ach" cx="605.4" cy="110" r="5"/>
+<text class="lab mute" x="605.4" y="14.0" text-anchor="middle">9.28  THE PROOF BEFORE</text>
+<text class="lab mute" x="650.0" y="230.0" text-anchor="end">CELL-WIDTHS</text></svg></div><figcaption><b>FIG_06</b>The obstacle constant in cell-widths: what was measured, what no proof can beat, and what a sharper proof could still win.</figcaption></figure></section>
 
-
-
-
-
+  <section class="p-end g-rise">
+    <p>Every bound, every trajectory and every figure is regenerated from committed records, with a check that fails if any of it goes stale.</p>
+    <div class="g-actions">
+      <a class="g-btn pri" href="https://github.com/munawarkazmi/legibility-bounds" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
+      <a class="g-btn" href="legibility-bounds-guide.html">The plain-language guide</a>
+      <a class="g-btn" href="../work.html">All work</a>
+    </div>
   </section>
-
-  <footer class="footer">
-    <a href="https://github.com/munawarkazmi/legibility-bounds" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
-    &ensp;·&ensp;
-    <a href="legibility-bounds-guide.html">Plain-language guide</a>
-    &ensp;·&ensp;
-    <a href="../research.html">Back to all work</a>
-    <span class="footer-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
+  <footer class="g-foot">
+    <span>legibility-bounds · <a href="../work.html">Back to all work</a></span>
+    <span class="p-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
   </footer>
 </main>
-
 <script src="../assets/bounds-lab-data.js" defer></script>
 <script src="../assets/bounds-lab.js" defer></script>
 <script src="../assets/lab-tour.js" defer></script>
-<script src="../assets/motion.js" defer></script>
+<script src="../assets/guide.js" defer></script>
+<script src="../assets/fx.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script src="../assets/three.min.js"></script>
-<script src="../assets/scene.js"></script>
 </body>
 </html>

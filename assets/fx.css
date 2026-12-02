@@ -1,0 +1,67 @@
+/* Site-wide touches: page transitions, magnetic buttons, and the robot that lives on the site. */
+
+/* page to page: the old page lifts away, the new one settles in */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root) { animation: fx-out .26s cubic-bezier(.4,0,1,1) both; }
+  ::view-transition-new(root) { animation: fx-in .55s cubic-bezier(.2,.7,.2,1) both; }
+  ::view-transition-group(fx-bot) { animation-duration: .55s; }
+}
+@keyframes fx-out { to { opacity: 0; transform: translateY(-10px); filter: blur(4px); } }
+@keyframes fx-in { from { opacity: 0; transform: translateY(16px); filter: blur(4px); } }
+
+.fx-mag { transition: transform .28s cubic-bezier(.2,.7,.2,1); will-change: transform; }
+
+/* the robot */
+.fx-layer { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 58; overflow: visible; }
+.fx-path { fill: none; stroke: #a9b8ff; stroke-width: 1.6; stroke-dasharray: 4 6; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity .9s; }
+.fx-path.live { opacity: .85; animation: fx-march 0.8s linear infinite; }
+.fx-path.fade { opacity: 0; }
+@keyframes fx-march { to { stroke-dashoffset: -20; } }
+.fx-goal circle { fill: none; stroke: #a9b8ff; stroke-width: 1.4; }
+.fx-goal circle + circle { fill: #a9b8ff; stroke: none; }
+.fx-goal { opacity: 0; transition: opacity .4s; }
+.fx-goal.show { opacity: 1; }
+
+.fx-bot { position: fixed; left: 0; top: 0; width: 36px; height: 36px; pointer-events: none; z-index: 59; view-transition-name: fx-bot; opacity: 0; transition: opacity .5s; }
+.fx-ready .fx-bot { opacity: 1; }
+.fx-bot svg { display: block; transform-origin: 50% 50%; overflow: visible; }
+.fx-halo { fill: rgba(111,135,255,.16); animation: fx-breathe 2.6s ease-in-out infinite; transform-origin: 0 0; }
+.fx-body { fill: #6f87ff; stroke: #08090b; stroke-width: 1.5; }
+.fx-nose { fill: #c3ceff; }
+.fx-lidar { fill: #08090b; stroke: #dbe2ff; stroke-width: 1.4; }
+@keyframes fx-breathe { 50% { transform: scale(1.18); opacity: .6; } }
+.fx-tag { position: absolute; left: 40px; top: 9px; white-space: nowrap; font: 500 10.5px/1 "IBM Plex Mono", ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #a9b8ff; background: rgba(8,9,11,.86); border: 1px solid rgba(169,184,255,.22); padding: 5px 7px; opacity: 0; transform: translateY(3px); transition: opacity .3s, transform .3s; }
+.fx-tag.show { opacity: 1; transform: none; }
+.fx-tag.warn { color: #ff8a3d; border-color: rgba(255,138,61,.4); }
+.fx-bot-off .fx-bot, .fx-bot-off .fx-layer { display: none; }
+
+.fx-toggle { position: fixed; left: 16px; bottom: 16px; z-index: 60; display: inline-flex; align-items: center; gap: 8px; padding: 7px 11px; font: 500 10.5px/1 "IBM Plex Mono", ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; color: #a9b8ff; background: rgba(8,9,11,.78); border: 1px solid rgba(169,184,255,.25); cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); transition: border-color .2s, color .2s; }
+.fx-toggle:hover { border-color: #a9b8ff; color: #fff; }
+.fx-toggle i { width: 7px; height: 7px; border-radius: 50%; background: #4cd08a; box-shadow: 0 0 0 3px rgba(76,208,138,.18); }
+.fx-toggle[aria-pressed="false"] i { background: #5d6475; box-shadow: none; }
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) { .fx-toggle, .fx-bot, .fx-layer { display: none !important; } }
+@media print { .fx-toggle, .fx-bot, .fx-layer { display: none !important; } }
+
+/* home arrival */
+.fx-intro { position: fixed; inset: 0; z-index: 100; background: #08090b; cursor: pointer; transition: clip-path .85s cubic-bezier(.7,0,.2,1), opacity .85s; clip-path: inset(0 0 0 0); }
+.fx-intro svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.fx-intro.leaving { clip-path: inset(0 0 100% 0); }
+.fx-i-wall { fill: #1a2140; stroke: rgba(169,184,255,.45); stroke-width: 1; }
+.fx-i-cell { fill: rgba(111,135,255,.22); }
+.fx-i-route { fill: none; stroke: #fff; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 6px rgba(169,184,255,.8)); }
+.fx-i-start { fill: #a9b8ff; }
+.fx-i-goal { fill: none; stroke: #a9b8ff; stroke-width: 1.6; }
+.fx-i-goal2 { fill: #a9b8ff; }
+.fx-intro.arrived .fx-i-goal { animation: fx-ping .6s ease-out; }
+@keyframes fx-ping { from { r: 14; opacity: 1; } to { r: 40; opacity: 0; } }
+.fx-i-read { position: absolute; left: clamp(20px, 5vw, 72px); bottom: clamp(24px, 6vh, 64px); display: flex; align-items: baseline; gap: 14px; font-family: "IBM Plex Mono", ui-monospace, monospace; text-transform: uppercase; letter-spacing: .14em; font-size: 11.5px; color: #8d93a1; }
+.fx-i-k { color: #a9b8ff; }
+.fx-i-n { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 56px; letter-spacing: 0; color: #f4f3ef; min-width: 3ch; }
+.fx-i-skip { position: absolute; right: clamp(20px, 5vw, 72px); bottom: clamp(24px, 6vh, 64px); font: 500 10.5px "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: #5d6475; }
+.fx-intro-on body { overflow: hidden; }
+.fx-words h1 .fx-word { display: inline-block; opacity: 0; transform: translateY(.35em); filter: blur(6px); transition: opacity .7s, transform .9s cubic-bezier(.2,.7,.2,1), filter .7s; transition-delay: calc(var(--w) * 70ms + 150ms); }
+.fx-revealed h1 .fx-word { opacity: 1; transform: none; filter: none; }
+.fx-bot.left .fx-tag { left: auto; right: 40px; }
+.fx-i-read, .fx-i-skip { background: rgba(8,9,11,.88); padding: 10px 14px; border: 1px solid rgba(169,184,255,.14); }

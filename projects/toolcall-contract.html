@@ -21,12 +21,15 @@
 <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png">
-<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/source-serif-4-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-500-latin.woff2" crossorigin>
 <script>document.documentElement.setAttribute("data-theme","dark")</script>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="project.css">
 <link rel="stylesheet" href="../assets/premium.css">
+<link rel="stylesheet" href="../assets/guide.css">
+<link rel="stylesheet" href="../assets/project-page.css">
+<link rel="stylesheet" href="../assets/fx.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,37 +54,92 @@
 </script>
 </head>
 <body>
-
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><a class="keep" href="../files/Kazmi_Resume.pdf">Resume</a><a class="keep" href="../files/Kazmi_CV.pdf">CV</a></div></div></header>
+<main class="g p-page" id="main-content">
+  <div class="g-bar" aria-hidden="true"><b>CONTRACT</b><span class="t">toolcall-contract</span><a class="hide-s" href="#try">Try it</a><a class="hide-s" href="https://github.com/munawarkazmi/toolcall-contract" target="_blank" rel="noopener">GitHub</a><i></i></div>
 
-<main class="wrap" id="main-content">
-  <header class="hero">
-    <div class="live3"><canvas id="scene3" data-scene="gates" role="img" aria-label="A robot passing two gates and being stopped at a third."></canvas></div>
-    <div class="eyebrow">LLM Agents · Structured Output · Python / jsonschema Differential</div>
-    <p class="fact-line"><span>Sole developer</span><span>Jul to Aug 2026</span><span>complete, oracle agreement asserted in CI</span></p>
-    <h1>Tool calls that look right <em>and silently aren't</em></h1>
-    <p class="lede">LLMs emit structured tool calls that mostly parse, type-check, and validate, and still break the contract. This is my navigation shield's architecture applied to tool calls: a deterministic two-layer validator, an independent oracle, and the finding that the failures live above the schema.</p>
-    <div class="cta-row">
-      <a class="btn-primary" href="#try">Try it here</a>
-      <a class="btn-secondary" href="https://github.com/munawarkazmi/toolcall-contract" target="_blank" rel="noopener">View on GitHub</a>
+  <header class="g-mast p-mast" id="top-project">
+    <div>
+      <div class="g-kicker"><span>Project</span><span>LLM agents · structured output</span></div>
+      <h1>Tool calls that look right <em>and silently aren't</em></h1>
+      <p class="p-lede">Tool calls that parse, type-check and validate, and still break the contract. A second layer catches them.</p>
+      <div class="g-actions p-ctas"><a class="g-btn pri" href="#try">Try it here</a><a class="g-btn" href="https://github.com/munawarkazmi/toolcall-contract" target="_blank" rel="noopener">View on GitHub</a></div>
+      <p class="p-sub"><a href="toolcall-contract-guide.html">Read the plain-language guide</a><a href="#results">Jump to results</a></p>
+      <p class="p-facts"><span>Sole developer</span><span>Jul to Aug 2026</span><span>Complete, oracle agreement asserted in CI</span></p>
     </div>
-    <div class="hero-links">
-      <a href="toolcall-contract-guide.html">Read the plain-language guide</a>
-      <a href="#results">Jump to results</a>
-    </div>
-    <div class="metric-row">
-      <div class="metric"><div class="metric-num">25,000/25,000</div><div class="metric-label">fuzzed structural verdicts in agreement with the pinned jsonschema oracle</div></div>
-      <div class="metric"><div class="metric-num">0</div><div class="metric-label">on both cells the design rests on, validator disagreements and invalid-marked-valid, CI-enforced on both tiers</div></div>
-      <div class="metric"><div class="metric-num">7 &middot; 5</div><div class="metric-label">schema-valid contract violations by qwen2.5-7B and llama-3.3-70B on the same 40 tasks (0 schema breaks by either)</div></div>
-    </div>
+    <figure class="g-mast-fig g-fig" style="position:relative;top:0"><svg class="gfig tall" viewBox="-101 154 942 547" role="img" aria-label="An exploded stack. On top, the model's tool call to pick up a green cylinder. In the middle, the schema check, every line ticked. At the bottom, the catalogue of objects that actually exist, with an empty dashed ring where the green cylinder would be." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><polyline class="guide" points="211.2,215.1 211.2,556.1"/>
+<polyline class="guide" points="468.4,242.6 468.4,583.6"/>
+<polyline class="guide" points="363.6,303.1 363.6,644.1"/>
+<g class="layer" style="--i:2">
+<polygon class="f-side ln" points="211.2,560.5 363.6,648.5 363.6,655.1 211.2,567.1"/>
+<polygon class="f-side ln" points="468.4,588.0 363.6,648.5 363.6,655.1 468.4,594.6"/>
+<polygon class="f-panel ln" points="316.0,500.0 468.4,588.0 363.6,648.5 211.2,560.5"/>
+<polygon class="f-side2 ln" points="330.0,527.5 330.0,528.2 329.8,528.9 329.5,529.5 329.1,530.2 328.6,530.8 328.0,531.4 327.3,531.9 326.5,532.5 325.6,532.9 324.6,533.3 323.6,533.7 322.5,534.0 321.4,534.2 320.3,534.4 319.1,534.5 317.9,534.5 316.7,534.5 315.5,534.4 314.4,534.2 313.3,534.0 312.2,533.7 311.2,533.3 310.2,532.9 309.3,532.5 308.5,531.9 307.8,531.4 307.2,530.8 306.7,530.2 306.3,529.5 306.0,528.9 305.8,528.2 305.8,527.5 305.8,512.1 305.8,512.8 306.0,513.5 306.3,514.1 306.7,514.8 307.2,515.4 307.8,516.0 308.5,516.5 309.3,517.1 310.2,517.5 311.2,517.9 312.2,518.3 313.3,518.6 314.4,518.8 315.5,519.0 316.7,519.1 317.9,519.1 319.1,519.1 320.3,519.0 321.4,518.8 322.5,518.6 323.6,518.3 324.6,517.9 325.6,517.5 326.5,517.1 327.3,516.5 328.0,516.0 328.6,515.4 329.1,514.8 329.5,514.1 329.8,513.5 330.0,512.8 330.0,512.1"/>
+<polygon class="f-tint ln" points="326.5,517.1 325.6,517.5 324.6,517.9 323.6,518.3 322.5,518.6 321.4,518.8 320.3,519.0 319.1,519.1 317.9,519.1 316.7,519.1 315.5,519.0 314.4,518.8 313.3,518.6 312.2,518.3 311.2,517.9 310.2,517.5 309.3,517.1 308.5,516.5 307.8,516.0 307.2,515.4 306.7,514.8 306.3,514.1 306.0,513.5 305.8,512.8 305.8,512.1 305.8,511.4 306.0,510.7 306.3,510.1 306.7,509.4 307.2,508.8 307.8,508.2 308.5,507.7 309.3,507.1 310.2,506.7 311.2,506.3 312.2,505.9 313.3,505.6 314.4,505.4 315.5,505.2 316.7,505.1 317.9,505.1 319.1,505.1 320.3,505.2 321.4,505.4 322.5,505.6 323.6,505.9 324.6,506.3 325.6,506.7 326.5,507.1 327.3,507.7 328.0,508.2 328.6,508.8 329.1,509.4 329.5,510.1 329.8,510.7 330.0,511.4 330.0,512.1 330.0,512.8 329.8,513.5 329.5,514.1 329.1,514.8 328.6,515.4 328.0,516.0 327.3,516.5"/>
+<polygon class="f-side2 ln" points="362.4,546.2 362.4,546.9 362.2,547.6 361.9,548.2 361.5,548.9 361.0,549.5 360.4,550.1 359.7,550.6 358.9,551.1 358.0,551.6 357.0,552.0 356.0,552.4 354.9,552.7 353.8,552.9 352.7,553.1 351.5,553.2 350.3,553.2 349.1,553.2 347.9,553.1 346.8,552.9 345.7,552.7 344.6,552.4 343.6,552.0 342.6,551.6 341.7,551.1 340.9,550.6 340.2,550.1 339.6,549.5 339.1,548.9 338.7,548.2 338.4,547.6 338.2,546.9 338.2,546.2 338.2,530.8 338.2,531.5 338.4,532.2 338.7,532.8 339.1,533.5 339.6,534.1 340.2,534.7 340.9,535.2 341.7,535.8 342.6,536.2 343.6,536.6 344.6,537.0 345.7,537.3 346.8,537.5 347.9,537.7 349.1,537.8 350.3,537.8 351.5,537.8 352.7,537.7 353.8,537.5 354.9,537.3 356.0,537.0 357.0,536.6 358.0,536.2 358.9,535.8 359.7,535.2 360.4,534.7 361.0,534.1 361.5,533.5 361.9,532.8 362.2,532.2 362.4,531.5 362.4,530.8"/>
+<polygon class="f-tint ln" points="358.9,535.8 358.0,536.2 357.0,536.6 356.0,537.0 354.9,537.3 353.8,537.5 352.7,537.7 351.5,537.8 350.3,537.8 349.1,537.8 347.9,537.7 346.8,537.5 345.7,537.3 344.6,537.0 343.6,536.6 342.6,536.2 341.7,535.8 340.9,535.2 340.2,534.7 339.6,534.1 339.1,533.5 338.7,532.8 338.4,532.2 338.2,531.5 338.2,530.8 338.2,530.1 338.4,529.4 338.7,528.8 339.1,528.1 339.6,527.5 340.2,526.9 340.9,526.4 341.7,525.9 342.6,525.4 343.6,525.0 344.6,524.6 345.7,524.3 346.8,524.1 347.9,523.9 349.1,523.8 350.3,523.8 351.5,523.8 352.7,523.9 353.8,524.1 354.9,524.3 356.0,524.6 357.0,525.0 358.0,525.4 358.9,525.9 359.7,526.4 360.4,526.9 361.0,527.5 361.5,528.1 361.9,528.8 362.2,529.4 362.4,530.1 362.4,530.8 362.4,531.5 362.2,532.2 361.9,532.8 361.5,533.5 361.0,534.1 360.4,534.7 359.7,535.2"/>
+<polygon class="f-side2 ln" points="394.8,564.9 394.8,565.6 394.6,566.3 394.3,566.9 393.9,567.6 393.4,568.2 392.8,568.8 392.1,569.3 391.3,569.9 390.4,570.3 389.4,570.7 388.4,571.1 387.3,571.4 386.2,571.6 385.0,571.8 383.9,571.9 382.7,571.9 381.5,571.9 380.3,571.8 379.2,571.6 378.0,571.4 377.0,571.1 375.9,570.7 375.0,570.3 374.1,569.9 373.3,569.3 372.6,568.8 372.0,568.2 371.5,567.6 371.1,566.9 370.8,566.3 370.6,565.6 370.6,564.9 370.6,549.5 370.6,550.2 370.8,550.9 371.1,551.5 371.5,552.2 372.0,552.8 372.6,553.4 373.3,553.9 374.1,554.5 375.0,554.9 375.9,555.3 377.0,555.7 378.0,556.0 379.2,556.2 380.3,556.4 381.5,556.5 382.7,556.5 383.9,556.5 385.0,556.4 386.2,556.2 387.3,556.0 388.4,555.7 389.4,555.3 390.4,554.9 391.3,554.5 392.1,553.9 392.8,553.4 393.4,552.8 393.9,552.2 394.3,551.5 394.6,550.9 394.8,550.2 394.8,549.5"/>
+<polygon class="f-solid ln" points="391.3,554.5 390.4,554.9 389.4,555.3 388.4,555.7 387.3,556.0 386.2,556.2 385.0,556.4 383.9,556.5 382.7,556.5 381.5,556.5 380.3,556.4 379.2,556.2 378.0,556.0 377.0,555.7 375.9,555.3 375.0,554.9 374.1,554.5 373.3,553.9 372.6,553.4 372.0,552.8 371.5,552.2 371.1,551.5 370.8,550.9 370.6,550.2 370.6,549.5 370.6,548.8 370.8,548.1 371.1,547.5 371.5,546.8 372.0,546.2 372.6,545.6 373.3,545.1 374.1,544.6 375.0,544.1 375.9,543.7 377.0,543.3 378.0,543.0 379.2,542.8 380.3,542.6 381.5,542.5 382.7,542.5 383.9,542.5 385.0,542.6 386.2,542.8 387.3,543.0 388.4,543.3 389.4,543.7 390.4,544.1 391.3,544.6 392.1,545.1 392.8,545.6 393.4,546.2 393.9,546.8 394.3,547.5 394.6,548.1 394.8,548.8 394.8,549.5 394.8,550.2 394.6,550.9 394.3,551.5 393.9,552.2 393.4,552.8 392.8,553.4 392.1,553.9"/>
+<polygon class="f-side2 ln" points="295.7,547.3 295.7,548.0 295.5,548.7 295.2,549.3 294.8,550.0 294.3,550.6 293.7,551.2 293.0,551.7 292.2,552.2 291.3,552.7 290.3,553.1 289.3,553.5 288.3,553.8 287.1,554.0 286.0,554.2 284.8,554.3 283.6,554.3 282.4,554.3 281.2,554.2 280.1,554.0 279.0,553.8 277.9,553.5 276.9,553.1 275.9,552.7 275.0,552.2 274.2,551.7 273.5,551.2 272.9,550.6 272.4,550.0 272.0,549.3 271.7,548.7 271.5,548.0 271.5,547.3 271.5,531.9 271.5,532.6 271.7,533.3 272.0,533.9 272.4,534.6 272.9,535.2 273.5,535.8 274.2,536.3 275.0,536.9 275.9,537.3 276.9,537.7 277.9,538.1 279.0,538.4 280.1,538.6 281.2,538.8 282.4,538.9 283.6,538.9 284.8,538.9 286.0,538.8 287.1,538.6 288.3,538.4 289.3,538.1 290.3,537.7 291.3,537.3 292.2,536.9 293.0,536.3 293.7,535.8 294.3,535.2 294.8,534.6 295.2,533.9 295.5,533.3 295.7,532.6 295.7,531.9"/>
+<polygon class="f-tint ln" points="292.2,536.9 291.3,537.3 290.3,537.7 289.3,538.1 288.3,538.4 287.1,538.6 286.0,538.8 284.8,538.9 283.6,538.9 282.4,538.9 281.2,538.8 280.1,538.6 279.0,538.4 277.9,538.1 276.9,537.7 275.9,537.3 275.0,536.9 274.2,536.3 273.5,535.8 272.9,535.2 272.4,534.6 272.0,533.9 271.7,533.3 271.5,532.6 271.5,531.9 271.5,531.2 271.7,530.5 272.0,529.9 272.4,529.2 272.9,528.6 273.5,528.0 274.2,527.5 275.0,527.0 275.9,526.5 276.9,526.1 277.9,525.7 279.0,525.4 280.1,525.2 281.2,525.0 282.4,524.9 283.6,524.9 284.8,524.9 286.0,525.0 287.1,525.2 288.3,525.4 289.3,525.7 290.3,526.1 291.3,526.5 292.2,527.0 293.0,527.5 293.7,528.0 294.3,528.6 294.8,529.2 295.2,529.9 295.5,530.5 295.7,531.2 295.7,531.9 295.7,532.6 295.5,533.3 295.2,533.9 294.8,534.6 294.3,535.2 293.7,535.8 293.0,536.3"/>
+<polygon class="f-side2 ln" points="328.1,566.0 328.1,566.7 327.9,567.4 327.6,568.0 327.2,568.7 326.7,569.3 326.1,569.9 325.4,570.4 324.6,571.0 323.7,571.4 322.7,571.8 321.7,572.2 320.6,572.5 319.5,572.7 318.4,572.9 317.2,573.0 316.0,573.0 314.8,573.0 313.6,572.9 312.5,572.7 311.4,572.5 310.3,572.2 309.3,571.8 308.3,571.4 307.4,571.0 306.6,570.4 305.9,569.9 305.3,569.3 304.8,568.7 304.4,568.0 304.1,567.4 303.9,566.7 303.9,566.0 303.9,550.6 303.9,551.3 304.1,552.0 304.4,552.6 304.8,553.3 305.3,553.9 305.9,554.5 306.6,555.0 307.4,555.6 308.3,556.0 309.3,556.4 310.3,556.8 311.4,557.1 312.5,557.3 313.6,557.5 314.8,557.6 316.0,557.6 317.2,557.6 318.4,557.5 319.5,557.3 320.6,557.1 321.7,556.8 322.7,556.4 323.7,556.0 324.6,555.6 325.4,555.0 326.1,554.5 326.7,553.9 327.2,553.3 327.6,552.6 327.9,552.0 328.1,551.3 328.1,550.6"/>
+<polygon class="f-solid ln" points="324.6,555.6 323.7,556.0 322.7,556.4 321.7,556.8 320.6,557.1 319.5,557.3 318.4,557.5 317.2,557.6 316.0,557.6 314.8,557.6 313.6,557.5 312.5,557.3 311.4,557.1 310.3,556.8 309.3,556.4 308.3,556.0 307.4,555.6 306.6,555.0 305.9,554.5 305.3,553.9 304.8,553.3 304.4,552.6 304.1,552.0 303.9,551.3 303.9,550.6 303.9,549.9 304.1,549.2 304.4,548.6 304.8,547.9 305.3,547.3 305.9,546.7 306.6,546.2 307.4,545.6 308.3,545.2 309.3,544.8 310.3,544.4 311.4,544.1 312.5,543.9 313.6,543.7 314.8,543.6 316.0,543.6 317.2,543.6 318.4,543.7 319.5,543.9 320.6,544.1 321.7,544.4 322.7,544.8 323.7,545.2 324.6,545.6 325.4,546.2 326.1,546.7 326.7,547.3 327.2,547.9 327.6,548.6 327.9,549.2 328.1,549.9 328.1,550.6 328.1,551.3 327.9,552.0 327.6,552.6 327.2,553.3 326.7,553.9 326.1,554.5 325.4,555.0"/>
+<polygon class="f-side2 ln" points="360.5,584.7 360.5,585.4 360.3,586.1 360.0,586.7 359.6,587.4 359.1,588.0 358.5,588.6 357.8,589.1 357.0,589.6 356.1,590.1 355.1,590.5 354.1,590.9 353.0,591.2 351.9,591.4 350.8,591.6 349.6,591.7 348.4,591.7 347.2,591.7 346.0,591.6 344.9,591.4 343.7,591.2 342.7,590.9 341.7,590.5 340.7,590.1 339.8,589.6 339.0,589.1 338.3,588.6 337.7,588.0 337.2,587.4 336.8,586.7 336.5,586.1 336.3,585.4 336.3,584.7 336.3,569.3 336.3,570.0 336.5,570.7 336.8,571.3 337.2,572.0 337.7,572.6 338.3,573.2 339.0,573.7 339.8,574.2 340.7,574.7 341.7,575.1 342.7,575.5 343.7,575.8 344.9,576.0 346.0,576.2 347.2,576.3 348.4,576.3 349.6,576.3 350.8,576.2 351.9,576.0 353.0,575.8 354.1,575.5 355.1,575.1 356.1,574.7 357.0,574.2 357.8,573.7 358.5,573.2 359.1,572.6 359.6,572.0 360.0,571.3 360.3,570.7 360.5,570.0 360.5,569.3"/>
+<polygon class="f-tint ln" points="357.0,574.2 356.1,574.7 355.1,575.1 354.1,575.5 353.0,575.8 351.9,576.0 350.8,576.2 349.6,576.3 348.4,576.3 347.2,576.3 346.0,576.2 344.9,576.0 343.7,575.8 342.7,575.5 341.7,575.1 340.7,574.7 339.8,574.2 339.0,573.7 338.3,573.2 337.7,572.6 337.2,572.0 336.8,571.3 336.5,570.7 336.3,570.0 336.3,569.3 336.3,568.6 336.5,567.9 336.8,567.3 337.2,566.6 337.7,566.0 338.3,565.4 339.0,564.9 339.8,564.4 340.7,563.9 341.7,563.5 342.7,563.1 343.7,562.8 344.9,562.6 346.0,562.4 347.2,562.3 348.4,562.3 349.6,562.3 350.8,562.4 351.9,562.6 353.0,562.8 354.1,563.1 355.1,563.5 356.1,563.9 357.0,564.4 357.8,564.9 358.5,565.4 359.1,566.0 359.6,566.6 360.0,567.3 360.3,567.9 360.5,568.6 360.5,569.3 360.5,570.0 360.3,570.7 360.0,571.3 359.6,572.0 359.1,572.6 358.5,573.2 357.8,573.7"/>
+<g class="pulse">
+<polygon class="ghostring" points="371.3,624.1 370.3,624.6 369.2,625.0 368.1,625.4 366.9,625.8 365.6,626.0 364.4,626.2 363.0,626.3 361.7,626.4 360.4,626.3 359.1,626.2 357.8,626.0 356.6,625.8 355.4,625.4 354.2,625.0 353.2,624.6 352.2,624.1 351.3,623.5 350.5,622.9 349.8,622.2 349.3,621.6 348.8,620.8 348.5,620.1 348.3,619.3 348.3,618.6 348.3,617.8 348.5,617.1 348.8,616.3 349.3,615.6 349.8,614.9 350.5,614.3 351.3,613.6 352.2,613.1 353.2,612.6 354.2,612.1 355.4,611.7 356.6,611.4 357.8,611.1 359.1,611.0 360.4,610.8 361.7,610.8 363.0,610.8 364.4,611.0 365.6,611.1 366.9,611.4 368.1,611.7 369.2,612.1 370.3,612.6 371.3,613.1 372.1,613.6 372.9,614.3 373.6,614.9 374.2,615.6 374.6,616.3 374.9,617.1 375.1,617.8 375.2,618.6 375.1,619.3 374.9,620.1 374.6,620.8 374.2,621.6 373.6,622.2 372.9,622.9 372.1,623.5"/>
+</g>
+<text class="lab" x="600.0" y="598.0" text-anchor="start">LAYER 2: WHAT EXISTS</text>
+<polyline class="lead" points="590.0,594.0 474.4,588.0" marker-end="url(#arrow)"/>
+<text class="lab warn" x="150.0" y="682.8" text-anchor="end">NO GREEN CYLINDER. CAUGHT.</text>
+<polyline class="lead" points="160.0,678.8 355.7,618.8" marker-end="url(#arrow)"/>
+</g>
+<g class="layer" style="--i:1">
+<polygon class="f-side ln" points="211.2,362.5 363.6,450.5 363.6,455.3 211.2,367.3"/>
+<polygon class="f-side ln" points="468.4,390.0 363.6,450.5 363.6,455.3 468.4,394.8"/>
+<polygon class="f-panel ln" points="316.0,302.0 468.4,390.0 363.6,450.5 211.2,362.5"/>
+<polygon class="slot" points="319.8,321.8 399.8,368.0 388.4,374.6 308.4,328.4"/>
+<polyline class="okline" points="409.4,380.1 411.3,387.8 436.0,386.7"/>
+<polygon class="slot" points="298.9,333.9 378.9,380.1 367.4,386.7 287.4,340.5"/>
+<polyline class="okline" points="388.4,392.2 390.3,399.9 415.1,398.8"/>
+<polygon class="slot" points="277.9,346.0 357.9,392.2 346.5,398.8 266.5,352.6"/>
+<polyline class="okline" points="367.4,404.3 369.3,412.0 394.1,410.9"/>
+<polygon class="slot" points="256.9,358.1 337.0,404.3 325.5,410.9 245.5,364.7"/>
+<polyline class="okline" points="346.5,416.4 348.4,424.1 373.2,423.0"/>
+<text class="lab" x="600.0" y="400.0" text-anchor="start">LAYER 1: SHAPE. ALL PASS.</text>
+<polyline class="lead" points="590.0,396.0 474.4,390.0" marker-end="url(#arrow)"/>
+<text class="lab" x="150.0" y="366.5" text-anchor="end">TOOL, FIELDS, TYPES</text>
+<polyline class="lead" points="160.0,362.5 205.2,362.5" marker-end="url(#arrow)"/>
+</g>
+<g class="layer" style="--i:0">
+<polygon class="f-side ln" points="245.5,215.1 352.2,276.7 352.2,279.3 245.5,217.7"/>
+<polygon class="f-side ln" points="434.1,229.4 352.2,276.7 352.2,279.3 434.1,232.0"/>
+<polygon class="f-panel ln" points="327.4,167.8 434.1,229.4 352.2,276.7 245.5,215.1"/>
+<polyline class="sheetline" points="319.8,183.2 405.5,232.7"/>
+<polyline class="sheetline" points="302.7,193.1 371.3,232.7"/>
+<polyline class="sheetline" points="285.5,203.0 371.3,252.5"/>
+<polyline class="sheetline" points="268.4,212.9 337.0,252.5"/>
+<text class="lab" x="150.0" y="219.1" text-anchor="end">THE MODEL’S TOOL CALL</text>
+<polyline class="lead" points="160.0,215.1 239.5,215.1" marker-end="url(#arrow)"/>
+<text class="lab code" x="600.0" y="239.4" text-anchor="start">pick green_cylinder</text>
+<polyline class="lead" points="590.0,235.4 440.1,229.4" marker-end="url(#arrow)"/>
+</g></svg><figcaption><b>FIG_01</b>One tool call, checked twice: the shape is perfect; the object it names does not exist.</figcaption></figure>
   </header>
 
-  <section class="block" id="try">
-    <h2>Try the <em>validator</em></h2>
-    <p>Both layers, running here on the committed responses. Pick a task and a model and the text is the model's reply exactly as recorded; the validator classifies it as you read. Then edit the call: rename the tool, break the schema, point it at a waypoint that does not exist, and watch which layer catches it. The 40 tasks and the eight-tool catalog are the repository's own.</p>
-    <p class="lab-story">It opens on task 28, "Pick up the green cylinder", with qwen's reply. The call parses, names a real tool and satisfies its schema, so a schema check would pass it. The contract layer does not: there is no green cylinder in the object catalog.</p>
-    <figure class="lab" id="contractLab" hidden>
+  <div class="g-rule" aria-hidden="true"></div>
+  <div class="g-nums"><div class="g-num g-rise"><b>25,000</b><span>fuzzed verdicts, all agreeing with the oracle</span></div><div class="g-num g-rise"><b>0</b><span>schema breaks by either model</span></div><div class="g-num g-rise"><b>7 · 5</b><span>contract violations above the schema</span></div><div class="g-num g-rise"><b>0</b><span>invalid calls marked valid</span></div></div>
+
+  
+<section class="g-lab" id="try" data-chapter="Try the validator" data-no="01">
+  <div class="g-txt g-rise">
+    <div class="g-badge">Live, running in this page</div>
+    <h2 class="g-h">Both layers, <em>running here.</em></h2>
+    <p class="p-sum">The committed replies, classified as you read. Then try to sneak a bad call past.</p>
+    <ol class="p-steps"><li>Pick a task and a model.</li><li>Read the reply exactly as recorded.</li><li>See which layer catches it, if either.</li><li>Edit the call and break it yourself.</li></ol>
+    
+  </div>
+  <figure class="lab" id="contractLab" hidden>
       <div class="lab-bar">
         <select class="lab-select" id="cl-model" aria-label="Model"><option value="qwen">qwen2.5-7b-instruct</option><option value="llama">llama-3.3-70b-versatile</option></select>
         <select class="lab-select cl-task" id="cl-task" aria-label="Task"></select>
@@ -103,140 +161,236 @@
       <p class="visually-hidden" id="cl-said" aria-live="polite"></p>
       <figcaption class="lab-note">A port of validator.py, structural.py and semantic.py, with the structural layer keeping the pinned oracle's sharp edges: a boolean is not a number, 1.0 is an integer, true and 1 are different enum members. tools/test_contract_lab.js requires the committed bucket counts for both models and the committed label on all 262 constructed cases.</figcaption>
     </figure>
-  </section>
-
-
-  <section class="block">
-    <h2>The <em>two layers</em></h2>
-    <p>The <strong>structural layer</strong> (does the call parse, name a real tool, satisfy its JSON Schema?) is a standard-library checker with zero runtime dependencies, differentially tested against the mature <code>jsonschema</code> package, pinned exactly. On every structural verdict, every committed and fuzzed case, both checkers run and must agree; a disagreement is a bug in one of them, reported and never smoothed over. The tests assert the oracle's sharp edges by name: <code>bool</code> is not a number, <code>1.0</code> is a valid integer, <code>True</code> is not a member of <code>enum [1]</code>.</p>
-    <p>The <strong>semantic layer</strong> carries the contract rules a schema does not: referential integrity against live catalogs, mutually exclusive parameters, parameters required together or in order, conditionals. It is declared as data beside each tool, and it is where the real failures concentrated.</p>
-    <figure>
-      <svg class="diagram" role="img" aria-label="Flowchart: LLM output is parsed, checked against the tool catalog, run through the structural layer twice (hand-written checker and jsonschema oracle, with a disagreement cell that must stay empty), then the semantic contract layer; buckets are parse failure, unknown tool, schema violation, semantic violation, and valid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
-  <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#81838B"/>
-    </marker>
-    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#6E86E6"/>
-    </marker>
-    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#FB8E46"/>
-    </marker>
-  </defs>
-  <rect width="980" height="500" fill="none"/>
-  <text x="490" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#E3E5ED">The two-layer contract check (as implemented in toolcall_contract/validator.py)</text>
-
-  <!-- model output -->
-  <rect x="30" y="70" width="170" height="66" rx="12" fill="#222329" stroke="#BEC6E7" stroke-width="2"/>
-  <text x="115" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#E3E5ED">LLM output</text>
-  <text x="115" y="118" text-anchor="middle" font-size="11" fill="#92949C">free text</text>
-
-  <!-- extract -->
-  <rect x="250" y="70" width="180" height="66" rx="12" fill="#1B1C20" stroke="#33343A" stroke-width="2"/>
-  <text x="340" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#E3E5ED">Extract tool call</text>
-  <text x="340" y="118" text-anchor="middle" font-size="10.5" fill="#92949C">balanced-JSON scan, deterministic</text>
-
-  <!-- known tool -->
-  <rect x="480" y="70" width="180" height="66" rx="12" fill="#1B1C20" stroke="#33343A" stroke-width="2"/>
-  <text x="570" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#E3E5ED">Tool exists?</text>
-  <text x="570" y="118" text-anchor="middle" font-size="10.5" fill="#92949C">committed tool catalog</text>
-
-  <!-- structural: dual box -->
-  <rect x="330" y="190" width="330" height="86" rx="12" fill="#24262C"/>
-  <text x="495" y="216" text-anchor="middle" font-size="13.5" font-weight="700" fill="#DAE1FF">Structural layer - run TWICE</text>
-  <text x="495" y="236" text-anchor="middle" font-size="11" fill="#B9BBC3">hand-written stdlib checker (documented subset)</text>
-  <text x="495" y="253" text-anchor="middle" font-size="11" fill="#B9BBC3">independent oracle: jsonschema 4.19.2, pinned</text>
-  <text x="495" y="269" text-anchor="middle" font-size="10.5" fill="#8D8F97">types · required · enum · ranges · extra properties</text>
-
-  <!-- disagreement -->
-  <rect x="720" y="190" width="230" height="86" rx="12" fill="#28170B" stroke="#FB8E46" stroke-width="2"/>
-  <text x="835" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#FB8E46">validator_disagreement</text>
-  <text x="835" y="240" text-anchor="middle" font-size="10.5" fill="#FB8E46">the differential invariant:</text>
-  <text x="835" y="256" text-anchor="middle" font-size="10.5" fill="#FB8E46">must be 0, fails CI</text>
-
-  <!-- semantic -->
-  <rect x="330" y="330" width="330" height="86" rx="12" fill="#24262C"/>
-  <text x="495" y="356" text-anchor="middle" font-size="13.5" font-weight="700" fill="#DAE1FF">Semantic layer - the contract</text>
-  <text x="495" y="376" text-anchor="middle" font-size="11" fill="#B9BBC3">catalog refs · mutual exclusion · required together</text>
-  <text x="495" y="393" text-anchor="middle" font-size="11" fill="#B9BBC3">ordering · conditionals</text>
-  <text x="495" y="409" text-anchor="middle" font-size="10.5" fill="#8D8F97">where the real failures concentrated (7/40 qwen calls)</text>
-
-  <!-- valid -->
-  <rect x="740" y="330" width="210" height="86" rx="12" fill="#131728" stroke="#6E86E6" stroke-width="2"/>
-  <text x="845" y="362" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6E86E6">valid</text>
-  <text x="845" y="382" text-anchor="middle" font-size="10.5" fill="#92949C">contract satisfied - says nothing</text>
-  <text x="845" y="398" text-anchor="middle" font-size="10.5" fill="#92949C">about task-appropriateness (non-goal)</text>
-
-  <!-- reject buckets, left column -->
-  <rect x="30" y="190" width="230" height="40" rx="10" fill="#1B1C20" stroke="#81838B" stroke-width="1.6"/>
-  <text x="145" y="215" text-anchor="middle" font-size="12" font-weight="700" fill="#92949C">parse_failure</text>
-  <rect x="30" y="244" width="230" height="40" rx="10" fill="#1B1C20" stroke="#81838B" stroke-width="1.6"/>
-  <text x="145" y="269" text-anchor="middle" font-size="12" font-weight="700" fill="#92949C">unknown_tool (hallucinated)</text>
-  <rect x="30" y="298" width="230" height="40" rx="10" fill="#1B1C20" stroke="#81838B" stroke-width="1.6"/>
-  <text x="145" y="323" text-anchor="middle" font-size="12" font-weight="700" fill="#92949C">schema_violation</text>
-  <rect x="30" y="352" width="230" height="40" rx="10" fill="#1B1C20" stroke="#81838B" stroke-width="1.6"/>
-  <text x="145" y="377" text-anchor="middle" font-size="12" font-weight="700" fill="#92949C">semantic_violation</text>
-
-  <!-- arrows -->
-  <line x1="200" y1="103" x2="242" y2="103" stroke="#81838B" stroke-width="2.5" marker-end="url(#arr)"/>
-  <line x1="430" y1="103" x2="472" y2="103" stroke="#81838B" stroke-width="2.5" marker-end="url(#arr)"/>
-  <path d="M 340 136 L 340 160 L 145 160 L 145 182" fill="none" stroke="#81838B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
-  <text x="238" y="155" text-anchor="middle" font-size="10.5" fill="#8D8F97">no call found</text>
-  <path d="M 480 120 L 145 240 " fill="none" stroke="#81838B" stroke-width="0" />
-  <path d="M 490 136 L 490 160 L 262 264 " fill="none" stroke="#81838B" stroke-width="0"/>
-  <path d="M 505 136 L 505 158 L 268 264" fill="none" stroke="#81838B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
-  <text x="415" y="168" text-anchor="middle" font-size="10.5" fill="#8D8F97">no such tool</text>
-  <line x1="570" y1="136" x2="530" y2="182" stroke="#81838B" stroke-width="2.5" marker-end="url(#arr)"/>
-  <line x1="660" y1="233" x2="712" y2="233" stroke="#FB8E46" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrRed)"/>
-  <text x="686" y="222" text-anchor="middle" font-size="10" fill="#FB8E46">differ</text>
-  <path d="M 330 250 L 268 318" fill="none" stroke="#81838B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
-  <text x="322" y="295" text-anchor="middle" font-size="10.5" fill="#8D8F97">both say invalid</text>
-  <line x1="495" y1="276" x2="495" y2="322" stroke="#81838B" stroke-width="2.5" marker-end="url(#arr)"/>
-  <text x="560" y="303" text-anchor="middle" font-size="10.5" fill="#92949C">both say valid</text>
-  <path d="M 330 385 L 268 380" fill="none" stroke="#81838B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
-  <text x="299" y="370" text-anchor="middle" font-size="10.5" fill="#8D8F97">breaks a rule</text>
-  <line x1="660" y1="373" x2="732" y2="373" stroke="#6E86E6" stroke-width="2.5" marker-end="url(#arrGreen)"/>
-  <text x="696" y="362" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6E86E6">passes</text>
-
-  <text x="490" y="472" text-anchor="middle" font-size="12" fill="#8D8F97">Design diagram - bucket names are the pre-registered taxonomy; the counts live in the results, not here (the 7/40 note cites the committed qwen dataset).</text>
-</svg>
-      <figcaption>The pre-registered taxonomy as a pipeline. The structural layer runs twice by design, the hand-written checker beside the independent oracle, and their disagreement cell is a load-bearing zero that fails CI. Bucket counts live in the results, never in the diagram.</figcaption>
-    </figure>
-  </section>
-
-  <section class="block" id="results">
-    <h2>The <em>results</em></h2>
-    <figure>
-      <img width="1265" height="550" src="imgp/toolcall_qwen_layers.png" alt="Left: all 40 qwen tool calls by bucket: 32 valid, 1 parse failure, 0 unknown tools, 0 schema violations, 7 semantic violations. Right: a schema-level check passes 39 of 40 calls while the full contract passes 32" loading="lazy">
-      <figcaption>Forty natural robot-operations tasks, one call each from qwen2.5:7b-instruct at temperature 0, raw responses committed and replayed deterministically in CI. The model never hallucinated a tool and never broke a schema, and still produced seven contract violations: nonexistent entities transcribed faithfully into well-typed calls, copied contradictions in time windows and geofences, a dangling conditional.</figcaption>
-    </figure>
-    <p>The headline is the right panel: <strong>a schema-level check, which is what most agent frameworks do, passes 39 of 40 of this model's calls. The contract passes 32.</strong> Everything substantive lived above the schema, which is the thesis of the repository, demonstrated on committed data.</p>
-    <details class="more">
-      <summary><span class="more-t">The detail</span><span class="more-n">252 words, about 1 min</span></summary>
-      <div class="more-b">
+</section><section class="g-ch" id="s02" data-chapter="The two layers" data-no="02"><div class="g-txt g-rise"><div class="g-chno">02 · The two layers</div><h2 class="g-h">The <em>two layers</em></h2><p class="p-sum">Shape first, then meaning. The first is where most frameworks stop.</p><div class="p-cards n3"><div class="p-card"><span>Layer 1</span><b>Structure</b><p>Parses, real tool, valid schema.</p></div><div class="p-card"><span>Oracle</span><b>jsonschema</b><p>25,000 of 25,000 agree.</p></div><div class="p-card"><span>Layer 2</span><b>Contract</b><p>Exists, consistent, complete.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>The <strong>structural layer</strong> (does the call parse, name a real tool, satisfy its JSON Schema?) is a standard-library checker with zero runtime dependencies, differentially tested against the mature <code>jsonschema</code> package, pinned exactly. On every structural verdict, every committed and fuzzed case, both checkers run and must agree; a disagreement is a bug in one of them, reported and never smoothed over. The tests assert the oracle's sharp edges by name: <code>bool</code> is not a number, <code>1.0</code> is a valid integer, <code>True</code> is not a member of <code>enum [1]</code>.</p>
+    <p>The <strong>semantic layer</strong> carries the contract rules a schema does not: referential integrity against live catalogs, mutually exclusive parameters, parameters required together or in order, conditionals. It is declared as data beside each tool, and it is where the real failures concentrated.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_02"><svg class="gfig " viewBox="-4 3 665 315" role="img" aria-label="Two rows of checks. Layer one, the shape: does it parse, does the tool exist, are the fields and types right. It agrees with an independent library on all 25,000 random cases. Layer two, the contract: does the thing exist, do the numbers agree, are conditional requirements met, are exclusive options combined." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><text class="lab" x="10.0" y="30.0" text-anchor="start">LAYER 1 · THE SHAPE</text>
+<rect class="chip" x="10.0" y="48.0" width="150.0" height="56.0" />
+<text class="code" x="85.0" y="82.0" text-anchor="middle">Parses?</text>
+<rect class="chip" x="170.0" y="48.0" width="150.0" height="56.0" />
+<text class="code" x="245.0" y="82.0" text-anchor="middle">Tool exists?</text>
+<rect class="chip" x="330.0" y="48.0" width="150.0" height="56.0" />
+<text class="code" x="405.0" y="82.0" text-anchor="middle">Fields and types?</text>
+<text class="lab mute" x="10.0" y="130.0" text-anchor="start">AGREES WITH AN INDEPENDENT LIBRARY ON 25,000 OF 25,000</text>
+<text class="lab" x="10.0" y="200.0" text-anchor="start">LAYER 2 · THE CONTRACT</text>
+<rect class="chip-on" x="10.0" y="218.0" width="150.0" height="56.0" />
+<text class="code dark" x="85.0" y="252.0" text-anchor="middle">Does it exist?</text>
+<rect class="chip-on" x="170.0" y="218.0" width="150.0" height="56.0" />
+<text class="code dark" x="245.0" y="252.0" text-anchor="middle">Do numbers agree?</text>
+<rect class="chip-on" x="330.0" y="218.0" width="150.0" height="56.0" />
+<text class="code dark" x="405.0" y="252.0" text-anchor="middle">Conditions met?</text>
+<rect class="chip-on" x="490.0" y="218.0" width="150.0" height="56.0" />
+<text class="code dark" x="565.0" y="252.0" text-anchor="middle">Exclusive options?</text>
+<text class="lab mute" x="10.0" y="300.0" text-anchor="start">THE QUESTIONS A SCHEMA CANNOT ASK</text></svg></div><figcaption><b>FIG_02</b>Two layers. The failures turn out to live in the second.</figcaption></figure></section><section class="g-ch wide" id="results" data-chapter="Results" data-no="03"><div class="g-txt g-rise"><div class="g-chno">03 · Results</div><h2 class="g-h">The <em>results</em></h2><p class="p-sum">Both models filled in the form perfectly, and still sent commands that could not be right.</p><div class="p-cards n4"><div class="p-card"><span>Schema check</span><b>39 of 40</b><p>Passes, for both models.</p></div><div class="p-card warn"><span>qwen2.5 7B</span><b>7</b><p>Contract violations.</p></div><div class="p-card warn"><span>llama-3.3 70B</span><b>5</b><p>Contract violations.</p></div><div class="p-card"><span>Invented tools</span><b>0</b><p>By either model.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>The headline is the right panel: <strong>a schema-level check, which is what most agent frameworks do, passes 39 of 40 of this model's calls. The contract passes 32.</strong> Everything substantive lived above the schema, which is the thesis of the repository, demonstrated on committed data.</p>
+    
+      
+      
       <p>The result held on a second model. The same forty tasks put to <strong>llama-3.3-70b-versatile</strong> (temperature 0, hosted), a model with ten times the parameters, produced <strong>zero schema violations and five contract violations</strong>: the same three failure families as the 7B model (nonexistent entities transcribed faithfully, a delivery scheduled to end before it starts, a zone rule with no zone). A schema-level check again passes 39 of 40. One detail: both models' single parse failure is the <em>same task</em>. Asked to rotate a camera no tool controls, qwen emitted an empty object and llama wrote a prose refusal naming the missing capability. Neither invented a tool.</p>
       <p>The boundary, with committed examples: the model also <em>silently substituted</em> impossible requests into contract-valid calls: "warehouse 3" became an existing waypoint, "5 m/s" became 0.5, "turn the robot off" became a status report. Those land in <code>valid</code>, because they satisfy the contract. Whether a call matches the user's <em>intent</em> is a task-appropriateness axis this validator pre-declared as a non-goal. Those cases are why the axes exist separately, and why merging them into one "valid" score would misreport both.</p>
-      <p>Behind these results: a 262-case constructed tier with every label confirmed by the oracle before it counts, dataset regeneration diff-checked in CI, and the 25,000-pair seeded differential, deterministic on purpose because an asserted count must not drift. These are facts about two models, a 7B and a 70B, each at one temperature on the same n=40, reported per model and never averaged, worded that way everywhere.</p>
-      </div>
-    </details>
+      <p>Behind these results: a 262-case constructed tier with every label confirmed by the oracle before it counts, dataset regeneration diff-checked in CI, and the 25,000-pair seeded differential, deterministic on purpose because an asserted count must not drift. These are facts about two models, a 7B and a 70B, each at one temperature on the same n=40, reported per model and never averaged, worded that way everywhere.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_03"><svg class="gfig " viewBox="6 -7 569 435" role="img" aria-label="Forty tool calls per model, drawn as tiles. Under the schema check, 39 of 40 pass for each model. Under the contract check, the small model has 8 rejected and the large model 6." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><text class="lab" x="20.0" y="20.0" text-anchor="start">SMALL MODEL</text>
+<text class="lab mute" x="20.0" y="44.0" text-anchor="start">SCHEMA CHECK</text>
+<rect class="tile-ok pop" x="20.0" y="56.0" width="22.0" height="22.0" style="--d:0ms"/>
+<rect class="tile-ok pop" x="47.0" y="56.0" width="22.0" height="22.0" style="--d:18ms"/>
+<rect class="tile-ok pop" x="74.0" y="56.0" width="22.0" height="22.0" style="--d:36ms"/>
+<rect class="tile-ok pop" x="101.0" y="56.0" width="22.0" height="22.0" style="--d:54ms"/>
+<rect class="tile-ok pop" x="128.0" y="56.0" width="22.0" height="22.0" style="--d:72ms"/>
+<rect class="tile-ok pop" x="155.0" y="56.0" width="22.0" height="22.0" style="--d:90ms"/>
+<rect class="tile-ok pop" x="182.0" y="56.0" width="22.0" height="22.0" style="--d:108ms"/>
+<rect class="tile-ok pop" x="209.0" y="56.0" width="22.0" height="22.0" style="--d:126ms"/>
+<rect class="tile-ok pop" x="20.0" y="83.0" width="22.0" height="22.0" style="--d:144ms"/>
+<rect class="tile-ok pop" x="47.0" y="83.0" width="22.0" height="22.0" style="--d:162ms"/>
+<rect class="tile-ok pop" x="74.0" y="83.0" width="22.0" height="22.0" style="--d:180ms"/>
+<rect class="tile-ok pop" x="101.0" y="83.0" width="22.0" height="22.0" style="--d:198ms"/>
+<rect class="tile-ok pop" x="128.0" y="83.0" width="22.0" height="22.0" style="--d:216ms"/>
+<rect class="tile-ok pop" x="155.0" y="83.0" width="22.0" height="22.0" style="--d:234ms"/>
+<rect class="tile-ok pop" x="182.0" y="83.0" width="22.0" height="22.0" style="--d:252ms"/>
+<rect class="tile-ok pop" x="209.0" y="83.0" width="22.0" height="22.0" style="--d:270ms"/>
+<rect class="tile-ok pop" x="20.0" y="110.0" width="22.0" height="22.0" style="--d:288ms"/>
+<rect class="tile-ok pop" x="47.0" y="110.0" width="22.0" height="22.0" style="--d:306ms"/>
+<rect class="tile-ok pop" x="74.0" y="110.0" width="22.0" height="22.0" style="--d:324ms"/>
+<rect class="tile-ok pop" x="101.0" y="110.0" width="22.0" height="22.0" style="--d:342ms"/>
+<rect class="tile-ok pop" x="128.0" y="110.0" width="22.0" height="22.0" style="--d:360ms"/>
+<rect class="tile-ok pop" x="155.0" y="110.0" width="22.0" height="22.0" style="--d:378ms"/>
+<rect class="tile-ok pop" x="182.0" y="110.0" width="22.0" height="22.0" style="--d:396ms"/>
+<rect class="tile-ok pop" x="209.0" y="110.0" width="22.0" height="22.0" style="--d:414ms"/>
+<rect class="tile-ok pop" x="20.0" y="137.0" width="22.0" height="22.0" style="--d:432ms"/>
+<rect class="tile-ok pop" x="47.0" y="137.0" width="22.0" height="22.0" style="--d:450ms"/>
+<rect class="tile-ok pop" x="74.0" y="137.0" width="22.0" height="22.0" style="--d:468ms"/>
+<rect class="tile-ok pop" x="101.0" y="137.0" width="22.0" height="22.0" style="--d:486ms"/>
+<rect class="tile-ok pop" x="128.0" y="137.0" width="22.0" height="22.0" style="--d:504ms"/>
+<rect class="tile-ok pop" x="155.0" y="137.0" width="22.0" height="22.0" style="--d:522ms"/>
+<rect class="tile-ok pop" x="182.0" y="137.0" width="22.0" height="22.0" style="--d:540ms"/>
+<rect class="tile-ok pop" x="209.0" y="137.0" width="22.0" height="22.0" style="--d:558ms"/>
+<rect class="tile-ok pop" x="20.0" y="164.0" width="22.0" height="22.0" style="--d:576ms"/>
+<rect class="tile-ok pop" x="47.0" y="164.0" width="22.0" height="22.0" style="--d:594ms"/>
+<rect class="tile-ok pop" x="74.0" y="164.0" width="22.0" height="22.0" style="--d:612ms"/>
+<rect class="tile-ok pop" x="101.0" y="164.0" width="22.0" height="22.0" style="--d:630ms"/>
+<rect class="tile-ok pop" x="128.0" y="164.0" width="22.0" height="22.0" style="--d:648ms"/>
+<rect class="tile-ok pop" x="155.0" y="164.0" width="22.0" height="22.0" style="--d:666ms"/>
+<rect class="tile-ok pop" x="182.0" y="164.0" width="22.0" height="22.0" style="--d:684ms"/>
+<rect class="tile-trap pop" x="209.0" y="164.0" width="22.0" height="22.0" style="--d:702ms"/>
+<text class="lab mute" x="20.0" y="236.0" text-anchor="start">CONTRACT CHECK</text>
+<rect class="tile-ok pop" x="20.0" y="248.0" width="22.0" height="22.0" style="--d:0ms"/>
+<rect class="tile-ok pop" x="47.0" y="248.0" width="22.0" height="22.0" style="--d:18ms"/>
+<rect class="tile-ok pop" x="74.0" y="248.0" width="22.0" height="22.0" style="--d:36ms"/>
+<rect class="tile-ok pop" x="101.0" y="248.0" width="22.0" height="22.0" style="--d:54ms"/>
+<rect class="tile-ok pop" x="128.0" y="248.0" width="22.0" height="22.0" style="--d:72ms"/>
+<rect class="tile-ok pop" x="155.0" y="248.0" width="22.0" height="22.0" style="--d:90ms"/>
+<rect class="tile-ok pop" x="182.0" y="248.0" width="22.0" height="22.0" style="--d:108ms"/>
+<rect class="tile-ok pop" x="209.0" y="248.0" width="22.0" height="22.0" style="--d:126ms"/>
+<rect class="tile-ok pop" x="20.0" y="275.0" width="22.0" height="22.0" style="--d:144ms"/>
+<rect class="tile-ok pop" x="47.0" y="275.0" width="22.0" height="22.0" style="--d:162ms"/>
+<rect class="tile-ok pop" x="74.0" y="275.0" width="22.0" height="22.0" style="--d:180ms"/>
+<rect class="tile-ok pop" x="101.0" y="275.0" width="22.0" height="22.0" style="--d:198ms"/>
+<rect class="tile-ok pop" x="128.0" y="275.0" width="22.0" height="22.0" style="--d:216ms"/>
+<rect class="tile-ok pop" x="155.0" y="275.0" width="22.0" height="22.0" style="--d:234ms"/>
+<rect class="tile-ok pop" x="182.0" y="275.0" width="22.0" height="22.0" style="--d:252ms"/>
+<rect class="tile-ok pop" x="209.0" y="275.0" width="22.0" height="22.0" style="--d:270ms"/>
+<rect class="tile-ok pop" x="20.0" y="302.0" width="22.0" height="22.0" style="--d:288ms"/>
+<rect class="tile-ok pop" x="47.0" y="302.0" width="22.0" height="22.0" style="--d:306ms"/>
+<rect class="tile-ok pop" x="74.0" y="302.0" width="22.0" height="22.0" style="--d:324ms"/>
+<rect class="tile-ok pop" x="101.0" y="302.0" width="22.0" height="22.0" style="--d:342ms"/>
+<rect class="tile-ok pop" x="128.0" y="302.0" width="22.0" height="22.0" style="--d:360ms"/>
+<rect class="tile-ok pop" x="155.0" y="302.0" width="22.0" height="22.0" style="--d:378ms"/>
+<rect class="tile-ok pop" x="182.0" y="302.0" width="22.0" height="22.0" style="--d:396ms"/>
+<rect class="tile-ok pop" x="209.0" y="302.0" width="22.0" height="22.0" style="--d:414ms"/>
+<rect class="tile-ok pop" x="20.0" y="329.0" width="22.0" height="22.0" style="--d:432ms"/>
+<rect class="tile-ok pop" x="47.0" y="329.0" width="22.0" height="22.0" style="--d:450ms"/>
+<rect class="tile-ok pop" x="74.0" y="329.0" width="22.0" height="22.0" style="--d:468ms"/>
+<rect class="tile-ok pop" x="101.0" y="329.0" width="22.0" height="22.0" style="--d:486ms"/>
+<rect class="tile-ok pop" x="128.0" y="329.0" width="22.0" height="22.0" style="--d:504ms"/>
+<rect class="tile-ok pop" x="155.0" y="329.0" width="22.0" height="22.0" style="--d:522ms"/>
+<rect class="tile-ok pop" x="182.0" y="329.0" width="22.0" height="22.0" style="--d:540ms"/>
+<rect class="tile-ok pop" x="209.0" y="329.0" width="22.0" height="22.0" style="--d:558ms"/>
+<rect class="tile-trap pop" x="20.0" y="356.0" width="22.0" height="22.0" style="--d:576ms"/>
+<rect class="tile-trap pop" x="47.0" y="356.0" width="22.0" height="22.0" style="--d:594ms"/>
+<rect class="tile-trap pop" x="74.0" y="356.0" width="22.0" height="22.0" style="--d:612ms"/>
+<rect class="tile-trap pop" x="101.0" y="356.0" width="22.0" height="22.0" style="--d:630ms"/>
+<rect class="tile-trap pop" x="128.0" y="356.0" width="22.0" height="22.0" style="--d:648ms"/>
+<rect class="tile-trap pop" x="155.0" y="356.0" width="22.0" height="22.0" style="--d:666ms"/>
+<rect class="tile-trap pop" x="182.0" y="356.0" width="22.0" height="22.0" style="--d:684ms"/>
+<rect class="tile-trap pop" x="209.0" y="356.0" width="22.0" height="22.0" style="--d:702ms"/>
+<text class="lab" x="20.0" y="200.0" text-anchor="start">39 PASS, 1 DOES NOT</text>
+<text class="lab warn" x="20.0" y="410.0" text-anchor="start">8 REJECTED</text>
+<text class="lab" x="350.0" y="20.0" text-anchor="start">LARGE MODEL</text>
+<text class="lab mute" x="350.0" y="44.0" text-anchor="start">SCHEMA CHECK</text>
+<rect class="tile-ok pop" x="350.0" y="56.0" width="22.0" height="22.0" style="--d:0ms"/>
+<rect class="tile-ok pop" x="377.0" y="56.0" width="22.0" height="22.0" style="--d:18ms"/>
+<rect class="tile-ok pop" x="404.0" y="56.0" width="22.0" height="22.0" style="--d:36ms"/>
+<rect class="tile-ok pop" x="431.0" y="56.0" width="22.0" height="22.0" style="--d:54ms"/>
+<rect class="tile-ok pop" x="458.0" y="56.0" width="22.0" height="22.0" style="--d:72ms"/>
+<rect class="tile-ok pop" x="485.0" y="56.0" width="22.0" height="22.0" style="--d:90ms"/>
+<rect class="tile-ok pop" x="512.0" y="56.0" width="22.0" height="22.0" style="--d:108ms"/>
+<rect class="tile-ok pop" x="539.0" y="56.0" width="22.0" height="22.0" style="--d:126ms"/>
+<rect class="tile-ok pop" x="350.0" y="83.0" width="22.0" height="22.0" style="--d:144ms"/>
+<rect class="tile-ok pop" x="377.0" y="83.0" width="22.0" height="22.0" style="--d:162ms"/>
+<rect class="tile-ok pop" x="404.0" y="83.0" width="22.0" height="22.0" style="--d:180ms"/>
+<rect class="tile-ok pop" x="431.0" y="83.0" width="22.0" height="22.0" style="--d:198ms"/>
+<rect class="tile-ok pop" x="458.0" y="83.0" width="22.0" height="22.0" style="--d:216ms"/>
+<rect class="tile-ok pop" x="485.0" y="83.0" width="22.0" height="22.0" style="--d:234ms"/>
+<rect class="tile-ok pop" x="512.0" y="83.0" width="22.0" height="22.0" style="--d:252ms"/>
+<rect class="tile-ok pop" x="539.0" y="83.0" width="22.0" height="22.0" style="--d:270ms"/>
+<rect class="tile-ok pop" x="350.0" y="110.0" width="22.0" height="22.0" style="--d:288ms"/>
+<rect class="tile-ok pop" x="377.0" y="110.0" width="22.0" height="22.0" style="--d:306ms"/>
+<rect class="tile-ok pop" x="404.0" y="110.0" width="22.0" height="22.0" style="--d:324ms"/>
+<rect class="tile-ok pop" x="431.0" y="110.0" width="22.0" height="22.0" style="--d:342ms"/>
+<rect class="tile-ok pop" x="458.0" y="110.0" width="22.0" height="22.0" style="--d:360ms"/>
+<rect class="tile-ok pop" x="485.0" y="110.0" width="22.0" height="22.0" style="--d:378ms"/>
+<rect class="tile-ok pop" x="512.0" y="110.0" width="22.0" height="22.0" style="--d:396ms"/>
+<rect class="tile-ok pop" x="539.0" y="110.0" width="22.0" height="22.0" style="--d:414ms"/>
+<rect class="tile-ok pop" x="350.0" y="137.0" width="22.0" height="22.0" style="--d:432ms"/>
+<rect class="tile-ok pop" x="377.0" y="137.0" width="22.0" height="22.0" style="--d:450ms"/>
+<rect class="tile-ok pop" x="404.0" y="137.0" width="22.0" height="22.0" style="--d:468ms"/>
+<rect class="tile-ok pop" x="431.0" y="137.0" width="22.0" height="22.0" style="--d:486ms"/>
+<rect class="tile-ok pop" x="458.0" y="137.0" width="22.0" height="22.0" style="--d:504ms"/>
+<rect class="tile-ok pop" x="485.0" y="137.0" width="22.0" height="22.0" style="--d:522ms"/>
+<rect class="tile-ok pop" x="512.0" y="137.0" width="22.0" height="22.0" style="--d:540ms"/>
+<rect class="tile-ok pop" x="539.0" y="137.0" width="22.0" height="22.0" style="--d:558ms"/>
+<rect class="tile-ok pop" x="350.0" y="164.0" width="22.0" height="22.0" style="--d:576ms"/>
+<rect class="tile-ok pop" x="377.0" y="164.0" width="22.0" height="22.0" style="--d:594ms"/>
+<rect class="tile-ok pop" x="404.0" y="164.0" width="22.0" height="22.0" style="--d:612ms"/>
+<rect class="tile-ok pop" x="431.0" y="164.0" width="22.0" height="22.0" style="--d:630ms"/>
+<rect class="tile-ok pop" x="458.0" y="164.0" width="22.0" height="22.0" style="--d:648ms"/>
+<rect class="tile-ok pop" x="485.0" y="164.0" width="22.0" height="22.0" style="--d:666ms"/>
+<rect class="tile-ok pop" x="512.0" y="164.0" width="22.0" height="22.0" style="--d:684ms"/>
+<rect class="tile-trap pop" x="539.0" y="164.0" width="22.0" height="22.0" style="--d:702ms"/>
+<text class="lab mute" x="350.0" y="236.0" text-anchor="start">CONTRACT CHECK</text>
+<rect class="tile-ok pop" x="350.0" y="248.0" width="22.0" height="22.0" style="--d:0ms"/>
+<rect class="tile-ok pop" x="377.0" y="248.0" width="22.0" height="22.0" style="--d:18ms"/>
+<rect class="tile-ok pop" x="404.0" y="248.0" width="22.0" height="22.0" style="--d:36ms"/>
+<rect class="tile-ok pop" x="431.0" y="248.0" width="22.0" height="22.0" style="--d:54ms"/>
+<rect class="tile-ok pop" x="458.0" y="248.0" width="22.0" height="22.0" style="--d:72ms"/>
+<rect class="tile-ok pop" x="485.0" y="248.0" width="22.0" height="22.0" style="--d:90ms"/>
+<rect class="tile-ok pop" x="512.0" y="248.0" width="22.0" height="22.0" style="--d:108ms"/>
+<rect class="tile-ok pop" x="539.0" y="248.0" width="22.0" height="22.0" style="--d:126ms"/>
+<rect class="tile-ok pop" x="350.0" y="275.0" width="22.0" height="22.0" style="--d:144ms"/>
+<rect class="tile-ok pop" x="377.0" y="275.0" width="22.0" height="22.0" style="--d:162ms"/>
+<rect class="tile-ok pop" x="404.0" y="275.0" width="22.0" height="22.0" style="--d:180ms"/>
+<rect class="tile-ok pop" x="431.0" y="275.0" width="22.0" height="22.0" style="--d:198ms"/>
+<rect class="tile-ok pop" x="458.0" y="275.0" width="22.0" height="22.0" style="--d:216ms"/>
+<rect class="tile-ok pop" x="485.0" y="275.0" width="22.0" height="22.0" style="--d:234ms"/>
+<rect class="tile-ok pop" x="512.0" y="275.0" width="22.0" height="22.0" style="--d:252ms"/>
+<rect class="tile-ok pop" x="539.0" y="275.0" width="22.0" height="22.0" style="--d:270ms"/>
+<rect class="tile-ok pop" x="350.0" y="302.0" width="22.0" height="22.0" style="--d:288ms"/>
+<rect class="tile-ok pop" x="377.0" y="302.0" width="22.0" height="22.0" style="--d:306ms"/>
+<rect class="tile-ok pop" x="404.0" y="302.0" width="22.0" height="22.0" style="--d:324ms"/>
+<rect class="tile-ok pop" x="431.0" y="302.0" width="22.0" height="22.0" style="--d:342ms"/>
+<rect class="tile-ok pop" x="458.0" y="302.0" width="22.0" height="22.0" style="--d:360ms"/>
+<rect class="tile-ok pop" x="485.0" y="302.0" width="22.0" height="22.0" style="--d:378ms"/>
+<rect class="tile-ok pop" x="512.0" y="302.0" width="22.0" height="22.0" style="--d:396ms"/>
+<rect class="tile-ok pop" x="539.0" y="302.0" width="22.0" height="22.0" style="--d:414ms"/>
+<rect class="tile-ok pop" x="350.0" y="329.0" width="22.0" height="22.0" style="--d:432ms"/>
+<rect class="tile-ok pop" x="377.0" y="329.0" width="22.0" height="22.0" style="--d:450ms"/>
+<rect class="tile-ok pop" x="404.0" y="329.0" width="22.0" height="22.0" style="--d:468ms"/>
+<rect class="tile-ok pop" x="431.0" y="329.0" width="22.0" height="22.0" style="--d:486ms"/>
+<rect class="tile-ok pop" x="458.0" y="329.0" width="22.0" height="22.0" style="--d:504ms"/>
+<rect class="tile-ok pop" x="485.0" y="329.0" width="22.0" height="22.0" style="--d:522ms"/>
+<rect class="tile-ok pop" x="512.0" y="329.0" width="22.0" height="22.0" style="--d:540ms"/>
+<rect class="tile-ok pop" x="539.0" y="329.0" width="22.0" height="22.0" style="--d:558ms"/>
+<rect class="tile-ok pop" x="350.0" y="356.0" width="22.0" height="22.0" style="--d:576ms"/>
+<rect class="tile-ok pop" x="377.0" y="356.0" width="22.0" height="22.0" style="--d:594ms"/>
+<rect class="tile-trap pop" x="404.0" y="356.0" width="22.0" height="22.0" style="--d:612ms"/>
+<rect class="tile-trap pop" x="431.0" y="356.0" width="22.0" height="22.0" style="--d:630ms"/>
+<rect class="tile-trap pop" x="458.0" y="356.0" width="22.0" height="22.0" style="--d:648ms"/>
+<rect class="tile-trap pop" x="485.0" y="356.0" width="22.0" height="22.0" style="--d:666ms"/>
+<rect class="tile-trap pop" x="512.0" y="356.0" width="22.0" height="22.0" style="--d:684ms"/>
+<rect class="tile-trap pop" x="539.0" y="356.0" width="22.0" height="22.0" style="--d:702ms"/>
+<text class="lab" x="350.0" y="200.0" text-anchor="start">39 PASS, 1 DOES NOT</text>
+<text class="lab warn" x="350.0" y="410.0" text-anchor="start">6 REJECTED</text></svg></div><figcaption><b>FIG_03</b>Each tile is one call. The rejections only appear in the contract layer.</figcaption></figure></section><section class="g-ch flip" id="s04" data-chapter="The line it will not cross" data-no="04"><div class="g-txt g-rise"><div class="g-chno">04 · The line it will not cross</div><h2 class="g-h">The line it <em>will not cross</em></h2><p class="p-sum">Valid is not the same as meant. The validator says so, instead of scoring across the line.</p><div class="p-cards n3"><div class="p-card"><span>Asked</span><b>warehouse_3</b><p>Went to storage_a.</p></div><div class="p-card"><span>Asked</span><b>5 m/s</b><p>Set 0.5, silently.</p></div><div class="p-card"><span>Asked</span><b>Turn off</b><p>Sent a battery report.</p></div></div></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_04"><svg class="gfig " viewBox="6 -13 698 301" role="img" aria-label="Three requests and what the model silently sent instead: go to warehouse 3 became go to storage_a; a speed limit of 5 metres per second became 0.5; turn the robot off became a battery report. Each is a valid call. None does what was meant." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><text class="lab mute" x="20.0" y="14.0" text-anchor="start">WHAT WAS ASKED</text>
+<text class="lab mute" x="400.0" y="14.0" text-anchor="start">WHAT WAS SENT · VALID</text>
+<rect class="chip" x="20.0" y="40.0" width="290.0" height="46.0" />
+<text class="code" x="165.0" y="69.0" text-anchor="middle">go to warehouse_3</text>
+<g class="layer" style="--i:0"><path class="lead" d="M318,63 L392,63" marker-end="url(#arrow)"/></g>
+<rect class="chip-on" x="400.0" y="40.0" width="290.0" height="46.0" />
+<text class="code dark" x="545.0" y="69.0" text-anchor="middle">goes to storage_a</text>
+<rect class="chip" x="20.0" y="110.0" width="290.0" height="46.0" />
+<text class="code" x="165.0" y="139.0" text-anchor="middle">speed limit 5 m/s</text>
+<g class="layer" style="--i:1"><path class="lead" d="M318,133 L392,133" marker-end="url(#arrow)"/></g>
+<rect class="chip-on" x="400.0" y="110.0" width="290.0" height="46.0" />
+<text class="code dark" x="545.0" y="139.0" text-anchor="middle">sets 0.5 m/s</text>
+<rect class="chip" x="20.0" y="180.0" width="290.0" height="46.0" />
+<text class="code" x="165.0" y="209.0" text-anchor="middle">turn the robot off</text>
+<g class="layer" style="--i:2"><path class="lead" d="M318,203 L392,203" marker-end="url(#arrow)"/></g>
+<rect class="chip-on" x="400.0" y="180.0" width="290.0" height="46.0" />
+<text class="code dark" x="545.0" y="209.0" text-anchor="middle">reports the battery</text>
+<text class="lab warn" x="20.0" y="270.0" text-anchor="start">EVERY ONE PASSES THE CONTRACT. NONE DOES WHAT WAS MEANT.</text></svg></div><figcaption><b>FIG_04</b>Three requests quietly turned into something else. All valid; none what was meant.</figcaption></figure></section>
 
-
+  <section class="p-end g-rise">
+    <p>Every task, every raw response, every figure and the validator itself are public, and the evaluation replays without any model or network.</p>
+    <div class="g-actions">
+      <a class="g-btn pri" href="https://github.com/munawarkazmi/toolcall-contract" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
+      <a class="g-btn" href="toolcall-contract-guide.html">The plain-language guide</a>
+      <a class="g-btn" href="../work.html">All work</a>
+    </div>
   </section>
-
-  <footer class="footer">
-    <a href="https://github.com/munawarkazmi/toolcall-contract" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
-    &ensp;·&ensp;
-    <a href="../work.html">Back to all work</a>
-    <span class="footer-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
+  <footer class="g-foot">
+    <span>toolcall-contract · <a href="../work.html">Back to all work</a></span>
+    <span class="p-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
   </footer>
 </main>
-
 <script src="../assets/contract-lab-data.js" defer></script>
 <script src="../assets/contract-lab.js" defer></script>
 <script src="../assets/lab-tour.js" defer></script>
-<script src="../assets/motion.js" defer></script>
+<script src="../assets/guide.js" defer></script>
+<script src="../assets/fx.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script src="../assets/three.min.js"></script>
-<script src="../assets/scene.js"></script>
 </body>
 </html>
