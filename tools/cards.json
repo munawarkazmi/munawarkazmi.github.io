@@ -1,0 +1,65 @@
+{
+ "llm-nav-shield": {
+  "num": "38 / 38",
+  "cap": "flawed proposals recovered with verified paths",
+  "stop": "No robot has yet obeyed it saying stop. One model, one setting, forty scenarios."
+ },
+ "llm-safety-verifier": {
+  "num": "0",
+  "cap": "missed dangers, across 2,071 + 80 cases",
+  "stop": "The gate checks each route once. Maps move, and a route that passed can stop passing."
+ },
+ "plan-failure-bench": {
+  "num": "589",
+  "cap": "tests and label proofs, re-run on every change",
+  "stop": "Thirty instructions per condition gives counts, not percentages."
+ },
+ "legibility-bounds": {
+  "num": "32 / 32",
+  "cap": "certified intervals, zero violations",
+  "stop": "The observer is a mathematical model. It has never been validated against people."
+ },
+ "esp32-motion-detector": {
+  "num": "16×12",
+  "cap": "decision grid from 800×600 frames",
+  "stop": "Earlier accuracy figures could not be substantiated, so they were retracted."
+ },
+ "path-planning": {
+  "num": "4.3×",
+  "cap": "faster replanning on average",
+  "stop": "The timings come from one machine, and will vary with hardware."
+ },
+ "toolcall-contract": {
+  "num": "25,000",
+  "cap": "fuzzed verdicts, all agreeing with the oracle",
+  "stop": "Valid is not the same as meant. The validator says so, instead of scoring across the line."
+ },
+ "exact-predicates": {
+  "num": "657",
+  "cap": "adversarial cases: float wrong and exact right",
+  "stop": "Every predicate checks its inputs before any arithmetic, and refuses outside the bound."
+ },
+ "legible-motion-bench": {
+  "num": "116 / 120",
+  "cap": "model decodes that claimed to be legible, 25 of them not physically possible",
+  "stop": "Three models at one temperature is a pilot and not a finding.",
+  "art": "assets/ink/legible.jpg",
+  "claim": "Measures what clarity costs a robot: clarity, against distance, against safety. No human raters, no AI judge."
+ },
+ "safina-portal": {
+  "num": "0",
+  "cap": "payments ever edited or deleted",
+  "stop": "One institute, on free tiers by design, because it had no software budget."
+ },
+ "hri-companionship": {
+  "num": "95%",
+  "cap": "intent identified correctly in the verbal condition, 19 of 20 participants",
+  "stop": "Twenty participants is a pilot. The manuscript is under review and not yet published.",
+  "art": "assets/ink/jd.jpg"
+ },
+ "degregorio-blowup": {
+  "num": "19 / 19",
+  "cap": "checks against known answers",
+  "stop": "None of this is a proof. The critical limit stays open."
+ }
+}

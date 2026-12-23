@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="on-paper">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,7 +7,8 @@
 <meta name="google-site-verification" content="5I5lqNTOpN7VVbSs31lBwRdbHxBGvP_rTF_GBlq-x4E">
 <meta name="description" content="Robotics and AI engineer. Verification layers that stop unsafe plans before hardware moves, and benchmarks that show where language-model planners fail.">
 <meta name="author" content="Munawar Kazmi">
-<meta name="theme-color" content="#08090b">
+<meta name="theme-color" content="#f2eee4">
+<script src="assets/theme.js"></script><link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/instrument-serif-400.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/instrument-serif-400-italic.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/ibm-plex-sans-400-latin.woff2">
 <link rel="canonical" href="https://munawarkazmi.com/">
 <meta property="og:title" content="Munawar Kazmi | Robotics and AI Engineer">
 <meta property="og:description" content="Robotics and AI engineer. Verification layers that stop unsafe plans before hardware moves, and benchmarks that show where language-model planners fail.">
@@ -19,9 +20,9 @@
 <meta property="og:site_name" content="Munawar Kazmi">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png?v=2">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2"><link rel="manifest" href="site.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png?v=2">
 <script>(function(){var m={'#engineering':'work.html','#work':'work.html','#try':'work.html#try','#replanLab':'projects/path-planning.html#try','#research':'research.html','#publications':'research.html#publications','#about':'about.html','#references':'about.html#references','#talks':'about.html#talks'};var t=m[location.hash];if(t)location.replace(t)})();</script>
 <script type="application/ld+json">
 {
@@ -57,37 +58,27 @@
 }
 </script>
 <link rel="stylesheet" href="assets/home-fonts.css">
-<link rel="stylesheet" href="assets/home.css">
-<link rel="stylesheet" href="assets/fx.css">
+<link rel="stylesheet" href="assets/paper.css">
+<link rel="stylesheet" href="assets/fx.css"><link rel="stylesheet" href="assets/reach.css">
 </head>
 <body>
-<svg id="route" aria-hidden="true" fill="none"><defs><filter id="rg" x="-60%" y="-2%" width="220%" height="104%"><feGaussianBlur stdDeviation="7"/></filter></defs>
- <path class="dim"/><path class="glow"/><path class="lit"/><g class="end"></g><circle class="head" r="5" fill="#fff" opacity="0"/></svg>
+<svg id="route" aria-hidden="true" fill="none"><path class="dim"/><path class="lit"/><g class="end"></g><g class="head" opacity="0"><path class="fan" d="M0 0L44-17A47 47 0 0 1 44 17Z"/><rect class="wh" x="-7" y="-14" width="14" height="5" rx="1"/><rect class="wh" x="-7" y="9" width="14" height="5" rx="1"/><circle class="bd" r="11"/><rect class="ns" x="5" y="-2.5" width="7" height="5"/><circle class="ld" r="4.2"/></g></svg>
 
 <nav class="wrap"><div class="inner"><a class="logo" href="#top"><i></i>Munawar Kazmi</a>
-  <div class="links mono"><a href="#work">Work</a><a href="research.html">Research</a><a href="about.html">About</a><a href="#contact">Contact</a><a class="link keep" href="files/Kazmi_Resume.pdf">Resume</a><a class="link keep" href="files/Kazmi_CV.pdf">CV</a></div></div></nav>
+  <div class="links mono"><a href="#work">Work</a><a href="#try">Demos</a><a href="research.html">Research</a><a href="about.html">About</a><a href="#contact">Contact</a><span class="rc-cv"><button type="button" class="rc-btn" aria-haspopup="true" aria-expanded="false">CV</button><div class="rc-pop"><a href="files/Kazmi_Resume.pdf">One-page resume<span>PDF, for hiring teams</span></a><a href="files/Kazmi_CV.pdf">Academic CV<span>PDF, for supervisors</span></a></div></span><span class="rc-set" data-v="2"><button type="button" class="rc-btn" data-jump aria-label="Jump to anything on this site"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.8 12.8 17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg><kbd>/</kbd></button><span class="rc-cv rc-more"><button type="button" class="rc-btn" aria-haspopup="true" aria-expanded="false" aria-label="Theme and sound"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M3 6h9M16 6h1M3 14h1M8 14h9" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="14" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="14" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="rc-pop"><button type="button" class="rc-row" data-theme-toggle aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"/></svg><span>Dark theme</span><i></i></button><button type="button" class="rc-row" data-sound aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 7.6h3.2L10.4 4v12l-4.2-3.6H3z" fill="currentColor"/><path d="M13 7.2a4 4 0 0 1 0 5.6M15.2 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Sound</span><i></i></button></div></span></span></div></div></nav>
 
 <header class="hero" id="top">
+ <img class="still" src="assets/ink/hero.jpg" alt="" width="1800" height="1125">
+ <canvas id="ink" role="img" aria-label="A live 3D ink drawing that assembles itself part by part. A small robot under a tracking rig is given a route that crosses a keep-out zone. The route is rejected, a verified route of tiles is laid round the zone, and the robot drives it to goal A."></canvas>
+ <div class="veil" aria-hidden="true"></div>
+ <svg class="leads" aria-hidden="true"><line id="ld-lidar"/><line id="ld-zone"/><line id="ld-goal"/><line id="ld-rig"/><line id="ld-tile"/><line id="ld-hit" class="warn"/></svg>
+ <div aria-hidden="true"><div class="lab" id="lb-lidar">Lidar, sweeping</div><div class="lab" id="lb-zone">Keep-out zone</div><div class="lab" id="lb-goal">Goal A</div><div class="lab" id="lb-rig">Tracking rig</div><div class="lab" id="lb-tile">Verified route</div><div class="lab warn" id="lb-hit">Rejected here</div></div>
  <div class="copy wrap"><div class="inner">
   <h1>Teaching robots to say what they mean, and to know <em>when they can't.</em></h1>
   <p class="sub">I build the layers that stop an unsafe plan before hardware moves.</p>
-  <div class="cta"><a class="btn film" href="projects/llm-nav-shield.html#watch"><svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true"><path d="M0 0l11 6.5L0 13z" fill="currentColor"/></svg>Watch the 3-minute film</a></div>
+  <div class="cta"><a class="btn film" href="projects/llm-nav-shield.html#watch"><svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true"><path d="M0 0l11 6.5L0 13z" fill="currentColor"/></svg>Watch the 3-minute film</a><a class="btn ghost" href="work.html">See the work</a></div>
  </div></div>
- <div class="stage" id="stage">
-  <canvas id="scene" role="img" aria-label="A robot's candidate paths from the start to goal A, past a keep-out zone, drawn as light on a floor. The start, both goals and the zone can be moved."></canvas>
-  <div class="shade"></div>
-  <button class="handle" id="h-start" aria-label="Move the start. Arrow keys also work."></button>
-  <button class="handle" id="h-a" aria-label="Move goal A. Arrow keys also work."></button>
-  <button class="handle" id="h-b" aria-label="Move goal B. Arrow keys also work."></button>
-  <button class="handle zone" id="h-zone" aria-label="Move the keep-out zone. Arrow keys also work."></button>
- </div>
- <p class="hint mono" id="hint">Drag a goal. The robot replans.</p>
- <div class="read wrap" id="read"><div class="inner"><div class="box mono">
-  <p id="status" aria-live="off">Drag the start, a goal or the zone.</p>
-  <div class="row"><span>A watcher's guess</span><span><b id="pct-a">Goal A 50%</b> &nbsp; <span id="pct-b">Goal B 50%</span></span></div>
-  <div class="bar"><i id="bar-a"></i></div>
-  <div class="ctl"><button type="button" id="toggle">Pause</button><button type="button" id="shuffle">New world</button><span>Drag anything. It replans live.</span></div>
- </div></div></div>
+ <div class="read wrap"><div class="inner"><div class="box mono"><span class="k">What the drawing is doing</span><p id="status" aria-live="off">A route is proposed, checked, rejected, and replaced with a verified one.</p></div><p class="hint mono">Drag to turn it. Click the floor to drop a crate in the robot's way.</p></div></div>
 </header>
 
 <main>
@@ -98,7 +89,7 @@
 </div></section>
 
 <section class="doors early wrap" id="ways"><div class="inner">
- <div class="avail mono"><span class="dot"></span>Taking fixed-scope contract work for robotics teams. <a class="link" href="https://consulting.munawarkazmi.com/">See consulting</a></div><h2>Two ways <em>in.</em></h2>
+ <div class="avail mono"><span class="dot"></span>Taking fixed-scope contract work for robotics teams. <a class="link" href="https://consulting.munawarkazmi.com/">See consulting</a></div><a class="rc-latest mono" href="about.html#notebook"><b>Latest</b><span>December 2026. This site was redrawn.</span><u>Notebook</u></a><h2>Two ways <em>in.</em></h2>
  <div class="two">
   <div class="rv"><div class="who mono">For hiring teams</div><h3>I'm hiring an engineer</h3>
    <p>Robotics and AI engineering in C++20, Python and ROS 2, with embedded firmware and PyTorch. Available on immediate notice, with UK, EU and US hours.</p>
@@ -113,23 +104,23 @@
 <section class="work wrap" id="work"><div class="inner">
  <div class="top"><div><div class="kick mono">Selected work</div><h2>Follow the route.<br><em>Three stops.</em></h2></div><a class="link" href="work.html">All projects and eight live demos</a></div>
 
- <article class="proj l"><div class="img"><canvas data-scene="work" data-inset aria-hidden="true"></canvas><img src="assets/home/p1.jpg" alt="A scale model of a building floor. A dashed orange route leaves the map. A solid blue route runs from the robot to the goal." loading="lazy" width="1800" height="1200"></div><div class="txt rv">
+ <article class="proj l"><div class="img"><img src="assets/ink/shield.jpg" alt="" loading="lazy" width="1500" height="1000"><canvas data-ink="shield" role="img" aria-label="A live 3D ink drawing of a building floor. A proposed route runs off the map and is refused. A verified route of tiles is laid through the doorway and the robot drives it to the goal."></canvas></div><div class="txt rv">
   <div class="idx mono">Navigation safety</div><h3>Detect, recover, or halt.</h3><div class="repo mono">llm-nav-shield</div>
   <p>A language model proposes a route. The shield checks it, replaces it when it is wrong, and stops when no safe route exists.</p>
-  <div class="fact"><b>38 / 40</b><span>bad routes replaced with a verified one. None unsafe sent on.</span></div>
+  <div class="fact"><b>38 / 38</b><span>bad routes replaced with a verified one. None unsafe sent on.</span></div>
   <div class="acts"><a class="play" href="projects/llm-nav-shield.html#watch"><b></b>Watch, 3 min</a><a class="link" href="projects/llm-nav-shield.html#try">Try the demo</a><a class="link" href="https://github.com/munawarkazmi/llm-nav-shield">Code</a></div></div></article>
 
- <article class="proj r"><div class="img"><canvas data-scene="research" data-inset aria-hidden="true"></canvas><img src="assets/home/p2.jpg" alt="A robot on a dark floor curving around a wall towards one of two goal rings, with fainter candidate paths beside it." loading="lazy" width="1800" height="1200"></div><div class="txt rv">
+ <article class="proj r"><div class="img"><img src="assets/ink/legible.jpg" alt="" loading="lazy" width="1500" height="1000"><canvas data-ink="legible" role="img" aria-label="A live 3D ink drawing. Several faint paths lead from a robot to goal A past a wall. The robot takes the one that swings widest from goal B, while a camera on a tripod watches and two columns show its guess shifting to goal A."></canvas></div><div class="txt rv">
   <div class="idx mono">Legible motion</div><h3>How clear can a robot's motion be?</h3><div class="repo mono">legibility-bounds</div>
   <p>Certified upper and lower bounds on legibility under a path budget, so a hard world can be told apart from a weak planner.</p>
   <div class="fact"><b>32 / 32</b><span>bounds hold. The gap between them is reported, not hidden.</span></div>
   <div class="acts"><a class="play" href="projects/legibility-bounds.html#watch"><b></b>Watch, 2 min</a><a class="link" href="projects/legibility-bounds.html#try">Try the demo</a><a class="link" href="https://github.com/munawarkazmi/legibility-bounds">Code</a></div></div></article>
 
- <article class="proj l"><div class="img"><canvas data-scene="planfail" data-inset aria-hidden="true"></canvas><img src="assets/home/p3.jpg" alt="A scale model of a house. A robot follows a blue route through the living room to a door marked with an orange bar." loading="lazy" width="1800" height="1200"></div><div class="txt rv">
+ <article class="proj l"><div class="img"><img src="assets/ink/planfail.jpg" alt="" loading="lazy" width="1500" height="1000"><canvas data-ink="planfail" role="img" aria-label="A live 3D ink drawing of a house. A robot follows its plan through the living room to a door marked in red and stops there. Beside the house, the plan is a stack of five cards, and the fourth turns red."></canvas></div><div class="txt rv">
   <div class="idx mono">LLM planning</div><h3>How do language-model planners fail?</h3><div class="repo mono">plan-failure-bench</div>
   <p>One planted trap per instruction, answers in a checkable action language, and every label a proof. No human or model does the judging.</p>
   <div class="fact"><b>6</b><span>trap families under one protocol, each with its false positive count.</span></div>
-  <div class="acts"><a class="play" href="projects/plan-failure-bench.html#watch"><b></b>Watch, 4 min</a><a class="link" href="projects/plan-failure-bench.html#try">Try the demo</a><a class="link" href="https://github.com/munawarkazmi/plan-failure-bench">Code</a></div></div></article>
+  <div class="acts"><a class="play" href="projects/plan-failure-bench.html#watch"><b></b>Watch, 3 min</a><a class="link" href="projects/plan-failure-bench.html#try">Try the demo</a><a class="link" href="https://github.com/munawarkazmi/plan-failure-bench">Code</a></div></div></article>
 </div></section>
 
 <section class="sec wrap" id="try"><div class="inner"><div class="kick mono">Try it</div><h2>These run here, <em>in your browser.</em></h2><div class="demos"><a class="demo rv" href="projects/llm-safety-verifier.html#try"><span class="th" data-tilt="9"><img src="assets/home/demos/verifier.jpg" alt="" loading="lazy" width="960" height="720"></span><span class="k mono">Safety verifier</span><h3>Draw a route. The verifier judges it.</h3></a><a class="demo rv" href="projects/llm-nav-shield.html#try"><span class="th" data-tilt="9"><img src="assets/home/demos/shield.jpg" alt="" loading="lazy" width="960" height="720"></span><span class="k mono">Navigation shield</span><h3>Watch a bad route get repaired, or halted.</h3></a><a class="demo rv" href="projects/plan-failure-bench.html#try"><span class="th" data-tilt="9"><img src="assets/home/demos/planner.jpg" alt="" loading="lazy" width="960" height="720"></span><span class="k mono">Plan checker</span><h3>Edit a robot's plan and watch where it breaks.</h3></a><a class="demo rv" href="projects/path-planning.html#try"><span class="th" data-tilt="9"><img src="assets/home/demos/replan.jpg" alt="" loading="lazy" width="960" height="720"></span><span class="k mono">D* Lite against A*</span><h3>Block the robot. Count what each planner redoes.</h3></a></div><p class="intro"><a class="link" href="work.html#try">All eight demos</a></p></div></section>
@@ -137,7 +128,7 @@
 <section class="sec wrap" id="who"><div class="inner"><div class="kick mono">Who you would be working with</div><div class="person" style="margin-top:34px"><div class="shot"><img src="assets/home/headshot.webp" alt="Portrait of Munawar Kazmi" loading="lazy" width="800" height="800"></div><div><p class="say">I work at the boundary between robotics research and shipped engineering.</p><blockquote>“From the initial stages of designing interactive scenarios for the robot to conducting experiments with human participants and analysing results, Munawar demonstrated remarkable technical proficiency, creativity, and a strong work ethic.”<cite><b>Dr Patrick Holthaus</b> Reader in Interactive Assistive Technology, University of Hertfordshire. MSc supervisor.</cite></blockquote><p style="margin:26px 0 0"><a class="link" href="about.html">About me</a> &nbsp;&nbsp; <a class="link" href="about.html#references">All references</a></p></div></div></div></section>
 
 <section class="contact wrap" id="contact"><div class="inner">
- <div class="mono" style="color:var(--peri-t)">Goal reached</div>
+ <div class="mono">Goal reached</div>
  <h2>Have a robot that needs<br>to <em>know its limits?</em></h2>
  <div class="reach"><a class="btn mailbtn" href="mailto:hello@munawarkazmi.com"><svg width="15" height="12" viewBox="0 0 15 12" aria-hidden="true"><path d="M1 1h13v10H1zM1 1l6.5 5.5L14 1" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Email me</a><a class="link" href="https://calendar.app.google/UxzkoQkqBZefgQ2x5" target="_blank" rel="noopener">Book a 30-minute call</a></div><div class="mail"><code id="mail">hello@munawarkazmi.com</code><button type="button" id="copy">Copy</button></div>
  <div class="meta"><a class="link" href="https://github.com/munawarkazmi">GitHub</a><a class="link" href="https://www.linkedin.com/in/munawar-kazmi/">LinkedIn</a><a class="link" href="https://orcid.org/0009-0004-6565-6067">ORCID</a><span>Multan, Pakistan. Calls in UK, EU and US hours.</span></div>
@@ -146,11 +137,9 @@
 <footer class="wrap"><div class="inner mono"><span>© 2026 Munawar Kazmi</span><span><a href="work.html">Work</a> &nbsp;&nbsp; <a href="https://consulting.munawarkazmi.com/">Consulting</a> &nbsp;&nbsp; <a href="research.html">Research</a> &nbsp;&nbsp; <a href="about.html">About</a> &nbsp;&nbsp; <a href="projects/guides.html">Plain-language guides</a></span></div></footer>
 
 <script src="assets/three.min.js"></script>
-<script src="assets/home-legmath.js"></script>
-<script>window.SCENE={"pw": 2160, "ph": 1320, "k": 0.0115, "x0": 3.0, "y0": 1.6, "loc": [3.79, -3.6, 5.4], "look": [5.79, 3.555, 0.0], "lens": 27, "shiftx": -0.17, "spriteUnits": 0.4079316189104955, "ax": 240.01436125854366, "ay": 250.442718444511, "refScale": 1.961112997655444, "plate": "assets/home/floor.jpg", "robot": "assets/home/robot.png"};</script>
-<script src="assets/home.js"></script>
+<script src="assets/ink.js"></script>
+<script src="assets/paper.js"></script>
 <script src="assets/analytics.js" defer></script>
-<script src="assets/intro.js"></script>
 <script src="assets/fx.js" defer></script>
-</body>
+<script src="assets/site-index.js" defer></script><script src="assets/reach.js" defer></script></body>
 </html>

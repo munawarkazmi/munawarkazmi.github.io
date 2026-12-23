@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#1F45E0"/>
-  <text x="32" y="42" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="600" fill="#FFFFFF" text-anchor="middle">MK</text>
+  <style>
+    .p{fill:#f2eee4}.k{stroke:#1f2a44;fill:none}.d{fill:#e9b949;stroke:#1f2a44}.v{fill:#c2360f}
+    @media (prefers-color-scheme:dark){.p{fill:#0f1420}.k{stroke:#dfe5f4}.d{fill:#f0c463;stroke:#dfe5f4}.v{fill:#ff6b3d}}
+  </style>
+  <rect class="p" width="64" height="64"/>
+  <rect class="k" x="2" y="2" width="60" height="60" stroke-width="4"/>
+  <circle class="k" cx="35" cy="36" r="19" stroke-width="5"/>
+  <circle class="k" cx="35" cy="36" r="9.5" stroke-width="4.5"/>
+  <circle class="d" cx="35" cy="36" r="3.6" stroke-width="2"/>
+  <rect class="v" x="8" y="8" width="13" height="13"/>
 </svg>

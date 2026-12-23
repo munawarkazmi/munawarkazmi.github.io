@@ -88,7 +88,7 @@
 .g-route{display:block;margin:22px 0 26px;padding:18px 22px;font-family:var(--gmono);font-size:clamp(14px,1.3vw,16.5px);color:var(--ln);background:var(--paper);border:1px solid var(--ln-faint);border-radius:2px;overflow-x:auto;white-space:nowrap}
 
 /* figures */
-.g-fig{position:sticky;top:76px;margin:0}
+.g-fig{position:sticky;top:calc(var(--navh,0px) + 62px);margin:0}
 .g-plate{position:relative;background:
    radial-gradient(circle at 1px 1px,rgba(169,184,255,.09) 1px,transparent 1.4px) 0 0/16px 16px,
    linear-gradient(180deg,var(--paper2),var(--paper));
@@ -326,3 +326,7 @@
 .gfig .badge-l{fill:#2b2f3a}
 .gfig .badge-r{fill:#4cd08a}
 .gfig .triggerband{fill:none;stroke:var(--orange);stroke-width:2.4;stroke-dasharray:2 6}
+
+/* the chapter bar sits under the site bar, which fx.js measures; on phones the site bar scrolls away and this one stays */
+.g-bar{top:var(--navh,0px)}
+@media (max-width:620px){.pnav{position:relative}}

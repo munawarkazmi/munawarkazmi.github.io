@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="on-paper">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,8 @@
 <meta name="description" content="A within-subjects study on the JD humanoid comparing gesture and speech for conveying a robot need state: verbal was clearer (d = 0.58, p = 0.017), engagement was statistically comparable, and every gestural failure was a failure of joint attention.">
 <link rel="canonical" href="https://munawarkazmi.com/projects/hri-companionship.html">
 <meta name="author" content="Munawar Kazmi">
-<meta name="theme-color" content="#08090b">
+<meta name="theme-color" content="#f2eee4">
+<script src="../assets/theme.js"></script><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/instrument-serif-400.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/instrument-serif-400-italic.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/source-serif-4-latin-400-normal.woff2">
 <meta property="og:title" content="Verbal vs non-verbal HRI · Munawar Kazmi">
 <meta property="og:description" content="A within-subjects study on the JD humanoid comparing gesture and speech for conveying a robot need state: verbal was clearer (d = 0.58, p = 0.017), engagement was statistically comparable, and every gestural failure was a failure of joint attention.">
 <meta property="og:image" content="https://munawarkazmi.com/assets/og-card.png">
@@ -18,15 +19,17 @@
 <meta property="og:site_name" content="Munawar Kazmi">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png">
-<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-<link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png?v=2">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=2"><link rel="manifest" href="../site.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png?v=2">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-500-latin.woff2" crossorigin>
 <script>document.documentElement.setAttribute("data-theme","dark")</script>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="project.css">
 <link rel="stylesheet" href="../assets/premium.css">
+<link rel="stylesheet" href="../assets/guide.css">
+<link rel="stylesheet" href="../assets/project-page.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,40 +51,43 @@
   }
 }
 </script>
-<link rel="stylesheet" href="../assets/fx.css">
+<link rel="stylesheet" href="../assets/fx.css"><link rel="stylesheet" href="../assets/reach.css">
+<link rel="stylesheet" href="../assets/paper-pages.css">
+<link rel="stylesheet" href="../assets/paper-dark.css">
 </head>
 <body>
 
 <a href="#main-content" class="skip-link">Skip to main content</a>
-<header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><a class="keep" href="../files/Kazmi_Resume.pdf">Resume</a><a class="keep" href="../files/Kazmi_CV.pdf">CV</a></div></div></header>
+<header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../work.html#try">Demos</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><span class="rc-cv"><button type="button" class="rc-btn" aria-haspopup="true" aria-expanded="false">CV</button><div class="rc-pop"><a href="../files/Kazmi_Resume.pdf">One-page resume<span>PDF, for hiring teams</span></a><a href="../files/Kazmi_CV.pdf">Academic CV<span>PDF, for supervisors</span></a></div></span><span class="rc-set" data-v="2"><button type="button" class="rc-btn" data-jump aria-label="Jump to anything on this site"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.8 12.8 17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg><kbd>/</kbd></button><span class="rc-cv rc-more"><button type="button" class="rc-btn" aria-haspopup="true" aria-expanded="false" aria-label="Theme and sound"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M3 6h9M16 6h1M3 14h1M8 14h9" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="14" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="14" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="rc-pop"><button type="button" class="rc-row" data-theme-toggle aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"/></svg><span>Dark theme</span><i></i></button><button type="button" class="rc-row" data-sound aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 7.6h3.2L10.4 4v12l-4.2-3.6H3z" fill="currentColor"/><path d="M13 7.2a4 4 0 0 1 0 5.6M15.2 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Sound</span><i></i></button></div></span></span></div></div></header>
 
-<main class="wrap" id="main-content">
-  <header class="hero">
-    <div class="live3"><canvas id="scene3" data-scene="hri" role="img" aria-label="A small robot signalling to a person across the room."></canvas></div>
-    <div class="eyebrow">Human-Robot Interaction · Communication Cues · Sim-to-Real</div>
-    <p class="fact-line"><span>Sole author, supervised by Dr Patrick Holthaus</span><span>study 2023 to 2024, write-up 2025</span><span>under review at Robotics (MDPI)</span></p>
-    <h1>Say it, or <em>show it</em></h1>
-    <p class="lede">A companion robot has to be able to tell a person what it needs. This study asked whether pointing or speaking does that better, using a scenario chosen to be as mundane as the problem really is: the robot needs recharging. Speech won on clarity by a medium-to-large margin. On engagement the two were indistinguishable, which is the more interesting half of the result.</p>
-    <div class="cta-row">
-      <a class="btn-primary" href="../files/Kazmi_HRI_MSc_Thesis.pdf" target="_blank" rel="noopener">Read the write-up (PDF)</a>
-      <a class="btn-secondary" href="#results">Jump to results</a>
+<main class="g p-page p-long" id="main-content">
+  <div class="g-bar" aria-hidden="true"><b>HRI</b><span class="t">Verbal vs non-verbal HRI</span><a class="hide-s" href="#results">Results</a><i></i></div>
+
+  <header class="g-mast p-mast" id="top-project">
+    <div>
+      <div class="g-kicker"><span>Project</span><span>Human-Robot Interaction · Communication Cues · Sim-to-Real</span></div>
+      <h1>Say it, or <em>show it</em></h1>
+      <p class="p-lede">A companion robot has to be able to tell a person what it needs. Speech won on clarity by a medium-to-large margin. On engagement the two were indistinguishable, which is the more interesting half of the result.</p>
+      <div class="g-actions p-ctas"><a class="g-btn pri" href="../files/Kazmi_HRI_MSc_Thesis.pdf" target="_blank" rel="noopener">Read the write-up (PDF)</a></div><div class="rc-card"><a class="thumb" href="../assets/cards/hri-companionship.png" download="hri-companionship-card.png" aria-label="Save the one-page card of this project"><img src="../assets/cards/thumb/hri-companionship.jpg" alt="" width="88" height="125"></a><div><span>Sheet 11 of 12</span><b>This project on one card</b><div class="row"><a class="rc-btn" href="../assets/cards/hri-companionship.png" download="hri-companionship-card.png">Save</a><a class="rc-btn" href="../assets/cards/hri-companionship.pdf" target="_blank" rel="noopener">Print</a><button type="button" class="rc-btn" data-share>Pass it on</button></div></div></div>
+      <p class="p-sub"><a href="#results">Jump to results</a></p>
+      <p class="p-facts"><span>Sole author, supervised by Dr Patrick Holthaus</span><span>study 2023 to 2024, write-up 2025</span><span>under review at Robotics (MDPI)</span></p>
     </div>
-    <div class="metric-row">
-      <div class="metric"><div class="metric-num">95%</div><div class="metric-label">intent identified correctly in the verbal condition, 19 of 20 participants</div></div>
-      <div class="metric"><div class="metric-num">80%</div><div class="metric-label">intent identified correctly from gesture alone, 16 of 20</div></div>
-      <div class="metric"><div class="metric-num">d = 0.58</div><div class="metric-label">effect size on clarity, t(19) = 2.61, p = 0.017</div></div>
-      <div class="metric"><div class="metric-num">p = 0.12</div><div class="metric-label">engagement difference, not significant: the modalities were comparable</div></div>
-    </div>
+    <figure class="g-mast-fig g-fig p-live" style="position:relative;top:0"><div class="live3"><canvas data-ink="jd" role="img" aria-label="A live 3D ink drawing of a small humanoid robot on a turntable, raising one arm and turning its head."></canvas></div><figcaption><b>FIG_01</b>A a small humanoid robot on a turntable, raising one arm and turning its head.</figcaption></figure>
   </header>
 
-  <section class="block">
-    <h2>The <em>question</em></h2>
+  <div class="g-rule" aria-hidden="true"></div>
+  <div class="g-nums"><div class="g-num g-rise"><b>95%</b><span>intent identified correctly in the verbal condition, 19 of 20 participants</span></div><div class="g-num g-rise"><b>80%</b><span>intent identified correctly from gesture alone, 16 of 20</span></div><div class="g-num g-rise"><b>d = 0.58</b><span>effect size on clarity, t(19) = 2.61, p = 0.017</span></div><div class="g-num g-rise"><b>p = 0.12</b><span>engagement difference, not significant: the modalities were comparable</span></div></div>
+
+
+  <section class="g-ch solo" id="s01" data-chapter="The question" data-no="01"><div class="g-txt g-rise"><div class="g-chno">01 · The question</div><h2 class="g-h">The <em>question</em></h2>
+    <p>This study asked whether pointing or speaking does that better, using a scenario chosen to be as mundane as the problem really is: the robot needs recharging.</p>
+    
     <p>Humanoid robots are being proposed for domestic, healthcare and educational settings, all of which require a robot to communicate a need to a person who is not an engineer. There are two obvious ways to do it, gesture and speech, and the literature has good work on each separately. Holthaus et al. give a systematic typology of communicative robot signals and state plainly that the effectiveness of gesture versus speech for building user trust is under-studied. That gap is what this study is aimed at.</p>
     <p>Two questions, fixed before any data was collected. How well do non-verbal gestural cues convey robot intent compared with speech? And do the two modalities differ in the social attributes a person then attributes to the robot, measured as competence, warmth and discomfort on the Robotic Social Attributes Scale? The hypothesis was that speech would win on clarity and that the two would be comparable on warmth and engagement.</p>
-  </section>
+  </div></section>
 
-  <section class="block">
-    <h2>The <em>platform</em></h2>
+  <section class="g-ch solo" id="s02" data-chapter="The platform" data-no="02"><div class="g-txt g-rise"><div class="g-chno">02 · The platform</div><h2 class="g-h">The <em>platform</em></h2>
+    
     <div class="research-photos">
       <div class="research-photo">
         <img src="../assets/jd-robot.webp" alt="JD humanoid robot platform used in the study" width="400" height="260" loading="lazy" decoding="async">
@@ -90,10 +96,10 @@
     </div>
     <p>The study ran on the JD humanoid from EZ-Robot, at the University of Hertfordshire Robot House. Getting a scripted gestural sequence and a spoken alert to run reliably on the same platform, in front of a participant, on a schedule, is most of the work: I built a high-fidelity Isaac Sim digital twin to develop and rehearse the behaviours, engineered the hardware integration through ROS2, and ran the gestural sequence and the spoken alert from the same control loop so the two conditions differed in nothing but the cue.</p>
     <p>The digital twin is not decoration. A gestural condition that has to be identical for twenty participants cannot be tuned live in front of them, and a pointing sequence that reads as intentional rather than mechanical takes many iterations to get right. Doing that in simulation and transferring it is what made the two conditions comparable.</p>
-  </section>
+  </div></section>
 
-  <section class="block">
-    <h2>The <em>design</em></h2>
+  <section class="g-ch solo" id="s03" data-chapter="The design" data-no="03"><div class="g-txt g-rise"><div class="g-chno">03 · The design</div><h2 class="g-h">The <em>design</em></h2>
+    
     <p>Within-subjects and counterbalanced: all twenty participants saw both conditions, with presentation order counterbalanced against order and learning effects. Twenty participants, ten female and ten male, mean age 23.4 (SD 3.2, range 18 to 35), recruited by opportunity sampling at Hertfordshire, with anyone holding professional robotics or HRI experience excluded and no financial incentive offered. Ethical approval was granted by the University of Hertfordshire Ethics Committee, reference cSPECS/CL/UH/05098, and every participant gave written informed consent.</p>
     <details class="more">
       <summary><span class="more-t">The detail</span><span class="more-n">130 words, about 1 min</span></summary>
@@ -105,10 +111,10 @@
     </details>
 
 
-  </section>
+  </div></section>
 
-  <section class="block" id="results">
-    <h2>The <em>results</em></h2>
+  <section class="g-ch solo" id="results" data-chapter="The results" data-no="04"><div class="g-txt g-rise"><div class="g-chno">04 · The results</div><h2 class="g-h">The <em>results</em></h2>
+    
     <details class="more">
       <summary><span class="more-t">The detail</span><span class="more-n">123 words, about 1 min</span></summary>
       <div class="more-b">
@@ -130,10 +136,10 @@
 
     <p>Speech was clearer, at a medium-to-large effect size. The part worth dwelling on is <em>how</em> gesture failed. All three non-verbal misidentifications were failures of joint attention to the charger: participants understood that the robot wanted something and settled on the wrong object. That is referential ambiguity rather than communicative collapse, and it is exactly the failure mode Holthaus et al. predict when object salience is not established by context beforehand. Gesture is context-contingent in a way speech is not.</p>
 
-  </section>
+  </div></section>
 
-  <section class="block">
-    <h2>See it <em>running</em></h2>
+  <section class="g-ch solo" id="s05" data-chapter="See it running" data-no="05"><div class="g-txt g-rise"><div class="g-chno">05 · See it running</div><h2 class="g-h">See it <em>running</em></h2>
+    
     <div class="research-videos">
       <div class="research-videos-label">JD HUMANOID · BOTH CONDITIONS</div>
       <div class="research-videos-grid">
@@ -157,10 +163,10 @@
         </div>
       </div>
     </div>
-  </section>
+  </div></section>
 
-  <section class="block">
-    <h2>What people <em>said</em></h2>
+  <section class="g-ch solo" id="s06" data-chapter="What people said" data-no="06"><div class="g-txt g-rise"><div class="g-chno">06 · What people said</div><h2 class="g-h">What people <em>said</em></h2>
+    
     <p><strong>Trust through mimicry, in the non-verbal condition.</strong> Participants who rated the gestural phase highly described the movement as human-like and attributed thinking to a contemplative pause the robot made: "It was like it was thinking about how to tell me." That is trust grounded in perceived shared intentionality rather than in accurate information transfer, which is a different thing to be building on.</p>
     <details class="more">
       <summary><span class="more-t">The detail</span><span class="more-n">100 words, about 1 min</span></summary>
@@ -170,10 +176,10 @@
       </div>
     </details>
 
-  </section>
+  </div></section>
 
-  <section class="block">
-    <h2>What this <em>does not</em> show</h2>
+  <section class="g-ch solo" id="s07" data-chapter="What this does not show" data-no="07"><div class="g-txt g-rise"><div class="g-chno">07 · What this does not show</div><h2 class="g-h">What this <em>does not</em> show</h2>
+    
     <p>Twenty participants is a pilot. It is consistent with prototyping norms in HRI and it is not enough for definitive inference: detecting an effect of d = 0.58 at alpha = 0.05, two-tailed, with 80% power would need about 55. Everything here is reported as exploratory for that reason, and the effect sizes are given precisely so that a replication can be powered properly.</p>
     <details class="more">
       <summary><span class="more-t">The detail</span><span class="more-n">104 words, about 1 min</span></summary>
@@ -183,20 +189,26 @@
       </div>
     </details>
 
-  </section>
+  </div></section>
 
-  <footer class="footer">
-    <a href="../files/Kazmi_HRI_MSc_Thesis.pdf" target="_blank" rel="noopener">Read the write-up (PDF) &rarr;</a>
-    &ensp;·&ensp;
-    <a href="../research.html">Back to all work</a>
-    <span class="footer-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
+  <section class="p-end g-rise">
+    <div class="g-actions">
+      <a class="g-btn pri" href="../files/Kazmi_HRI_MSc_Thesis.pdf" target="_blank" rel="noopener">Read the write-up (PDF) &rarr;</a>
+      <a class="g-btn" href="../work.html">All work</a>
+    </div>
+  </section>
+  <footer class="g-foot">
+    <span>Verbal vs non-verbal HRI · <a href="../work.html">Back to all work</a></span>
+    <span class="p-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
   </footer>
 </main>
 
 <script src="../assets/motion.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
 <script src="../assets/three.min.js"></script>
-<script src="../assets/scene.js"></script>
+<script src="../assets/ink.js"></script>
+<script src="../assets/paper.js"></script>
+<script src="../assets/guide.js" defer></script>
 <script src="../assets/fx.js" defer></script>
-</body>
+<script src="../assets/site-index.js" defer></script><script src="../assets/reach.js" defer></script></body>
 </html>

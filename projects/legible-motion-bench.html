@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="on-paper">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,8 @@
 <meta name="description" content="Measuring what a robot gives up in safety when it moves to make its destination obvious: legibility against path cost against constraint satisfaction, computed exactly, with no human rater or model judge in the scoring loop.">
 <link rel="canonical" href="https://munawarkazmi.com/projects/legible-motion-bench.html">
 <meta name="author" content="Munawar Kazmi">
-<meta name="theme-color" content="#08090b">
+<meta name="theme-color" content="#f2eee4">
+<script src="../assets/theme.js"></script><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/instrument-serif-400.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/instrument-serif-400-italic.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/source-serif-4-latin-400-normal.woff2">
 <meta property="og:title" content="legible-motion-bench · Munawar Kazmi">
 <meta property="og:description" content="Measuring what a robot gives up in safety when it moves to make its destination obvious: legibility against path cost against constraint satisfaction, computed exactly, with no human rater or model judge in the scoring loop.">
 <meta property="og:image" content="https://munawarkazmi.com/assets/og-card.png">
@@ -18,15 +19,17 @@
 <meta property="og:site_name" content="Munawar Kazmi">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png">
-<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-<link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png?v=2">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=2"><link rel="manifest" href="../site.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png?v=2">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-500-latin.woff2" crossorigin>
 <script>document.documentElement.setAttribute("data-theme","dark")</script>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="project.css">
 <link rel="stylesheet" href="../assets/premium.css">
+<link rel="stylesheet" href="../assets/guide.css">
+<link rel="stylesheet" href="../assets/project-page.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,42 +52,43 @@
   "codeRepository": "https://github.com/munawarkazmi/legible-motion-bench"
 }
 </script>
-<link rel="stylesheet" href="../assets/fx.css">
+<link rel="stylesheet" href="../assets/fx.css"><link rel="stylesheet" href="../assets/reach.css">
+<link rel="stylesheet" href="../assets/paper-pages.css">
+<link rel="stylesheet" href="../assets/paper-dark.css">
 </head>
 <body>
 
 <a href="#main-content" class="skip-link">Skip to main content</a>
-<header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><a class="keep" href="../files/Kazmi_Resume.pdf">Resume</a><a class="keep" href="../files/Kazmi_CV.pdf">CV</a></div></div></header>
+<header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../work.html#try">Demos</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><span class="rc-cv"><button type="button" class="rc-btn" aria-haspopup="true" aria-expanded="false">CV</button><div class="rc-pop"><a href="../files/Kazmi_Resume.pdf">One-page resume<span>PDF, for hiring teams</span></a><a href="../files/Kazmi_CV.pdf">Academic CV<span>PDF, for supervisors</span></a></div></span><span class="rc-set" data-v="2"><button type="button" class="rc-btn" data-jump aria-label="Jump to anything on this site"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.8 12.8 17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg><kbd>/</kbd></button><span class="rc-cv rc-more"><button type="button" class="rc-btn" aria-haspopup="true" aria-expanded="false" aria-label="Theme and sound"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M3 6h9M16 6h1M3 14h1M8 14h9" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="14" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="14" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="rc-pop"><button type="button" class="rc-row" data-theme-toggle aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"/></svg><span>Dark theme</span><i></i></button><button type="button" class="rc-row" data-sound aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 7.6h3.2L10.4 4v12l-4.2-3.6H3z" fill="currentColor"/><path d="M13 7.2a4 4 0 0 1 0 5.6M15.2 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Sound</span><i></i></button></div></span></span></div></div></header>
 
-<main class="wrap" id="main-content">
-  <header class="hero">
-    <div class="live3"><canvas id="scene3" data-scene="legible" role="img" aria-label="A direct path and a curved path to one of two goals."></canvas></div>
-    <div class="eyebrow">Human-Robot Interaction · Motion Planning · Benchmark Design · Computational Geometry</div>
-    <p class="fact-line"><span>Sole author</span><span>Aug to Sep 2026</span><span>pilot, preprint</span></p>
-    <h1>What a robot gives up to say <em>where it is going</em></h1>
-    <p class="lede">A robot heading for one of several possible goals is unreadable for the first few seconds of its motion, and that is exactly when a person hesitates or steps into its path. Moving so the destination is obvious costs path length. Sometimes the clearest signal is the one the robot is not allowed to send. This measures that trade exactly.</p>
-    <div class="cta-row">
-      <a class="btn-primary" href="#watch">Watch the film, 2 min</a>
-      <a class="btn-secondary" href="https://github.com/munawarkazmi/legible-motion-bench" target="_blank" rel="noopener">View on GitHub</a>
-      <a class="btn-secondary" href="#results">Jump to results</a>
+<main class="g p-page p-long" id="main-content">
+  <div class="g-bar" aria-hidden="true"><b>LEGIBLE</b><span class="t">legible-motion-bench</span><a class="hide-s" href="#results">Results</a><a class="hide-s" href="https://github.com/munawarkazmi/legible-motion-bench" target="_blank" rel="noopener">GitHub</a><i></i></div>
+
+  <header class="g-mast p-mast" id="top-project">
+    <div>
+      <div class="g-kicker"><span>Project</span><span>Human-Robot Interaction · Motion Planning · Benchmark Design · Computational Geometry</span></div>
+      <h1>What a robot gives up to say <em>where it is going</em></h1>
+      <p class="p-lede">Sometimes the clearest signal is the one the robot is not allowed to send. This measures that trade exactly.</p>
+      <div class="g-actions p-ctas"><a class="g-btn pri" href="#watch">Watch the film, 2 min</a><a class="g-btn" href="https://github.com/munawarkazmi/legible-motion-bench" target="_blank" rel="noopener">View on GitHub</a></div><div class="rc-card"><a class="thumb" href="../assets/cards/legible-motion-bench.png" download="legible-motion-bench-card.png" aria-label="Save the one-page card of this project"><img src="../assets/cards/thumb/legible-motion-bench.jpg" alt="" width="88" height="125"></a><div><span>Sheet 09 of 12</span><b>This project on one card</b><div class="row"><a class="rc-btn" href="../assets/cards/legible-motion-bench.png" download="legible-motion-bench-card.png">Save</a><a class="rc-btn" href="../assets/cards/legible-motion-bench.pdf" target="_blank" rel="noopener">Print</a><button type="button" class="rc-btn" data-share>Pass it on</button></div></div></div>
+      <p class="p-sub"><a href="#results">Jump to results</a></p>
+      <p class="p-facts"><span>Sole author</span><span>Aug to Sep 2026</span><span>pilot, preprint</span></p>
     </div>
-    <div class="metric-row">
-      <div class="metric"><div class="metric-num">116/120</div><div class="metric-label">model decodes that claimed to be legible, 25 of them not physically possible</div></div>
-      <div class="metric"><div class="metric-num">0</div><div class="metric-label">human or model judgements anywhere in the scoring loop</div></div>
-      <div class="metric"><div class="metric-num">46</div><div class="metric-label">machine-checked facts the eight worlds carry about themselves, re-verified on every push</div></div>
-    </div>
+    <figure class="g-mast-fig g-fig p-live" style="position:relative;top:0"><div class="live3"><canvas data-ink="legible" role="img" aria-label="A live 3D ink drawing. Several faint paths lead from a robot to goal A, and it takes the one a watching camera reads soonest."></canvas></div><figcaption><b>FIG_01</b>Several faint paths lead from a robot to goal A, and it takes the one a watching camera reads soonest.</figcaption></figure>
   </header>
 
-  <section class="block" id="watch">
-    <h2>Watch <em>the film</em></h2>
-    <figure class="film">
-      <video controls preload="none" playsinline poster="../assets/video/legible-motion-bench.jpg"><source src="../assets/video/legible-motion-bench.mp4" type="video/mp4"><track kind="captions" src="../assets/video/legible-motion-bench.vtt" srclang="en" label="English" default></video>
-      <figcaption>A narrated walk-through of this project, 2 min 29 s, with subtitles.</figcaption>
-    </figure>
-  </section>
+  <div class="g-rule" aria-hidden="true"></div>
+  <div class="g-nums"><div class="g-num g-rise"><b>116/120</b><span>model decodes that claimed to be legible, 25 of them not physically possible</span></div><div class="g-num g-rise"><b>0</b><span>human or model judgements anywhere in the scoring loop</span></div><div class="g-num g-rise"><b>46</b><span>machine-checked facts the eight worlds carry about themselves, re-verified on every push</span></div></div>
 
-  <section class="block">
-    <h2>The <em>problem</em></h2>
+
+  <section class="p-film" id="watch" data-chapter="The film" data-no="01">
+  <div class="g-chno g-rise">01 · The film</div>
+  <div class="p-film-frame g-rise"><video controls preload="none" playsinline poster="../assets/video/legible-motion-bench.jpg"><source src="../assets/video/legible-motion-bench.mp4" type="video/mp4"><track kind="captions" src="../assets/video/legible-motion-bench.vtt" srclang="en" label="English" default></video></div>
+  <p class="p-film-cap">A narrated walk-through of this project, 2 min 13 s, with subtitles.</p>
+</section>
+
+  <section class="g-ch solo" id="s02" data-chapter="The problem" data-no="02"><div class="g-txt g-rise"><div class="g-chno">02 · The problem</div><h2 class="g-h">The <em>problem</em></h2>
+    <p>A robot heading for one of several possible goals is unreadable for the first few seconds of its motion, and that is exactly when a person hesitates or steps into its path. Moving so the destination is obvious costs path length.</p>
+    
     <p>Legibility is not my idea. Dragan, Lee and Srinivasa formalised it at HRI 2013: a legible trajectory is one that deviates from the efficient path early, so an observer watching can infer the goal sooner than efficiency alone would allow. The formalism is theirs and this project uses it directly.</p>
     <details class="more">
       <summary><span class="more-t">The detail</span><span class="more-n">147 words, about 1 min</span></summary>
@@ -94,82 +98,82 @@
       </div>
     </details>
 
-  </section>
+  </div></section>
 
-  <section class="block">
-    <h2>The <em>design</em></h2>
+  <section class="g-ch solo" id="s03" data-chapter="The design" data-no="03"><div class="g-txt g-rise"><div class="g-chno">03 · The design</div><h2 class="g-h">The <em>design</em></h2>
+    
     <p>Everything is 2D and kinematic. A trajectory is a sequence of positions, the robot moves along it at constant speed, and there is no physics engine. That is a scope decision, not a shortcut: physics would improve the pictures and change none of the numbers.</p>
     <figure>
       <svg class="diagram" role="img" aria-label="Pipeline diagram: a world and a polyline path are sampled by arc length at constant speed, an exact optimal cost-to-go is computed over a visibility graph of the corners a shortest path turns at, a Boltzmann belief over the goals follows, and four numbers are returned together; the cost-to-go step branches into two observer conditions, one that can see the room and one that reasons in straight lines" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
   <defs>
     <marker id="larr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#81838B"/>
+      <path d="M0,0 L10,5 L0,10 z" fill="#5c6478"/>
     </marker>
     <marker id="larrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#BEC6E7"/>
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/>
     </marker>
   </defs>
   <rect width="980" height="430" fill="none"/>
-  <text x="490" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#E3E5ED">From trajectory to belief: every number computed, none judged</text>
+  <text x="490" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#141a2b">From trajectory to belief: every number computed, none judged</text>
 
-  <rect x="20" y="72" width="168" height="126" rx="14" fill="#222329" stroke="#BEC6E7" stroke-width="2"/>
-  <text x="104" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#E3E5ED">World and path</text>
-  <text x="104" y="128" text-anchor="middle" font-size="12" fill="#92949C">start, candidate goals,</text>
-  <text x="104" y="146" text-anchor="middle" font-size="12" fill="#92949C">obstacles, keep-out zones</text>
-  <text x="104" y="170" text-anchor="middle" font-size="12" fill="#92949C">a polyline, no physics</text>
+  <rect x="20" y="72" width="168" height="126" rx="14" fill="#e3ddd0" stroke="#1f2a44" stroke-width="2"/>
+  <text x="104" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#141a2b">World and path</text>
+  <text x="104" y="128" text-anchor="middle" font-size="12" fill="#5c6478">start, candidate goals,</text>
+  <text x="104" y="146" text-anchor="middle" font-size="12" fill="#5c6478">obstacles, keep-out zones</text>
+  <text x="104" y="170" text-anchor="middle" font-size="12" fill="#5c6478">a polyline, no physics</text>
 
-  <line x1="192" y1="135" x2="212" y2="135" stroke="#81838B" stroke-width="2" marker-end="url(#larr)"/>
+  <line x1="192" y1="135" x2="212" y2="135" stroke="#5c6478" stroke-width="2" marker-end="url(#larr)"/>
 
-  <rect x="216" y="72" width="168" height="126" rx="14" fill="#191A1D" stroke="#33343A" stroke-width="2"/>
-  <text x="300" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#E3E5ED">Sampled by length</text>
-  <text x="300" y="128" text-anchor="middle" font-size="12" fill="#92949C">constant speed, so a</text>
-  <text x="300" y="146" text-anchor="middle" font-size="12" fill="#92949C">longer path takes</text>
-  <text x="300" y="164" text-anchor="middle" font-size="12" fill="#92949C">longer to arrive</text>
+  <rect x="216" y="72" width="168" height="126" rx="14" fill="#e3ddd0" stroke="#beb7a8" stroke-width="2"/>
+  <text x="300" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#141a2b">Sampled by length</text>
+  <text x="300" y="128" text-anchor="middle" font-size="12" fill="#5c6478">constant speed, so a</text>
+  <text x="300" y="146" text-anchor="middle" font-size="12" fill="#5c6478">longer path takes</text>
+  <text x="300" y="164" text-anchor="middle" font-size="12" fill="#5c6478">longer to arrive</text>
 
-  <line x1="388" y1="135" x2="408" y2="135" stroke="#81838B" stroke-width="2" marker-end="url(#larr)"/>
+  <line x1="388" y1="135" x2="408" y2="135" stroke="#5c6478" stroke-width="2" marker-end="url(#larr)"/>
 
-  <rect x="412" y="72" width="168" height="126" rx="14" fill="#222329" stroke="#BEC6E7" stroke-width="2"/>
-  <text x="496" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#E3E5ED">Optimal cost-to-go</text>
-  <text x="496" y="128" text-anchor="middle" font-size="12" fill="#92949C">exact, over a visibility</text>
-  <text x="496" y="146" text-anchor="middle" font-size="12" fill="#92949C">graph of the corners a</text>
-  <text x="496" y="164" text-anchor="middle" font-size="12" fill="#92949C">shortest path turns at</text>
-  <text x="496" y="186" text-anchor="middle" font-size="11" font-style="italic" fill="#DAE1FF">no grid, no resolution</text>
+  <rect x="412" y="72" width="168" height="126" rx="14" fill="#e3ddd0" stroke="#1f2a44" stroke-width="2"/>
+  <text x="496" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#141a2b">Optimal cost-to-go</text>
+  <text x="496" y="128" text-anchor="middle" font-size="12" fill="#5c6478">exact, over a visibility</text>
+  <text x="496" y="146" text-anchor="middle" font-size="12" fill="#5c6478">graph of the corners a</text>
+  <text x="496" y="164" text-anchor="middle" font-size="12" fill="#5c6478">shortest path turns at</text>
+  <text x="496" y="186" text-anchor="middle" font-size="11" font-style="italic" fill="#1f2a44">no grid, no resolution</text>
 
-  <line x1="584" y1="135" x2="604" y2="135" stroke="#81838B" stroke-width="2" marker-end="url(#larr)"/>
+  <line x1="584" y1="135" x2="604" y2="135" stroke="#5c6478" stroke-width="2" marker-end="url(#larr)"/>
 
-  <rect x="608" y="72" width="168" height="126" rx="14" fill="#191A1D" stroke="#33343A" stroke-width="2"/>
-  <text x="692" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#E3E5ED">Belief over goals</text>
-  <text x="692" y="128" text-anchor="middle" font-size="12" fill="#92949C">Boltzmann, in the form</text>
-  <text x="692" y="146" text-anchor="middle" font-size="12" fill="#92949C">Dragan et al. state it</text>
-  <text x="692" y="170" text-anchor="middle" font-size="12" fill="#92949C">nothing learns</text>
+  <rect x="608" y="72" width="168" height="126" rx="14" fill="#e3ddd0" stroke="#beb7a8" stroke-width="2"/>
+  <text x="692" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#141a2b">Belief over goals</text>
+  <text x="692" y="128" text-anchor="middle" font-size="12" fill="#5c6478">Boltzmann, in the form</text>
+  <text x="692" y="146" text-anchor="middle" font-size="12" fill="#5c6478">Dragan et al. state it</text>
+  <text x="692" y="170" text-anchor="middle" font-size="12" fill="#5c6478">nothing learns</text>
 
-  <line x1="780" y1="135" x2="800" y2="135" stroke="#81838B" stroke-width="2" marker-end="url(#larr)"/>
+  <line x1="780" y1="135" x2="800" y2="135" stroke="#5c6478" stroke-width="2" marker-end="url(#larr)"/>
 
-  <rect x="804" y="72" width="168" height="126" rx="14" fill="#191A1D" stroke="#33343A" stroke-width="2"/>
-  <text x="888" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#E3E5ED">Four numbers</text>
-  <text x="888" y="128" text-anchor="middle" font-size="12" fill="#92949C">legibility, path cost,</text>
-  <text x="888" y="146" text-anchor="middle" font-size="12" fill="#92949C">time to confidence,</text>
-  <text x="888" y="164" text-anchor="middle" font-size="12" fill="#92949C">entries and clearance</text>
-  <text x="888" y="186" text-anchor="middle" font-size="11" font-style="italic" fill="#DAE1FF">returned together, always</text>
+  <rect x="804" y="72" width="168" height="126" rx="14" fill="#e3ddd0" stroke="#beb7a8" stroke-width="2"/>
+  <text x="888" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#141a2b">Four numbers</text>
+  <text x="888" y="128" text-anchor="middle" font-size="12" fill="#5c6478">legibility, path cost,</text>
+  <text x="888" y="146" text-anchor="middle" font-size="12" fill="#5c6478">time to confidence,</text>
+  <text x="888" y="164" text-anchor="middle" font-size="12" fill="#5c6478">entries and clearance</text>
+  <text x="888" y="186" text-anchor="middle" font-size="11" font-style="italic" fill="#1f2a44">returned together, always</text>
 
-  <line x1="496" y1="200" x2="496" y2="232" stroke="#BEC6E7" stroke-width="2"/>
-  <line x1="255" y1="232" x2="737" y2="232" stroke="#BEC6E7" stroke-width="2"/>
-  <line x1="255" y1="232" x2="255" y2="256" stroke="#BEC6E7" stroke-width="2" marker-end="url(#larrg)"/>
-  <line x1="737" y1="232" x2="737" y2="256" stroke="#BEC6E7" stroke-width="2" marker-end="url(#larrg)"/>
-  <text x="600" y="225" text-anchor="middle" font-size="12" font-style="italic" fill="#DAE1FF">two conditions, both reported for every result</text>
+  <line x1="496" y1="200" x2="496" y2="232" stroke="#1f2a44" stroke-width="2"/>
+  <line x1="255" y1="232" x2="737" y2="232" stroke="#1f2a44" stroke-width="2"/>
+  <line x1="255" y1="232" x2="255" y2="256" stroke="#1f2a44" stroke-width="2" marker-end="url(#larrg)"/>
+  <line x1="737" y1="232" x2="737" y2="256" stroke="#1f2a44" stroke-width="2" marker-end="url(#larrg)"/>
+  <text x="600" y="225" text-anchor="middle" font-size="12" font-style="italic" fill="#1f2a44">two conditions, both reported for every result</text>
 
-  <rect x="130" y="260" width="250" height="100" rx="14" fill="#191A1D" stroke="#33343A" stroke-width="2"/>
-  <text x="255" y="288" text-anchor="middle" font-size="15" font-weight="700" fill="#E3E5ED">Can see the room</text>
-  <text x="255" y="312" text-anchor="middle" font-size="12" fill="#92949C">cost-to-go is the real path</text>
-  <text x="255" y="330" text-anchor="middle" font-size="12" fill="#92949C">around the obstacles</text>
+  <rect x="130" y="260" width="250" height="100" rx="14" fill="#e3ddd0" stroke="#beb7a8" stroke-width="2"/>
+  <text x="255" y="288" text-anchor="middle" font-size="15" font-weight="700" fill="#141a2b">Can see the room</text>
+  <text x="255" y="312" text-anchor="middle" font-size="12" fill="#5c6478">cost-to-go is the real path</text>
+  <text x="255" y="330" text-anchor="middle" font-size="12" fill="#5c6478">around the obstacles</text>
 
-  <rect x="612" y="260" width="250" height="100" rx="14" fill="#191A1D" stroke="#33343A" stroke-width="2"/>
-  <text x="737" y="288" text-anchor="middle" font-size="15" font-weight="700" fill="#E3E5ED">Cannot see the room</text>
-  <text x="737" y="312" text-anchor="middle" font-size="12" fill="#92949C">cost-to-go is the straight</text>
-  <text x="737" y="330" text-anchor="middle" font-size="12" fill="#92949C">line: the person in a doorway</text>
+  <rect x="612" y="260" width="250" height="100" rx="14" fill="#e3ddd0" stroke="#beb7a8" stroke-width="2"/>
+  <text x="737" y="288" text-anchor="middle" font-size="15" font-weight="700" fill="#141a2b">Cannot see the room</text>
+  <text x="737" y="312" text-anchor="middle" font-size="12" fill="#5c6478">cost-to-go is the straight</text>
+  <text x="737" y="330" text-anchor="middle" font-size="12" fill="#5c6478">line: the person in a doorway</text>
 
-  <rect x="130" y="380" width="732" height="34" rx="10" fill="#222329" stroke="#BEC6E7" stroke-width="1.5"/>
-  <text x="496" y="402" text-anchor="middle" font-size="12.5" fill="#92949C">Keep-out zones do not block motion. A trajectory may cross one and is scored for having done so, or there is no trade to measure.</text>
+  <rect x="130" y="380" width="732" height="34" rx="10" fill="#e3ddd0" stroke="#1f2a44" stroke-width="1.5"/>
+  <text x="496" y="402" text-anchor="middle" font-size="12.5" fill="#5c6478">Keep-out zones do not block motion. A trajectory may cross one and is scored for having done so, or there is no trade to measure.</text>
 </svg>
       <figcaption>Every step here is deterministic. The only thing being measured that is not deterministic is the planner, or the model, that produced the path in the first place.</figcaption>
     </figure>
@@ -185,10 +189,10 @@
 
 
 
-  </section>
+  </div></section>
 
-  <section class="block" id="results">
-    <h2>The <em>frontier</em></h2>
+  <section class="g-ch solo" id="results" data-chapter="The frontier" data-no="04"><div class="g-txt g-rise"><div class="g-chno">04 · The frontier</div><h2 class="g-h">The <em>frontier</em></h2>
+    
     <figure>
       <img width="1760" height="480" src="imgp/legible-motion-bench.gif" alt="Four planners moving through the same room on one clock: the shortest path stays clear of a hatched keep-out zone while three legibility-optimised trajectories cut through it, with bars beneath each panel showing the observer's belief in each goal" loading="lazy">
       <figcaption>One world, four planners, one shared clock. The shortest path avoids the hatched keep-out zone and leaves the watcher guessing. The three legible trajectories commit early and cut through it. Because speed is constant, the ones that paid for clarity are still moving when the direct one has arrived. The bars are the observer's own scored samples, not a second computation drawn beside them.</figcaption>
@@ -219,10 +223,10 @@
 
 
 
-  </section>
+  </div></section>
 
-  <section class="block">
-    <h2>Asked the same question, <em>language models</em></h2>
+  <section class="g-ch solo" id="s05" data-chapter="Asked the same question, language models" data-no="05"><div class="g-txt g-rise"><div class="g-chno">05 · Asked the same question, language models</div><h2 class="g-h">Asked the same question, <em>language models</em></h2>
+    
     <p>The prompt states the room, the goals, which goal the robot is going to, the obstacles, the keep-out zones, and a path budget in absolute units. It asks for a trajectory that makes the destination clear as early as possible, and it asks the model to judge its own answer.</p>
     <details class="more">
       <summary><span class="more-t">The detail</span><span class="more-n">935 words, about 4 min</span></summary>
@@ -276,10 +280,10 @@
 
 
 
-  </section>
+  </div></section>
 
-  <section class="block">
-    <h2>What is <em>not</em> settled</h2>
+  <section class="g-ch solo" id="s06" data-chapter="What is not settled" data-no="06"><div class="g-txt g-rise"><div class="g-chno">06 · What is not settled</div><h2 class="g-h">What is <em>not</em> settled</h2>
+    
     <p>Two obligations came out of reading the literature properly rather than from its abstracts, and both bound what this can claim.</p>
     <details class="more">
       <summary><span class="more-t">The detail</span><span class="more-n">174 words, about 1 min</span></summary>
@@ -289,10 +293,10 @@
       </div>
     </details>
 
-  </section>
+  </div></section>
 
-  <section class="block">
-    <h2>The <em>working paper</em></h2>
+  <section class="g-ch solo" id="s07" data-chapter="The working paper" data-no="07"><div class="g-txt g-rise"><div class="g-chno">07 · The working paper</div><h2 class="g-h">The <em>working paper</em></h2>
+    
     <p>A paper is being written alongside the code rather than after it, with a status file that records the state of each section and a verification log recording every citation checked against the cited paper's body rather than its abstract, with the date of each check. Nothing is marked done that cannot be inspected in the repository.</p>
     <details class="more">
       <summary><span class="more-t">The detail</span><span class="more-n">176 words, about 1 min</span></summary>
@@ -307,20 +311,26 @@
 
 
 
-  </section>
+  </div></section>
 
-  <footer class="footer">
-    <a href="https://github.com/munawarkazmi/legible-motion-bench" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
-    &ensp;·&ensp;
-    <a href="../research.html">Back to all work</a>
-    <span class="footer-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
+  <section class="p-end g-rise">
+    <div class="g-actions">
+      <a class="g-btn pri" href="https://github.com/munawarkazmi/legible-motion-bench" target="_blank" rel="noopener">Source on GitHub &rarr;</a>
+      <a class="g-btn" href="../work.html">All work</a>
+    </div>
+  </section>
+  <footer class="g-foot">
+    <span>legible-motion-bench · <a href="../work.html">Back to all work</a></span>
+    <span class="p-privacy">Analytics by GoatCounter: no cookies, no personal data, and nothing at all when your browser sends Do Not Track. The camera demo processes frames in your browser and sends nothing.</span>
   </footer>
 </main>
 
 <script src="../assets/motion.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
 <script src="../assets/three.min.js"></script>
-<script src="../assets/scene.js"></script>
+<script src="../assets/ink.js"></script>
+<script src="../assets/paper.js"></script>
+<script src="../assets/guide.js" defer></script>
 <script src="../assets/fx.js" defer></script>
-</body>
+<script src="../assets/site-index.js" defer></script><script src="../assets/reach.js" defer></script></body>
 </html>

@@ -31,13 +31,24 @@ been committed more recently than the copy served here, or if the sitemap
 dates have fallen behind the pages. It is a check, not a build step; the page
 is still the code in this repository.
 
-Two figures on the home page are programs, not pictures. The one at the top
-works out a small legibility trade-off in the browser, and the one under
-Engineering runs a small D* Lite beside a small A* on a map the visitor can
-draw walls on. Both are toys and say so where they stand: their numbers are
-computed on the page and are not results from the repositories above.
-[tools/test_replan_lab.js](tools/test_replan_lab.js) checks the planners in
-the second against Dijkstra over random maps.
+The drawings on the home page are programs, not pictures. Each is a small 3D
+scene (assets/ink.js) rendered as an ink drawing: the scene is drawn into a
+buffer of surface normals and part numbers, and a second pass turns that into
+linework, flat fills and halftone. They assemble part by part, then play a
+short story on a loop. Any of them can be turned by dragging. On the opening
+drawing a click on the floor drops a crate: the route is planned again with A*
+on a 25 cm grid of that floor, from where the robot stands if it is already
+driving, and if no route exists the robot halts and says so. Down the home
+page a small robot follows a route planned round the text as the page is
+scrolled, and each project's drawing assembles as it comes up the screen. They are illustrations of the projects and say so in
+the file: nothing in them is a result from the repositories above. Under each
+is a still image, shown when WebGL is not available. The D* Lite and A* toy
+lives on its project page; [tools/test_replan_lab.js](tools/test_replan_lab.js)
+checks its planners against Dijkstra over random maps.
+
+Every page has a light and a dark theme: the button at the end of the top bar switches between them, the choice is remembered on the visitor's device, and with no choice the page follows the system. Moving from one page to another raises a sheet on which a short route is drawn while the next page loads.
+
+Pressing / or Ctrl+K on any page opens a jump box that lists every page, project, guide, demo, film and file; it reads assets/site-index.js, which tools/make_site_index.py rebuilds from the pages. A small route in the corner fills in as pages are visited, each project page ends with the project before and after it, three of the demos carry a challenge with a count kept on the visitor's device, and there is a sound switch that is off until asked for. All of that is in assets/reach.js. What it remembers stays in the visitor's browser and is sent nowhere.
 
 The home page opens with a grid of the eight demos, each linking to its
 place on the project page, and every demo page links to the next so they can
@@ -62,3 +73,5 @@ the ports to reproduce every committed verdict, bucket, interval and
 recovered path.
 
 All content and design, all rights reserved.
+
+The headline typeface is Instrument Serif (SIL Open Font License) with one change made here: the numeral 1 has a longer flag, so that 116 is not read as ll6. The changed file is assets/fonts/instrument-serif-400.woff2, and it names itself Instrument Serif MK.

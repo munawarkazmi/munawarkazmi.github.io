@@ -1,0 +1,13 @@
+{
+  "name": "Munawar Kazmi",
+  "short_name": "M. Kazmi",
+  "description": "Robotics and AI engineer. Verification layers that stop unsafe plans before hardware moves.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f2eee4",
+  "theme_color": "#f2eee4",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

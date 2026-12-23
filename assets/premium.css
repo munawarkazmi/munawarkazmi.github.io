@@ -314,3 +314,15 @@ nav .links a.keep+a.keep,.pnav .links a.keep+a.keep{margin-left:calc(-1 * clamp(
 .endcta .reach .link{color:#f4f3ef;border-bottom:1px solid rgba(255,255,255,.34);padding-bottom:3px;text-decoration:none}
 /* the one number where the warning colour is on message */
 .warnw{color:#ffb27a;font-weight:500}
+
+/* phones: the name stays, and the links get a row of their own at a size a thumb can hit */
+@media (max-width:620px){
+  nav.wrap .inner,.pnav>div{flex-wrap:wrap;gap:0 20px!important;padding-block:12px 2px!important}
+  .logo,.pnav .logo{font-size:15px!important;gap:10px!important;margin-right:auto}
+  nav .links,.pnav .links{display:contents!important}
+  nav .links a.keep,.pnav .links a.keep{order:1;font-size:11px!important}
+  nav.wrap .inner::after,.pnav>div::after{content:"";order:2;flex-basis:100%;height:0}
+  nav .links a:not(.keep),.pnav .links a:not(.keep){order:3;font-size:11.5px;letter-spacing:.08em;padding-block:13px!important}
+  nav .links a:not(.keep)::after,.pnav .links a:not(.keep)::after{bottom:7px}
+  #top.hero{padding-top:86px}
+}

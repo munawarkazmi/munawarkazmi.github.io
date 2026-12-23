@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="assets/home-fonts.css"><style>
+@page{size:148mm 210mm;margin:0}
+*{box-sizing:border-box}html,body{margin:0}
+body{width:148mm;height:210mm;background:#f2eee4;color:#3a4256;font:400 10.4pt/1.45 "IBM Plex Sans",sans-serif;position:relative;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact;background-image:linear-gradient(rgba(31,42,68,.055) .25mm,transparent .25mm),linear-gradient(90deg,rgba(31,42,68,.055) .25mm,transparent .25mm);background-size:5mm 5mm;background-position:4mm 4mm}
+.frame{position:absolute;inset:7mm;border:.45mm solid #1f2a44;display:flex;flex-direction:column;background:rgba(242,238,228,.0)}
+.tick{position:absolute;width:5mm;height:5mm;border:0 solid #1f2a44}
+.tick.a{left:2mm;top:2mm;border-left-width:.3mm;border-top-width:.3mm}.tick.b{right:2mm;top:2mm;border-right-width:.3mm;border-top-width:.3mm}.tick.c{left:2mm;bottom:2mm;border-left-width:.3mm;border-bottom-width:.3mm}.tick.d{right:2mm;bottom:2mm;border-right-width:.3mm;border-bottom-width:.3mm}
+.mono{font:500 6.6pt/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#5c6478}
+.top{display:flex;justify-content:space-between;align-items:center;padding:4.2mm 5mm;border-bottom:.3mm solid #1f2a44}
+.top b{display:flex;align-items:center;gap:2.2mm;font:600 9.4pt/1 "IBM Plex Sans",sans-serif;color:#141a2b}.top b i{width:2.3mm;height:2.3mm;background:#c2360f;display:block}
+.head{padding:5.2mm 5mm 0}
+h1{margin:2.4mm 0 0;font:400 25pt/1.02 "Instrument Serif",serif;letter-spacing:-.01em;color:#141a2b}h1 em{color:#c2360f}
+.art{margin:4.6mm 5mm 0;height:62mm;border:.3mm solid #1f2a44;background:#fbf8f1;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.art img{max-width:100%;max-height:100%;display:block}
+.art span{position:absolute;left:2.4mm;top:2.4mm}
+.claim{padding:4.6mm 5mm 0;font:400 13.6pt/1.22 "Instrument Serif",serif;color:#141a2b}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:4.6mm 5mm 0;flex:1;align-items:start}
+.num b{display:block;margin-top:2mm;font:400 37pt/.95 "Instrument Serif",serif;letter-spacing:-.02em;color:#141a2b;white-space:nowrap}
+.num p{margin:2.2mm 0 0;font-size:9.4pt;line-height:1.4}
+.stop{border:.45mm solid #c2360f;padding:3.4mm 3.6mm 3.8mm;background:#fbf8f1}
+.stop .mono{color:#c2360f}.stop p{margin:2.2mm 0 0;font:400 12pt/1.25 "Instrument Serif",serif;color:#141a2b}
+.block{display:grid;grid-template-columns:1.25fr 1fr 1.5fr 19mm;border-top:.3mm solid #1f2a44}
+.block>div{padding:2.6mm 3mm 2.8mm;border-right:.3mm solid #1f2a44;min-width:0}.block>div:last-child{border-right:0;padding:1.8mm}
+.block p{margin:1.6mm 0 0;font:500 8.2pt/1.25 "IBM Plex Sans",sans-serif;color:#141a2b}
+.block svg{display:block;width:100%;height:auto;fill:#1f2a44}
+.url{padding:2.2mm 5mm;border-top:.3mm solid #1f2a44;display:flex;justify-content:space-between}
+</style></head><body><i class="tick a"></i><i class="tick b"></i><i class="tick c"></i><i class="tick d"></i><div class="frame" id="f"></div>
+<script>
+function fill(d){var e=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')};var f=d.facts||[];
+document.getElementById('f').innerHTML='<div class="top"><b><i></i>Munawar Kazmi</b><span class="mono">Sheet '+String(d.n).padStart(2,'0')+' of '+d.total+'</span></div>'+
+'<div class="head"><div class="mono">'+e(d.name)+'</div><h1>'+d.h1+'</h1></div>'+
+'<div class="art"><span class="mono">Fig. 1</span><img id="im" src="'+d.img+'"></div>'+
+'<div class="claim">'+e(d.claim)+'</div>'+
+'<div class="two"><div class="num"><div class="mono">The number</div><b>'+e(d.num)+'</b><p>'+e(d.cap)+'</p></div><div class="stop"><div class="mono">Where it stops</div><p>'+e(d.stop)+'</p></div></div>'+
+'<div class="block"><div><div class="mono">Drawn by</div><p>'+e(f[0]||'Munawar Kazmi')+'</p></div><div><div class="mono">'+(f[1]?'Date':'Sheet')+'</div><p>'+e(f[1]||(d.n+' of '+d.total))+'</p></div><div><div class="mono">'+(f[2]?'Status':'Read it at')+'</div><p>'+e(f[2]||'munawarkazmi.com')+'</p></div><div>'+d.qr+'</div></div>'+
+'<div class="url"><span class="mono">'+e(d.url)+'</span><span class="mono">Scan to open</span></div>';
+var im=document.getElementById('im');im.decode().then(function(){var c=document.createElement('canvas');c.width=c.height=4;var x=c.getContext('2d');x.drawImage(im,0,0,im.naturalWidth,im.naturalHeight);var p=x.getImageData(0,0,1,1).data;im.parentNode.style.background='rgb('+p[0]+','+p[1]+','+p[2]+')';window.READY=1},function(){window.READY=1});}
+</script></body></html>

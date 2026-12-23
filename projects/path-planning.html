@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="on-paper">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,8 @@
 <meta name="description" content="A* vs D* Lite global planners for ROS2 Nav2: D* Lite replans 4.3x faster on average in a fair, seeded 200-trial benchmark, validated against Dijkstra ground truth and re-run in CI.">
 <link rel="canonical" href="https://munawarkazmi.com/projects/path-planning.html">
 <meta name="author" content="Munawar Kazmi">
-<meta name="theme-color" content="#08090b">
+<meta name="theme-color" content="#f2eee4">
+<script src="../assets/theme.js"></script><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/instrument-serif-400.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/instrument-serif-400-italic.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/ibm-plex-sans-400-latin.woff2">
 <meta property="og:title" content="ROS2 Dynamic Path Planning · Munawar Kazmi">
 <meta property="og:description" content="A* vs D* Lite global planners for ROS2 Nav2: D* Lite replans 4.3x faster on average in a fair, seeded 200-trial benchmark, validated against Dijkstra ground truth and re-run in CI.">
 <meta property="og:image" content="https://munawarkazmi.com/assets/og-card.png">
@@ -18,9 +19,9 @@
 <meta property="og:site_name" content="Munawar Kazmi">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png">
-<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-<link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png?v=2">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=2"><link rel="manifest" href="../site.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png?v=2">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/source-serif-4-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-500-latin.woff2" crossorigin>
 <script>document.documentElement.setAttribute("data-theme","dark")</script>
@@ -29,7 +30,9 @@
 <link rel="stylesheet" href="../assets/premium.css">
 <link rel="stylesheet" href="../assets/guide.css">
 <link rel="stylesheet" href="../assets/project-page.css">
-<link rel="stylesheet" href="../assets/fx.css">
+<link rel="stylesheet" href="../assets/fx.css"><link rel="stylesheet" href="../assets/reach.css">
+<link rel="stylesheet" href="../assets/paper-pages.css">
+<link rel="stylesheet" href="../assets/paper-dark.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,7 +58,7 @@
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
-<header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><a class="keep" href="../files/Kazmi_Resume.pdf">Resume</a><a class="keep" href="../files/Kazmi_CV.pdf">CV</a></div></div></header>
+<header class="pnav"><div><a class="logo" href="../index.html"><i></i>Munawar Kazmi</a><div class="links"><a href="../work.html">Work</a><a href="../work.html#try">Demos</a><a href="../research.html">Research</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a><span class="rc-cv"><button type="button" class="rc-btn" aria-haspopup="true" aria-expanded="false">CV</button><div class="rc-pop"><a href="../files/Kazmi_Resume.pdf">One-page resume<span>PDF, for hiring teams</span></a><a href="../files/Kazmi_CV.pdf">Academic CV<span>PDF, for supervisors</span></a></div></span><span class="rc-set" data-v="2"><button type="button" class="rc-btn" data-jump aria-label="Jump to anything on this site"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.8 12.8 17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg><kbd>/</kbd></button><span class="rc-cv rc-more"><button type="button" class="rc-btn" aria-haspopup="true" aria-expanded="false" aria-label="Theme and sound"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M3 6h9M16 6h1M3 14h1M8 14h9" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="14" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="14" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="rc-pop"><button type="button" class="rc-row" data-theme-toggle aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"/></svg><span>Dark theme</span><i></i></button><button type="button" class="rc-row" data-sound aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 7.6h3.2L10.4 4v12l-4.2-3.6H3z" fill="currentColor"/><path d="M13 7.2a4 4 0 0 1 0 5.6M15.2 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Sound</span><i></i></button></div></span></span></div></div></header>
 <main class="g p-page" id="main-content">
   <div class="g-bar" aria-hidden="true"><b>PLANNING</b><span class="t">ros2-dynamic-path-planning</span><a class="hide-s" href="#try">Try it</a><a class="hide-s" href="https://github.com/munawarkazmi/ros2-dynamic-path-planning" target="_blank" rel="noopener">GitHub</a><i></i></div>
 
@@ -64,8 +67,8 @@
       <div class="g-kicker"><span>Project</span><span>ROS2 · C++20 · Nav2</span></div>
       <h1>Planning paths that survive a <em>changing world</em></h1>
       <p class="p-lede">Two Nav2 planners in modern C++, raced on the moment an obstacle lands on the route.</p>
-      <div class="g-actions p-ctas"><a class="g-btn pri" href="#watch">Watch the film, 3 min</a><a class="g-btn" href="#try">Try it here</a><a class="g-btn" href="https://github.com/munawarkazmi/ros2-dynamic-path-planning" target="_blank" rel="noopener">View on GitHub</a></div>
-      <p class="p-sub"><a href="path-planning-guide.html">Read the plain-language guide</a><a href="#results">Jump to results</a></p>
+      <div class="g-actions p-ctas"><a class="g-btn pri" href="#watch">Watch the film, 2 min</a><a class="g-btn" href="#try">Try it here</a><a class="g-btn" href="https://github.com/munawarkazmi/ros2-dynamic-path-planning" target="_blank" rel="noopener">View on GitHub</a></div><a class="rc-guide" href="path-planning-guide.html"><span>Plain-language guide</span><b>Read this project without the jargon</b><i aria-hidden="true">→</i></a><div class="rc-card"><a class="thumb" href="../assets/cards/path-planning.png" download="path-planning-card.png" aria-label="Save the one-page card of this project"><img src="../assets/cards/thumb/path-planning.jpg" alt="" width="88" height="125"></a><div><span>Sheet 06 of 12</span><b>This project on one card</b><div class="row"><a class="rc-btn" href="../assets/cards/path-planning.png" download="path-planning-card.png">Save</a><a class="rc-btn" href="../assets/cards/path-planning.pdf" target="_blank" rel="noopener">Print</a><button type="button" class="rc-btn" data-share>Pass it on</button></div></div></div>
+      <p class="p-sub"><a href="#results">Jump to results</a></p>
       <p class="p-facts"><span>Sole developer</span><span>Nov 2025 to Aug 2026</span><span>Complete, every result replayed in CI</span></p>
     </div>
     <figure class="g-mast-fig g-fig" style="position:relative;top:0"><svg class="gfig tall" viewBox="-153 76 998 527" role="img" aria-label="Two copies of the same office floor after a person steps into a corridor. On top, replanning from scratch: nearly the whole floor is shaded as re-examined, 125,760 positions. Below, repair: only a small patch around the person is shaded, 256 positions. Both produce the same route." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><polyline class="guide" points="114.5,183.6 114.5,409.2"/>
@@ -809,7 +812,7 @@
 <section class="p-film" id="watch" data-chapter="The film" data-no="02">
   <div class="g-chno g-rise">02 · The film</div>
   <div class="p-film-frame g-rise"><video controls preload="none" playsinline poster="../assets/video/path-planning.jpg"><source src="../assets/video/path-planning.mp4" type="video/mp4"><track kind="captions" src="../assets/video/path-planning.vtt" srclang="en" label="English" default></video></div>
-  <p class="p-film-cap">A narrated walk-through of this project, 2 min 48 s, with subtitles.</p>
+  <p class="p-film-cap">A narrated walk-through of this project, 2 min 23 s, with subtitles.</p>
 </section><section class="g-ch" id="s03" data-chapter="The problem" data-no="03"><div class="g-txt g-rise"><div class="g-chno">03 · The problem</div><h2 class="g-h">Rebuild, <em>or repair?</em></h2><p class="p-sum">A* throws everything away when the world changes. D* Lite keeps what it learned.</p><div class="p-cards n3"><div class="p-card"><span>A*</span><b>125,760</b><p>Positions re-examined.</p></div><div class="p-card"><span>D* Lite</span><b>256</b><p>Same route, same quality.</p></div><div class="p-card"><span>Map</span><b>39 × 58 m</b><p>A real indoor floor plan.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>Warehouses, hospitals, and homes never hold still. A robot plans a route, someone steps into it, and the plan is suddenly wrong. Classic A* handles this by throwing everything away and searching again from scratch, which costs processing spikes exactly when smoothness matters most. D* Lite takes the other road: it repairs the existing plan incrementally, reusing everything the previous search already learned.</p>
     
       
@@ -1067,5 +1070,5 @@
 <script src="../assets/guide.js" defer></script>
 <script src="../assets/fx.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-</body>
+<script src="../assets/site-index.js" defer></script><script src="../assets/reach.js" defer></script></body>
 </html>
