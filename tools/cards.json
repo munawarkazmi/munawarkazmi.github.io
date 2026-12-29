@@ -15,8 +15,8 @@
   "stop": "Thirty instructions per condition gives counts, not percentages."
  },
  "legibility-bounds": {
-  "num": "32 / 32",
-  "cap": "certified intervals, zero violations",
+  "num": "20,523",
+  "cap": "trajectories measured in 480 random worlds, none above its bound",
   "stop": "The observer is a mathematical model. It has never been validated against people."
  },
  "esp32-motion-detector": {

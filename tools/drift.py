@@ -96,23 +96,17 @@ def _suite(repo: Path) -> list[dict]:
     return _json(repo, "results/suite_bounds.json")["rows"]
 
 
-def _witness_wins(repo: Path) -> str:
-    rows = _suite(repo)
-    won = [
-        r for r in rows
-        if r["witness_achieved"] is not None
-        and r["witness_achieved"] > r["search_achieved"]
-    ]
-    return f"{len(won)} of {len(rows)}"
+def _lb(key: str):
+    """A number the legibility-bounds paper prints, read from its own summary.
 
-
-def _witness_margin(repo: Path) -> float:
-    rows = _suite(repo)
-    return max(
-        r["witness_achieved"] - r["search_achieved"] for r in rows
-        if r["witness_achieved"] is not None
-        and r["witness_achieved"] > r["search_achieved"]
-    )
+    `tools/build_iros_tables.py` writes paper_iros/generated/summary.json from
+    the records under results/iros/, with the paper's checks and rounding, so a
+    figure read here is the figure the paper prints.
+    """
+    def read(repo: Path) -> str:
+        value = _json(repo, "paper_iros/generated/summary.json")["numbers"][key]
+        return value.replace("\\,", ",").replace("\\_", "_")
+    return read
 
 
 def _csv_rows(repo: Path, rel: str) -> list[dict]:
@@ -271,7 +265,7 @@ def _predicate_cases(repo: Path) -> int:
 #            something, so it reads as ok with the mechanism quoted. Only use
 #            this where the mechanism has been read and is real.
 #
-# Thirteen of the fifteen claims read records. One is grep-plus-enforced. One
+# All but two of the claims read records. One is grep-plus-enforced. One
 # is a bare grep, and is marked in place with why.
 #
 # `note` records a derivation where the site aggregates repo figures.
@@ -285,16 +279,14 @@ CLAIMS = [
     dict(label="complete runs in the grid", site="research.html", shown="18 runs",
          repo="plan-failure-bench", fmt="{} runs", value=_pfb_runs),
 
-    dict(label="narrowest certified gap", site="research.html", shown="0.0064",
-         repo="legibility-bounds", fmt="{:.4f}",
-         value=lambda r: min(x["bound"] - x["achieved"] for x in _suite(r))),
-    dict(label="widest certified gap", site="research.html", shown="0.0567",
-         repo="legibility-bounds", fmt="{:.4f}",
-         value=lambda r: max(x["bound"] - x["achieved"] for x in _suite(r))),
-    dict(label="construction beats local search by", site="projects/legibility-bounds.html", shown="0.1485",
-         repo="legibility-bounds", fmt="{:.4f}", value=_witness_margin),
-    dict(label="cases where construction wins", site="projects/legibility-bounds.html", shown="13 of 32",
-         repo="legibility-bounds", value=_witness_wins),
+    dict(label="measured trajectories, none above its bound", site="research.html", shown="20,523",
+         repo="legibility-bounds", value=_lb("RefMeasured")),
+    dict(label="median gap in the convex random worlds", site="research.html", shown="0.0149",
+         repo="legibility-bounds", value=_lb("RandGapMedian")),
+    dict(label="random worlds tested", site="projects/legibility-bounds.html", shown="480",
+         repo="legibility-bounds", value=_lb("AllRandomWorlds")),
+    dict(label="gradient ascent well short", site="projects/legibility-bounds.html", shown="24%",
+         repo="legibility-bounds", fmt="{}%", value=_lb("RandGradShortBigShare")),
 
     dict(label="flawed proposals recovered", site="work.html", shown="38/38",
          repo="llm-nav-shield", value=_shield_recovered,
@@ -351,15 +343,14 @@ CLAIMS = [
 # against the copy served here instead. `repo` is None where the source lives
 # in this repository rather than a sibling.
 DOCUMENTS = [
-    dict(served="files/legibility-bounds-explained.pdf", repo="legibility-bounds",
-         artifact="docs/explainer/explainer.pdf",
-         sources=["docs/explainer/explainer.tex", "docs/img"]),
-    # The signed build is committed upstream now, so this is a byte comparison
-    # rather than a date one. It was the last served document checked on dates
-    # alone, which go green when a file is touched rather than rebuilt.
     dict(served="files/legibility-bounds-paper.pdf", repo="legibility-bounds",
-         artifact="paper/paper-named.pdf",
-         sources=["paper/paper.tex", "paper/generated"]),
+         artifact="paper_iros/paper-named.pdf",
+         # The files the paper inputs, named one by one: generated/ also holds
+         # summary.json, which the README and this site read and the paper does not.
+         sources=["paper_iros/paper.tex", "paper_iros/references.bib"]
+                 + [f"paper_iros/generated/{n}" for n in (
+                     "numbers.tex", "suite.tex", "safety.tex", "random.tex", "observers.tex",
+                     "refine.tex", "cover.pdf", "gaps.pdf", "mechanism.pdf", "panels.pdf")]),
     # The named build, produced by `make named` from the same source as the
     # anonymised submission. Its sources include generated/, because both
     # results tables and the figure are written there from the record files

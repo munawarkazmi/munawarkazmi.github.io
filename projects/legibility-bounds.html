@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>legibility-bounds · Munawar Kazmi</title>
-<meta name="description" content="Certified upper bounds on robot motion legibility: for a world, a path budget and a stated observer, a trajectory that exists and a wall no trajectory can cross. All 32 world and budget pairs hold with zero violations.">
+<meta name="description" content="Certified bounds on robot motion legibility: for a world, a path budget and a stated observer, a trajectory that exists and a level no trajectory can cross. Tested on 480 random worlds; none of 20,523 measured trajectories crosses its bound.">
 <link rel="canonical" href="https://munawarkazmi.com/projects/legibility-bounds.html">
 <meta name="author" content="Munawar Kazmi">
 <meta name="theme-color" content="#f2eee4">
 <script src="../assets/theme.js"></script><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/instrument-serif-400.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/instrument-serif-400-italic.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/ibm-plex-sans-400-latin.woff2">
 <meta property="og:title" content="legibility-bounds · Munawar Kazmi">
-<meta property="og:description" content="Certified upper bounds on robot motion legibility: for a world, a path budget and a stated observer, a trajectory that exists and a wall no trajectory can cross. All 32 world and budget pairs hold with zero violations.">
+<meta property="og:description" content="Certified bounds on robot motion legibility: for a world, a path budget and a stated observer, a trajectory that exists and a level no trajectory can cross. Tested on 480 random worlds; none of 20,523 measured trajectories crosses its bound.">
 <meta property="og:image" content="https://munawarkazmi.com/assets/og/legibility-bounds.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -39,7 +39,7 @@
   "@type": "SoftwareSourceCode",
   "name": "legibility-bounds",
   "url": "https://munawarkazmi.com/projects/legibility-bounds.html",
-  "description": "Certified upper bounds on robot motion legibility: for a world, a path budget and a stated observer, a trajectory that exists and a wall no trajectory can cross. All 32 world and budget pairs hold with zero violations.",
+  "description": "Certified bounds on robot motion legibility: for a world, a path budget and a stated observer, a trajectory that exists and a level no trajectory can cross. Tested on 480 random worlds; none of 20,523 measured trajectories crosses its bound.",
   "inLanguage": "en",
   "author": {
     "@type": "Person",
@@ -69,7 +69,7 @@
       <p class="p-lede">Searching proves a trajectory exists. This proves the other half: a level no trajectory can reach.</p>
       <div class="g-actions p-ctas"><a class="g-btn pri" href="#watch">Watch the film, 2 min</a><a class="g-btn" href="#try">Try it here</a><a class="g-btn" href="https://github.com/munawarkazmi/legibility-bounds" target="_blank" rel="noopener">View on GitHub</a></div><a class="rc-guide" href="legibility-bounds-guide.html"><span>Plain-language guide</span><b>Read this project without the jargon</b><i aria-hidden="true">→</i></a><div class="rc-card"><a class="thumb" href="../assets/cards/legibility-bounds.png" download="legibility-bounds-card.png" aria-label="Save the one-page card of this project"><img src="../assets/cards/thumb/legibility-bounds.jpg" alt="" width="88" height="125"></a><div><span>Sheet 04 of 12</span><b>This project on one card</b><div class="row"><a class="rc-btn" href="../assets/cards/legibility-bounds.png" download="legibility-bounds-card.png">Save</a><a class="rc-btn" href="../assets/cards/legibility-bounds.pdf" target="_blank" rel="noopener">Print</a><button type="button" class="rc-btn" data-share>Pass it on</button></div></div></div>
       <p class="p-sub"><a href="#results">Jump to results</a></p>
-      <p class="p-facts"><span>Sole author</span><span>Aug 2026</span><span>Preprint on Zenodo</span></p>
+      <p class="p-facts"><span>Sole author</span><span>Dec 2026</span><span>Paper in preparation for IROS 2027</span></p>
     </div>
     <figure class="g-mast-fig g-fig" style="position:relative;top:0"><svg class="gfig tall" viewBox="-112 26 953 382" role="img" aria-label="A room seen from above at an angle. The floor is shaded by how strongly a watcher would believe the robot is heading for goal A. A dashed lens marks everywhere the robot could be halfway through its journey. A solid route swings wide early towards goal A." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><g class="layer" style="--i:0">
 <polygon class="f-side ln" points="57.5,180.0 403.9,380.0 403.9,392.0 57.5,192.0"/>
@@ -611,7 +611,7 @@
   </header>
 
   <div class="g-rule" aria-hidden="true"></div>
-  <div class="g-nums"><div class="g-num g-rise"><b>32<small>/32</small></b><span>certified intervals, zero violations</span></div><div class="g-num g-rise"><b>0.0064</b><span>narrowest gap, exists to impossible</span></div><div class="g-num g-rise"><b>13<small>/32</small></b><span>cases where the built route beats search</span></div><div class="g-num g-rise"><b>3<small>/8</small></b><span>keep-out zones with a certified price</span></div></div>
+  <div class="g-nums"><div class="g-num g-rise"><b>480</b><span>random worlds, with eight designed ones and a building floor</span></div><div class="g-num g-rise"><b>20,523</b><span>trajectories measured, none above its bound</span></div><div class="g-num g-rise"><b>0.0149</b><span>median gap, exists to impossible</span></div><div class="g-num g-rise"><b>92<small>%</small></b><span>of pairs of worlds ranked, whatever the planner</span></div></div>
 
   
 <section class="p-film" id="watch" data-chapter="The film" data-no="01">
@@ -644,7 +644,7 @@
       </div>
       <p class="lab-match" id="bl-tally"></p>
       <p class="visually-hidden" id="bl-said" aria-live="polite"></p>
-      <figcaption class="lab-note">The intervals are the committed results/suite_bounds.json, not recomputed here: each ceiling is a lattice relaxation that takes up to about 23 seconds of Python per world. tools/test_bounds_lab.js requires the data served on this page to equal the committed suite row for row, every interval to be a certificate, and the summary line to give the figures stated above.</figcaption>
+      <figcaption class="lab-note">These are the designed worlds as the paper prints them, from paper_iros/generated/summary.json, not recomputed here. tools/test_bounds_lab.js requires the data served on this page to equal that summary row for row, every interval to be a certificate, and the summary line to give the figures stated above.</figcaption>
     </figure>
 </section><section class="g-ch" id="s03" data-chapter="The problem" data-no="03"><div class="g-txt g-rise"><div class="g-chno">03 · The problem</div><h2 class="g-h">Hard world, <em>or weak planner?</em></h2><p class="p-sum">A score of 0.58 means nothing until you know the ceiling. Search can never give you one.</p><div class="p-cards n3"><div class="p-card"><span>Search</span><b>Lower bound</b><p>Proves something this good exists.</p></div><div class="p-card"><span>Missing</span><b>Upper bound</b><p>Proves nothing better can exist.</p></div><div class="p-card"><span>This work</span><b>Both ends</b><p>With the gap between them published.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>Legibility is Dragan's, formalised at HRI 2013: a trajectory is legible when it deviates from the efficient path early enough that someone watching can infer the goal sooner than efficiency alone would allow. My <a href="legible-motion-bench.html">legible-motion-bench</a> measures what a planner achieved against that objective, and what it paid in path length and constraint violations to get there.</p>
     
@@ -665,13 +665,14 @@
 <text class="num dark" x="365.0" y="185.2" text-anchor="middle">0.58</text>
 <text class="lab" x="365.0" y="320.0" text-anchor="middle">A WEAK PLANNER</text>
 <text class="lab mute" x="365.0" y="338.0" text-anchor="middle">FAR FROM IT</text>
-<text class="lab" x="260.0" y="382.0" text-anchor="middle">THE SAME SCORE. A SEARCH CANNOT TELL THEM APART.</text></svg></div><figcaption><b>FIG_02</b>The same 0.58 in a hard world and in an easy world with a weak planner. Without a ceiling, they look identical.</figcaption></figure></section><section class="g-ch flip" id="s04" data-chapter="Why the bound holds" data-no="04"><div class="g-txt g-rise"><div class="g-chno">04 · Why the bound holds</div><h2 class="g-h">Why the <em>bound holds</em></h2><p class="p-sum">Belief becomes a fixed map of the room, so it can be maximised over every route at once.</p><div class="p-cards n4"><div class="p-card"><span>Insight 1</span><b>Path cancels</b><p>Belief depends only on position.</p></div><div class="p-card"><span>Insight 2</span><b>Time cancels</b><p>Duration drops out of the weighting.</p></div><div class="p-card"><span>Obstacles</span><b>Odds, not belief</b><p>Survives the geodesic metric.</p></div><div class="p-card"><span>Lower end</span><b>Built, not searched</b><p>Threaded through the best cells.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>The upper end is the half no search can supply, because it quantifies over every admissible trajectory rather than over the ones somebody happened to try. No better optimiser weakens it. Two observations make that tractable.</p>
+<text class="lab" x="260.0" y="382.0" text-anchor="middle">THE SAME SCORE. A SEARCH CANNOT TELL THEM APART.</text></svg></div><figcaption><b>FIG_02</b>The same 0.58 in a hard world and in an easy world with a weak planner. Without a ceiling, they look identical.</figcaption></figure></section><section class="g-ch flip" id="s04" data-chapter="Why the bound holds" data-no="04"><div class="g-txt g-rise"><div class="g-chno">04 · Why the bound holds</div><h2 class="g-h">Why the <em>bound holds</em></h2><p class="p-sum">Belief becomes a fixed map of the room, and the budget fences in where each moment of a route can be.</p><div class="p-cards n4"><div class="p-card"><span>Insight 1</span><b>Path cancels</b><p>Belief depends only on position.</p></div><div class="p-card"><span>Insight 2</span><b>The budget fences</b><p>Each moment has a region it must be in.</p></div><div class="p-card"><span>Obstacles</span><b>Odds, not belief</b><p>Holds at any angle, convex or not.</p></div><div class="p-card"><span>Lower end</span><b>Best found, measured</b><p>By code the bound does not share.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>The upper end is the half no search can supply, because it quantifies over every admissible trajectory rather than over the ones somebody happened to try. No better optimiser weakens it. Three observations make that tractable.</p>
     
       
       
       <p>The first is that <strong>path length cancels out of the observer's belief</strong>. What remains is a fixed field over the world: a quantity that can be computed once, independently of which trajectory is eventually drawn through it, and then maximised over the whole admissible set at once.</p>
-      <p>The second concerns obstacles. The usual argument leans on the metric behaving well, and beside an obstacle the geodesic metric breaks that assumption. Rewriting belief as <strong>odds against the true goal</strong> restores it, so the bound survives in exactly the cluttered worlds that matter, rather than holding only in the open ones where the question is easy anyway.</p>
-      <p>The lower end is not searched for. It is constructed: threaded from the bound's own high-belief cells and then pulled back until it fits the path budget. That construction beats the vendored local search in 13 of 32 cases, by as much as 0.1485. It is not merely a formality to make the interval close; it is often the better trajectory of the two.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_03"><svg class="gfig " viewBox="-24 26 781 454" role="img" aria-label="Three nested lens shapes between a start and a goal: where the robot could be a quarter of the way, halfway, and three quarters of the way through a journey of limited length. Each lens is the overlap of a circle around the start and a circle around the goal." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><polygon class="f-side ln" points="-10.2,196.0 440.1,456.0 440.1,466.4 -10.2,206.4"/>
+      <p>The second is a fence. A trajectory is scored at points a fixed step apart, so the point <em>i</em> steps in has <em>i</em> steps of path behind it and the rest of the budget ahead. It can only be where the start and the goal are both that close. The highest belief in that region bounds what the point can contribute, whatever the route, and adding those highest values up the way the objective weights them bounds every trajectory within the budget at once.</p>
+      <p>The third concerns obstacles. Two points either side of a wall are close in a straight line and a wall's length apart on foot, so a region beside one cannot be bounded from its centre in the usual way. Rewriting belief as <strong>odds against the true goal</strong> means a region can be bounded from any single point that every free part of it can see: the lattice cell's own centre, a point on the one edge that cuts it, the corner it holds, or one point for each convex piece of what is left. One of those four always works, for obstacles at any angle, convex or not.</p>
+      <p>The lower end is the best trajectory found by any means. A construction read off the objective, the witness, competes with three searches, and whichever does best is measured by the reference metric of legible-motion-bench, which shares no code with the bound. Over the 32 designed cases CMA-ES supplies the lower end in 23, the witness in 8 and gradient ascent in 1.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_03"><svg class="gfig " viewBox="-24 26 781 454" role="img" aria-label="Three nested lens shapes between a start and a goal: where the robot could be a quarter of the way, halfway, and three quarters of the way through a journey of limited length. Each lens is the overlap of a circle around the start and a circle around the goal." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><polygon class="f-side ln" points="-10.2,196.0 440.1,456.0 440.1,466.4 -10.2,206.4"/>
 <polygon class="f-side ln" points="710.3,300.0 440.1,456.0 440.1,466.4 710.3,310.4"/>
 <polygon class="f-panel ln" points="260.0,40.0 710.3,300.0 440.1,456.0 -10.2,196.0"/>
 <g class="layer" style="--i:0">
@@ -690,24 +691,23 @@
 <text class="lab" x="104.9" y="122.0" text-anchor="end">START</text>
 <polyline class="lead" points="114.9,118.0 172.9,149.2" marker-end="url(#arrow)"/>
 <text class="lab" x="605.2" y="392.0" text-anchor="start">GOAL</text>
-<polyline class="lead" points="595.2,388.0 527.2,346.8" marker-end="url(#arrow)"/></svg></div><figcaption><b>FIG_03</b>Where the robot can be a quarter, half and three quarters of the way, given its budget. The bound takes the best belief inside each lens.</figcaption></figure></section><section class="g-ch wide" id="results" data-chapter="Results" data-no="05"><div class="g-txt g-rise"><div class="g-chno">05 · Results</div><h2 class="g-h">The <em>results</em></h2><p class="p-sum">Eight worlds, four budgets each. Every one of the 32 intervals holds.</p><div class="p-cards n4"><div class="p-card"><span>Hold</span><b>32 of 32</b><p>Zero violations.</p></div><div class="p-card"><span>Tightest</span><b>0.0064</b><p>wall_choice at 1.5.</p></div><div class="p-card"><span>Widest</span><b>0.0567</b><p>fan_middle at 1.25.</p></div><div class="p-card"><span>Built wins</span><b>13 of 32</b><p>By up to 0.1485.</p></div></div><details class="p-detail"><summary><span>The widest interval in each world</span><i></i></summary><div class="p-detail-b"><p>Eight worlds (<code>door_pair</code>, <code>pillar_aisle</code>, <code>open_pair</code>, <code>keep_out_shortcut</code>, <code>narrow_gap</code>, <code>fan_outer</code>, <code>wall_choice</code> and <code>fan_middle</code>), each swept across a range of path budgets. Every row below shows a world at the budget where its interval is widest, which is the least flattering way to present the result:</p>
-    
-      
-      
-      
+<polyline class="lead" points="595.2,388.0 527.2,346.8" marker-end="url(#arrow)"/></svg></div><figcaption><b>FIG_03</b>Where the robot can be a quarter, half and three quarters of the way, given its budget. The bound takes the best belief inside each region.</figcaption></figure></section><section class="g-ch wide" id="results" data-chapter="Results" data-no="05"><div class="g-txt g-rise"><div class="g-chno">05 · Results</div><h2 class="g-h">The <em>results</em></h2><p class="p-sum">Eight designed worlds, 480 random ones and a building floor. No measured trajectory crosses its bound.</p><div class="p-cards n4"><div class="p-card"><span>Measured</span><b>20,523</b><p>None above its bound.</p></div><div class="p-card"><span>Median gap</span><b>0.0149</b><p>On 300 simple rooms.</p></div><div class="p-card"><span>Cluttered</span><b>0.0191</b><p>Median, up to 73 corners.</p></div><div class="p-card"><span>Ranked</span><b>92%</b><p>Of pairs of worlds, certified.</p></div></div><details class="p-detail"><summary><span>The widest interval in each designed world</span><i></i></summary><div class="p-detail-b"><p>Eight designed worlds (<code>door_pair</code>, <code>fan_middle</code>, <code>fan_outer</code>, <code>narrow_gap</code>, <code>open_pair</code>, <code>pillar_aisle</code>, <code>wall_choice</code> and <code>cup</code>, whose obstacle is not convex), each at four path budgets. Every row below shows a world at the budget where its interval is widest, which is the least flattering way to present the result:</p>
       <table class="data-table">
-        <caption>The widest interval in each world</caption>
+        <caption>The widest interval in each designed world</caption>
         <thead><tr><th>World</th><th>Budget</th><th>Achieved</th><th>Bound</th><th>Gap</th></tr></thead>
         <tbody>
-          <tr><td>fan_middle</td><td>1.25</td><td>0.4343</td><td>0.4909</td><td class="mark">0.0567</td></tr>
-          <tr><td>narrow_gap</td><td>1.50</td><td>0.7584</td><td>0.8041</td><td class="mark">0.0456</td></tr>
-          <tr><td>fan_outer</td><td>1.10</td><td>0.6410</td><td>0.6692</td><td>0.0282</td></tr>
-          <tr><td>door_pair</td><td>1.50</td><td>0.8507</td><td>0.8776</td><td>0.0269</td></tr>
-          <tr><td>wall_choice</td><td>1.10</td><td>0.5787</td><td>0.5915</td><td>0.0128</td></tr>
+          <tr><td>fan_outer</td><td>1.05</td><td>0.6129</td><td>0.6393</td><td class="mark">0.0264</td></tr>
+          <tr><td>narrow_gap</td><td>1.10</td><td>0.6810</td><td>0.7023</td><td class="mark">0.0213</td></tr>
+          <tr><td>door_pair</td><td>1.05</td><td>0.7873</td><td>0.8067</td><td>0.0194</td></tr>
+          <tr><td>open_pair</td><td>1.05</td><td>0.7895</td><td>0.8068</td><td>0.0173</td></tr>
+          <tr><td>pillar_aisle</td><td>1.05</td><td>0.8047</td><td>0.8205</td><td>0.0158</td></tr>
+          <tr><td>cup</td><td>1.05</td><td>0.8247</td><td>0.8347</td><td>0.0100</td></tr>
+          <tr><td>wall_choice</td><td>1.05</td><td>0.5704</td><td>0.5790</td><td>0.0086</td></tr>
+          <tr><td>fan_middle</td><td>1.25</td><td>0.4867</td><td>0.4910</td><td>0.0043</td></tr>
         </tbody>
       </table>
-    
-      <p>All 32 world and budget pairs hold, with zero violations. The narrowest gap anywhere in the suite is 0.0064. Read a row as a sentence: in <code>fan_middle</code> at a 25 per cent budget, a trajectory scoring 0.4343 exists, nothing can exceed 0.4909, and the true optimum is somewhere in between. A planner returning 0.43 in that world is not doing badly. The world is hard, and now that can be stated rather than suspected.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_04"><svg class="gfig " viewBox="-14 -14 742 625" role="img" aria-label="Thirty-two certified intervals, four per room for eight rooms, at path budgets of 1.05, 1.1, 1.25 and 1.5. Each interval runs from a trajectory that exists to a level nothing can exceed, with a tick at the shortest route. Rooms differ widely: fan_middle sits near 0.45 to 0.54, while door_pair and pillar_aisle reach above 0.85." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><line class="gridv" x1="200.0" y1="20" x2="200.0" y2="532"/>
+      <p>All 32 designed intervals hold, and the median gap is 0.0109. Read a row as a sentence: in <code>fan_outer</code> at a 5 per cent budget, a trajectory scoring 0.6129 exists, nothing can exceed 0.6393, and the true optimum is somewhere in between.</p>
+      <p>The designed worlds were chosen by hand, so the test that counts is in worlds nobody chose: 300 random worlds with convex obstacles at any angle, 60 with non-convex ones, 60 with a keep-out zone and 60 cluttered ones of 10 to 16 polygons, and one floor of a building with 14 walls. Across them 20,523 distinct trajectories were measured, from the witness, three searches and routes laid through random waypoints, and none exceeds its bound; the closest comes within 0.0038. The median gap is 0.0149 in the simple rooms, 0.0153 with non-convex obstacles and 0.0191 in the cluttered ones. For 92 per cent of pairs of simple rooms at the same budget the two intervals do not overlap, so which room allows the clearer motion is certified, whatever planner is used. The bound was also run under nine settings of the observer, with no trajectory above its bound under any of them.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_04"><svg class="gfig " viewBox="-14 -14 742 625" role="img" aria-label="Thirty-two certified intervals, four per world for eight designed worlds, at path budgets of 1.05, 1.1, 1.25 and 1.5. Each runs from a trajectory that exists to a level nothing can exceed, with a tick at the shortest route. The widest is 0.0264, in fan_outer." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><line class="gridv" x1="200.0" y1="20" x2="200.0" y2="532"/>
 <text class="lab mute" x="200.0" y="556.0" text-anchor="middle">0.4</text>
 <line class="gridv" x1="300.0" y1="20" x2="300.0" y2="532"/>
 <text class="lab mute" x="300.0" y="556.0" text-anchor="middle">0.5</text>
@@ -720,124 +720,138 @@
 <line class="gridv" x1="700.0" y1="20" x2="700.0" y2="532"/>
 <text class="lab mute" x="700.0" y="556.0" text-anchor="middle">0.9</text>
 <text class="lab" x="182.0" y="56.0" text-anchor="end">DOOR PAIR</text>
-<g class="layer" style="--i:0"><line class="band" x1="581.9" y1="38" x2="606.9" y2="38"/><line class="tick-s" x1="520.4" y1="34" x2="520.4" y2="42"/><circle class="mk-ach" cx="581.9" cy="38" r="3.4"/><polygon class="mk-bound" points="606.9,34 610.9,38 606.9,42 602.9,38"/></g>
-<g class="layer" style="--i:0"><line class="band" x1="595.1" y1="49" x2="616.7" y2="49"/><line class="tick-s" x1="520.4" y1="45" x2="520.4" y2="53"/><circle class="mk-ach" cx="595.1" cy="49" r="3.4"/><polygon class="mk-bound" points="616.7,45 620.7,49 616.7,53 612.7,49"/></g>
-<g class="layer" style="--i:0"><line class="band" x1="650.5" y1="60" x2="657.1" y2="60"/><line class="tick-s" x1="520.4" y1="56" x2="520.4" y2="64"/><circle class="mk-ach" cx="650.5" cy="60" r="3.4"/><polygon class="mk-bound" points="657.1,56 661.1,60 657.1,64 653.1,60"/></g>
-<g class="layer" style="--i:0"><line class="band" x1="650.7" y1="71" x2="677.6" y2="71"/><line class="tick-s" x1="520.4" y1="67" x2="520.4" y2="75"/><circle class="mk-ach" cx="650.7" cy="71" r="3.4"/><polygon class="mk-bound" points="677.6,67 681.6,71 677.6,75 673.6,71"/></g>
+<g class="layer" style="--i:0"><line class="band" x1="587.3" y1="38" x2="606.7" y2="38"/><line class="tick-s" x1="520.3" y1="34" x2="520.3" y2="42"/><circle class="mk-ach" cx="587.3" cy="38" r="3.4"/><polygon class="mk-bound" points="606.7,34 610.7,38 606.7,42 602.7,38"/></g>
+<g class="layer" style="--i:0"><line class="band" x1="597.4" y1="49" x2="616.5" y2="49"/><line class="tick-s" x1="520.3" y1="45" x2="520.3" y2="53"/><circle class="mk-ach" cx="597.4" cy="49" r="3.4"/><polygon class="mk-bound" points="616.5,45 620.5,49 616.5,53 612.5,49"/></g>
+<g class="layer" style="--i:0"><line class="band" x1="615.5" y1="60" x2="633.7" y2="60"/><line class="tick-s" x1="520.3" y1="56" x2="520.3" y2="64"/><circle class="mk-ach" cx="615.5" cy="60" r="3.4"/><polygon class="mk-bound" points="633.7,56 637.7,60 633.7,64 629.7,60"/></g>
+<g class="layer" style="--i:0"><line class="band" x1="639.3" y1="71" x2="656.2" y2="71"/><line class="tick-s" x1="520.3" y1="67" x2="520.3" y2="75"/><circle class="mk-ach" cx="639.3" cy="71" r="3.4"/><polygon class="mk-bound" points="656.2,67 660.2,71 656.2,75 652.2,71"/></g>
 <text class="lab" x="182.0" y="120.0" text-anchor="end">FAN MIDDLE</text>
-<g class="layer" style="--i:1"><line class="band" x1="234.3" y1="102" x2="248.7" y2="102"/><line class="tick-s" x1="234.2" y1="98" x2="234.2" y2="106"/><circle class="mk-ach" cx="234.3" cy="102" r="3.4"/><polygon class="mk-bound" points="248.7,98 252.7,102 248.7,106 244.7,102"/></g>
-<g class="layer" style="--i:1"><line class="band" x1="234.3" y1="113" x2="259.3" y2="113"/><line class="tick-s" x1="234.2" y1="109" x2="234.2" y2="117"/><circle class="mk-ach" cx="234.3" cy="113" r="3.4"/><polygon class="mk-bound" points="259.3,109 263.3,113 259.3,117 255.3,113"/></g>
-<g class="layer" style="--i:1"><line class="band" x1="234.3" y1="124" x2="290.9" y2="124"/><line class="tick-s" x1="234.2" y1="120" x2="234.2" y2="128"/><circle class="mk-ach" cx="234.3" cy="124" r="3.4"/><polygon class="mk-bound" points="290.9,120 294.9,124 290.9,128 286.9,124"/></g>
-<g class="layer" style="--i:1"><line class="band" x1="324.8" y1="135" x2="339.4" y2="135"/><line class="tick-s" x1="234.2" y1="131" x2="234.2" y2="139"/><circle class="mk-ach" cx="324.8" cy="135" r="3.4"/><polygon class="mk-bound" points="339.4,131 343.4,135 339.4,139 335.4,135"/></g>
+<g class="layer" style="--i:1"><line class="band" x1="244.6" y1="102" x2="248.7" y2="102"/><line class="tick-s" x1="234.2" y1="98" x2="234.2" y2="106"/><circle class="mk-ach" cx="244.6" cy="102" r="3.4"/><polygon class="mk-bound" points="248.7,98 252.7,102 248.7,106 244.7,102"/></g>
+<g class="layer" style="--i:1"><line class="band" x1="255.2" y1="113" x2="259.3" y2="113"/><line class="tick-s" x1="234.2" y1="109" x2="234.2" y2="117"/><circle class="mk-ach" cx="255.2" cy="113" r="3.4"/><polygon class="mk-bound" points="259.3,109 263.3,113 259.3,117 255.3,113"/></g>
+<g class="layer" style="--i:1"><line class="band" x1="286.7" y1="124" x2="291.0" y2="124"/><line class="tick-s" x1="234.2" y1="120" x2="234.2" y2="128"/><circle class="mk-ach" cx="286.7" cy="124" r="3.4"/><polygon class="mk-bound" points="291.0,120 295.0,124 291.0,128 287.0,124"/></g>
+<g class="layer" style="--i:1"><line class="band" x1="335.5" y1="135" x2="339.4" y2="135"/><line class="tick-s" x1="234.2" y1="131" x2="234.2" y2="139"/><circle class="mk-ach" cx="335.5" cy="135" r="3.4"/><polygon class="mk-bound" points="339.4,131 343.4,135 339.4,139 335.4,135"/></g>
 <text class="lab" x="182.0" y="184.0" text-anchor="end">FAN OUTER</text>
-<g class="layer" style="--i:2"><line class="band" x1="411.2" y1="166" x2="439.3" y2="166"/><line class="tick-s" x1="301.4" y1="162" x2="301.4" y2="170"/><circle class="mk-ach" cx="411.2" cy="166" r="3.4"/><polygon class="mk-bound" points="439.3,162 443.3,166 439.3,170 435.3,166"/></g>
-<g class="layer" style="--i:2"><line class="band" x1="441.0" y1="177" x2="469.2" y2="177"/><line class="tick-s" x1="301.4" y1="173" x2="301.4" y2="181"/><circle class="mk-ach" cx="441.0" cy="177" r="3.4"/><polygon class="mk-bound" points="469.2,173 473.2,177 469.2,181 465.2,177"/></g>
-<g class="layer" style="--i:2"><line class="band" x1="489.3" y1="188" x2="505.5" y2="188"/><line class="tick-s" x1="301.4" y1="184" x2="301.4" y2="192"/><circle class="mk-ach" cx="489.3" cy="188" r="3.4"/><polygon class="mk-bound" points="505.5,184 509.5,188 505.5,192 501.5,188"/></g>
-<g class="layer" style="--i:2"><line class="band" x1="518.1" y1="199" x2="540.3" y2="199"/><line class="tick-s" x1="301.4" y1="195" x2="301.4" y2="203"/><circle class="mk-ach" cx="518.1" cy="199" r="3.4"/><polygon class="mk-bound" points="540.3,195 544.3,199 540.3,203 536.3,199"/></g>
-<text class="lab" x="182.0" y="248.0" text-anchor="end">KEEP OUT SHORTCUT</text>
-<g class="layer" style="--i:3"><line class="band" x1="587.0" y1="230" x2="606.8" y2="230"/><line class="tick-s" x1="496.8" y1="226" x2="496.8" y2="234"/><circle class="mk-ach" cx="587.0" cy="230" r="3.4"/><polygon class="mk-bound" points="606.8,226 610.8,230 606.8,234 602.8,230"/></g>
-<g class="layer" style="--i:3"><line class="band" x1="607.9" y1="241" x2="624.7" y2="241"/><line class="tick-s" x1="496.8" y1="237" x2="496.8" y2="245"/><circle class="mk-ach" cx="607.9" cy="241" r="3.4"/><polygon class="mk-bound" points="624.7,237 628.7,241 624.7,245 620.7,241"/></g>
-<g class="layer" style="--i:3"><line class="band" x1="638.6" y1="252" x2="645.3" y2="252"/><line class="tick-s" x1="496.8" y1="248" x2="496.8" y2="256"/><circle class="mk-ach" cx="638.6" cy="252" r="3.4"/><polygon class="mk-bound" points="645.3,248 649.3,252 645.3,256 641.3,252"/></g>
-<g class="layer" style="--i:3"><line class="band" x1="659.4" y1="263" x2="666.9" y2="263"/><line class="tick-s" x1="496.8" y1="259" x2="496.8" y2="267"/><circle class="mk-ach" cx="659.4" cy="263" r="3.4"/><polygon class="mk-bound" points="666.9,259 670.9,263 666.9,267 662.9,263"/></g>
-<text class="lab" x="182.0" y="312.0" text-anchor="end">NARROW GAP</text>
-<g class="layer" style="--i:4"><line class="band" x1="466.1" y1="294" x2="492.9" y2="294"/><line class="tick-s" x1="405.5" y1="290" x2="405.5" y2="298"/><circle class="mk-ach" cx="466.1" cy="294" r="3.4"/><polygon class="mk-bound" points="492.9,290 496.9,294 492.9,298 488.9,294"/></g>
-<g class="layer" style="--i:4"><line class="band" x1="476.4" y1="305" x2="503.2" y2="305"/><line class="tick-s" x1="405.5" y1="301" x2="405.5" y2="309"/><circle class="mk-ach" cx="476.4" cy="305" r="3.4"/><polygon class="mk-bound" points="503.2,301 507.2,305 503.2,309 499.2,305"/></g>
-<g class="layer" style="--i:4"><line class="band" x1="489.8" y1="316" x2="524.8" y2="316"/><line class="tick-s" x1="405.5" y1="312" x2="405.5" y2="320"/><circle class="mk-ach" cx="489.8" cy="316" r="3.4"/><polygon class="mk-bound" points="524.8,312 528.8,316 524.8,320 520.8,316"/></g>
-<g class="layer" style="--i:4"><line class="band" x1="558.4" y1="327" x2="604.1" y2="327"/><line class="tick-s" x1="405.5" y1="323" x2="405.5" y2="331"/><circle class="mk-ach" cx="558.4" cy="327" r="3.4"/><polygon class="mk-bound" points="604.1,323 608.1,327 604.1,331 600.1,327"/></g>
-<text class="lab" x="182.0" y="376.0" text-anchor="end">OPEN PAIR</text>
-<g class="layer" style="--i:5"><line class="band" x1="587.0" y1="358" x2="606.8" y2="358"/><line class="tick-s" x1="496.8" y1="354" x2="496.8" y2="362"/><circle class="mk-ach" cx="587.0" cy="358" r="3.4"/><polygon class="mk-bound" points="606.8,354 610.8,358 606.8,362 602.8,358"/></g>
-<g class="layer" style="--i:5"><line class="band" x1="607.9" y1="369" x2="624.7" y2="369"/><line class="tick-s" x1="496.8" y1="365" x2="496.8" y2="373"/><circle class="mk-ach" cx="607.9" cy="369" r="3.4"/><polygon class="mk-bound" points="624.7,365 628.7,369 624.7,373 620.7,369"/></g>
-<g class="layer" style="--i:5"><line class="band" x1="638.6" y1="380" x2="645.3" y2="380"/><line class="tick-s" x1="496.8" y1="376" x2="496.8" y2="384"/><circle class="mk-ach" cx="638.6" cy="380" r="3.4"/><polygon class="mk-bound" points="645.3,376 649.3,380 645.3,384 641.3,380"/></g>
-<g class="layer" style="--i:5"><line class="band" x1="659.4" y1="391" x2="666.9" y2="391"/><line class="tick-s" x1="496.8" y1="387" x2="496.8" y2="395"/><circle class="mk-ach" cx="659.4" cy="391" r="3.4"/><polygon class="mk-bound" points="666.9,387 670.9,391 666.9,395 662.9,391"/></g>
-<text class="lab" x="182.0" y="440.0" text-anchor="end">PILLAR AISLE</text>
-<g class="layer" style="--i:6"><line class="band" x1="602.2" y1="422" x2="620.5" y2="422"/><line class="tick-s" x1="522.2" y1="418" x2="522.2" y2="426"/><circle class="mk-ach" cx="602.2" cy="422" r="3.4"/><polygon class="mk-bound" points="620.5,418 624.5,422 620.5,426 616.5,422"/></g>
-<g class="layer" style="--i:6"><line class="band" x1="620.8" y1="433" x2="635.6" y2="433"/><line class="tick-s" x1="522.2" y1="429" x2="522.2" y2="437"/><circle class="mk-ach" cx="620.8" cy="433" r="3.4"/><polygon class="mk-bound" points="635.6,429 639.6,433 635.6,437 631.6,433"/></g>
-<g class="layer" style="--i:6"><line class="band" x1="648.0" y1="444" x2="655.1" y2="444"/><line class="tick-s" x1="522.2" y1="440" x2="522.2" y2="448"/><circle class="mk-ach" cx="648.0" cy="444" r="3.4"/><polygon class="mk-bound" points="655.1,440 659.1,444 655.1,448 651.1,444"/></g>
-<g class="layer" style="--i:6"><line class="band" x1="668.2" y1="455" x2="675.4" y2="455"/><line class="tick-s" x1="522.2" y1="451" x2="522.2" y2="459"/><circle class="mk-ach" cx="668.2" cy="455" r="3.4"/><polygon class="mk-bound" points="675.4,451 679.4,455 675.4,459 671.4,455"/></g>
-<text class="lab" x="182.0" y="504.0" text-anchor="end">WALL CHOICE</text>
-<g class="layer" style="--i:7"><line class="band" x1="369.1" y1="486" x2="380.4" y2="486"/><line class="tick-s" x1="345.7" y1="482" x2="345.7" y2="490"/><circle class="mk-ach" cx="369.1" cy="486" r="3.4"/><polygon class="mk-bound" points="380.4,482 384.4,486 380.4,490 376.4,486"/></g>
-<g class="layer" style="--i:7"><line class="band" x1="378.7" y1="497" x2="391.5" y2="497"/><line class="tick-s" x1="345.7" y1="493" x2="345.7" y2="501"/><circle class="mk-ach" cx="378.7" cy="497" r="3.4"/><polygon class="mk-bound" points="391.5,493 395.5,497 391.5,501 387.5,497"/></g>
-<g class="layer" style="--i:7"><line class="band" x1="408.4" y1="508" x2="420.3" y2="508"/><line class="tick-s" x1="345.7" y1="504" x2="345.7" y2="512"/><circle class="mk-ach" cx="408.4" cy="508" r="3.4"/><polygon class="mk-bound" points="420.3,504 424.3,508 420.3,512 416.3,508"/></g>
-<g class="layer" style="--i:7"><line class="band" x1="600.4" y1="519" x2="606.8" y2="519"/><line class="tick-s" x1="345.7" y1="515" x2="345.7" y2="523"/><circle class="mk-ach" cx="600.4" cy="519" r="3.4"/><polygon class="mk-bound" points="606.8,515 610.8,519 606.8,523 602.8,519"/></g>
+<g class="layer" style="--i:2"><line class="band" x1="412.9" y1="166" x2="439.3" y2="166"/><line class="tick-s" x1="301.4" y1="162" x2="301.4" y2="170"/><circle class="mk-ach" cx="412.9" cy="166" r="3.4"/><polygon class="mk-bound" points="439.3,162 443.3,166 439.3,170 435.3,166"/></g>
+<g class="layer" style="--i:2"><line class="band" x1="445.0" y1="177" x2="469.2" y2="177"/><line class="tick-s" x1="301.4" y1="173" x2="301.4" y2="181"/><circle class="mk-ach" cx="445.0" cy="177" r="3.4"/><polygon class="mk-bound" points="469.2,173 473.2,177 469.2,181 465.2,177"/></g>
+<g class="layer" style="--i:2"><line class="band" x1="492.2" y1="188" x2="505.5" y2="188"/><line class="tick-s" x1="301.4" y1="184" x2="301.4" y2="192"/><circle class="mk-ach" cx="492.2" cy="188" r="3.4"/><polygon class="mk-bound" points="505.5,184 509.5,188 505.5,192 501.5,188"/></g>
+<g class="layer" style="--i:2"><line class="band" x1="527.8" y1="199" x2="540.3" y2="199"/><line class="tick-s" x1="301.4" y1="195" x2="301.4" y2="203"/><circle class="mk-ach" cx="527.8" cy="199" r="3.4"/><polygon class="mk-bound" points="540.3,195 544.3,199 540.3,203 536.3,199"/></g>
+<text class="lab" x="182.0" y="248.0" text-anchor="end">NARROW GAP</text>
+<g class="layer" style="--i:3"><line class="band" x1="471.2" y1="230" x2="492.1" y2="230"/><line class="tick-s" x1="405.4" y1="226" x2="405.4" y2="234"/><circle class="mk-ach" cx="471.2" cy="230" r="3.4"/><polygon class="mk-bound" points="492.1,226 496.1,230 492.1,234 488.1,230"/></g>
+<g class="layer" style="--i:3"><line class="band" x1="481.0" y1="241" x2="502.3" y2="241"/><line class="tick-s" x1="405.4" y1="237" x2="405.4" y2="245"/><circle class="mk-ach" cx="481.0" cy="241" r="3.4"/><polygon class="mk-bound" points="502.3,237 506.3,241 502.3,245 498.3,241"/></g>
+<g class="layer" style="--i:3"><line class="band" x1="503.6" y1="252" x2="523.9" y2="252"/><line class="tick-s" x1="405.4" y1="248" x2="405.4" y2="256"/><circle class="mk-ach" cx="503.6" cy="252" r="3.4"/><polygon class="mk-bound" points="523.9,248 527.9,252 523.9,256 519.9,252"/></g>
+<g class="layer" style="--i:3"><line class="band" x1="536.0" y1="263" x2="554.6" y2="263"/><line class="tick-s" x1="405.4" y1="259" x2="405.4" y2="267"/><circle class="mk-ach" cx="536.0" cy="263" r="3.4"/><polygon class="mk-bound" points="554.6,259 558.6,263 554.6,267 550.6,263"/></g>
+<text class="lab" x="182.0" y="312.0" text-anchor="end">OPEN PAIR</text>
+<g class="layer" style="--i:4"><line class="band" x1="589.5" y1="294" x2="606.8" y2="294"/><line class="tick-s" x1="496.7" y1="290" x2="496.7" y2="298"/><circle class="mk-ach" cx="589.5" cy="294" r="3.4"/><polygon class="mk-bound" points="606.8,290 610.8,294 606.8,298 602.8,294"/></g>
+<g class="layer" style="--i:4"><line class="band" x1="611.2" y1="305" x2="624.7" y2="305"/><line class="tick-s" x1="496.7" y1="301" x2="496.7" y2="309"/><circle class="mk-ach" cx="611.2" cy="305" r="3.4"/><polygon class="mk-bound" points="624.7,301 628.7,305 624.7,309 620.7,305"/></g>
+<g class="layer" style="--i:4"><line class="band" x1="639.3" y1="316" x2="645.4" y2="316"/><line class="tick-s" x1="496.7" y1="312" x2="496.7" y2="320"/><circle class="mk-ach" cx="639.3" cy="316" r="3.4"/><polygon class="mk-bound" points="645.4,312 649.4,316 645.4,320 641.4,316"/></g>
+<g class="layer" style="--i:4"><line class="band" x1="661.7" y1="327" x2="667.0" y2="327"/><line class="tick-s" x1="496.7" y1="323" x2="496.7" y2="331"/><circle class="mk-ach" cx="661.7" cy="327" r="3.4"/><polygon class="mk-bound" points="667.0,323 671.0,327 667.0,331 663.0,327"/></g>
+<text class="lab" x="182.0" y="376.0" text-anchor="end">PILLAR AISLE</text>
+<g class="layer" style="--i:5"><line class="band" x1="604.7" y1="358" x2="620.5" y2="358"/><line class="tick-s" x1="522.1" y1="354" x2="522.1" y2="362"/><circle class="mk-ach" cx="604.7" cy="358" r="3.4"/><polygon class="mk-bound" points="620.5,354 624.5,358 620.5,362 616.5,358"/></g>
+<g class="layer" style="--i:5"><line class="band" x1="623.9" y1="369" x2="635.6" y2="369"/><line class="tick-s" x1="522.1" y1="365" x2="522.1" y2="373"/><circle class="mk-ach" cx="623.9" cy="369" r="3.4"/><polygon class="mk-bound" points="635.6,365 639.6,369 635.6,373 631.6,369"/></g>
+<g class="layer" style="--i:5"><line class="band" x1="649.6" y1="380" x2="655.1" y2="380"/><line class="tick-s" x1="522.1" y1="376" x2="522.1" y2="384"/><circle class="mk-ach" cx="649.6" cy="380" r="3.4"/><polygon class="mk-bound" points="655.1,376 659.1,380 655.1,384 651.1,380"/></g>
+<g class="layer" style="--i:5"><line class="band" x1="670.7" y1="391" x2="675.4" y2="391"/><line class="tick-s" x1="522.1" y1="387" x2="522.1" y2="395"/><circle class="mk-ach" cx="670.7" cy="391" r="3.4"/><polygon class="mk-bound" points="675.4,387 679.4,391 675.4,395 671.4,391"/></g>
+<text class="lab" x="182.0" y="440.0" text-anchor="end">WALL CHOICE</text>
+<g class="layer" style="--i:6"><line class="band" x1="370.4" y1="422" x2="379.0" y2="422"/><line class="tick-s" x1="345.6" y1="418" x2="345.6" y2="426"/><circle class="mk-ach" cx="370.4" cy="422" r="3.4"/><polygon class="mk-bound" points="379.0,418 383.0,422 379.0,426 375.0,422"/></g>
+<g class="layer" style="--i:6"><line class="band" x1="382.6" y1="433" x2="389.8" y2="433"/><line class="tick-s" x1="345.6" y1="429" x2="345.6" y2="437"/><circle class="mk-ach" cx="382.6" cy="433" r="3.4"/><polygon class="mk-bound" points="389.8,429 393.8,433 389.8,437 385.8,433"/></g>
+<g class="layer" style="--i:6"><line class="band" x1="413.1" y1="444" x2="418.7" y2="444"/><line class="tick-s" x1="345.6" y1="440" x2="345.6" y2="448"/><circle class="mk-ach" cx="413.1" cy="444" r="3.4"/><polygon class="mk-bound" points="418.7,440 422.7,444 418.7,448 414.7,444"/></g>
+<g class="layer" style="--i:6"><line class="band" x1="602.0" y1="455" x2="606.6" y2="455"/><line class="tick-s" x1="345.6" y1="451" x2="345.6" y2="459"/><circle class="mk-ach" cx="602.0" cy="455" r="3.4"/><polygon class="mk-bound" points="606.6,451 610.6,455 606.6,459 602.6,455"/></g>
+<text class="lab" x="182.0" y="504.0" text-anchor="end">CUP</text>
+<g class="layer" style="--i:7"><line class="band" x1="624.7" y1="486" x2="634.7" y2="486"/><line class="tick-s" x1="316.1" y1="482" x2="316.1" y2="490"/><circle class="mk-ach" cx="624.7" cy="486" r="3.4"/><polygon class="mk-bound" points="634.7,482 638.7,486 634.7,490 630.7,486"/></g>
+<g class="layer" style="--i:7"><line class="band" x1="641.1" y1="497" x2="647.4" y2="497"/><line class="tick-s" x1="316.1" y1="493" x2="316.1" y2="501"/><circle class="mk-ach" cx="641.1" cy="497" r="3.4"/><polygon class="mk-bound" points="647.4,493 651.4,497 647.4,501 643.4,497"/></g>
+<g class="layer" style="--i:7"><line class="band" x1="655.4" y1="508" x2="660.7" y2="508"/><line class="tick-s" x1="316.1" y1="504" x2="316.1" y2="512"/><circle class="mk-ach" cx="655.4" cy="508" r="3.4"/><polygon class="mk-bound" points="660.7,504 664.7,508 660.7,512 656.7,508"/></g>
+<g class="layer" style="--i:7"><line class="band" x1="671.8" y1="519" x2="678.3" y2="519"/><line class="tick-s" x1="316.1" y1="515" x2="316.1" y2="523"/><circle class="mk-ach" cx="671.8" cy="519" r="3.4"/><polygon class="mk-bound" points="678.3,515 682.3,519 678.3,523 674.3,519"/></g>
 <circle class="mk-ach" cx="200" cy="588" r="5"/>
 <text class="lab" x="212.0" y="593.0" text-anchor="start">EXISTS</text>
 <polygon class="mk-bound" points="320,582 326,588 320,594 314,588"/>
 <text class="lab" x="334.0" y="593.0" text-anchor="start">NOTHING EXCEEDS</text>
 <line class="tick-s" x1="510" y1="582" x2="510" y2="594"/>
-<text class="lab mute" x="522.0" y="593.0" text-anchor="start">SHORTEST ROUTE</text></svg></div><figcaption><b>FIG_04</b>All 32 certified intervals from the committed results file. The true optimum lies inside every band.</figcaption></figure></section><section class="g-ch" id="s06" data-chapter="What safety costs" data-no="06"><div class="g-txt g-rise"><div class="g-chno">06 · What safety costs</div><h2 class="g-h">What safety <em>costs</em></h2><p class="p-sum">Two searches cannot price a safety rule. A bound can.</p><div class="p-cards n3"><div class="p-card"><span>Certified</span><b>3 of 8</b><p>Keep-out zones with a real price.</p></div><div class="p-card"><span>Largest</span><b>0.0464</b><p>pillar_aisle at 1.05.</p></div><div class="p-card"><span>Reported as</span><b>Nothing</b><p>The other 5, not as zero.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>The same argument settles a question that comparison cannot. Adding a keep-out zone and observing that the constrained planner scores lower does not establish that the constraint cost anything: the constrained search may simply have been the worse search. Two searches can never separate those.</p>
-    <p>A bound can. If the certified ceiling with the constraint sits below the achieved floor without it, the price is real and no future optimiser recovers it. Applied to eight keep-out pairs, <strong>3 certify a positive price</strong>. The other <strong>5 certify nothing, and are reported as nothing</strong>: not as a small effect, not as a trend, but as an absence of evidence in either direction. That distinction is the reason for building the instrument.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_05"><svg class="gfig " viewBox="8 3 657 353" role="img" aria-label="Three cases where respecting a keep-out region has a certified minimum price. In each, an achievable unrestricted value sits above the ceiling for every safe route, and the gap between them is the price: 0.0464, 0.0128 and 0.0070." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><line class="gridv" x1="40.0" y1="10" x2="40.0" y2="316"/>
-<text class="lab mute" x="40.0" y="338.0" text-anchor="middle">0.70</text>
-<line class="gridv" x1="215.0" y1="10" x2="215.0" y2="316"/>
-<text class="lab mute" x="215.0" y="338.0" text-anchor="middle">0.75</text>
-<line class="gridv" x1="390.0" y1="10" x2="390.0" y2="316"/>
-<text class="lab mute" x="390.0" y="338.0" text-anchor="middle">0.80</text>
-<line class="gridv" x1="565.0" y1="10" x2="565.0" y2="316"/>
-<text class="lab mute" x="565.0" y="338.0" text-anchor="middle">0.85</text>
-<text class="lab" x="40.0" y="30.0" text-anchor="start">PILLAR AISLE  ·  BUDGET 1.05</text>
+<text class="lab mute" x="522.0" y="593.0" text-anchor="start">SHORTEST ROUTE</text></svg></div><figcaption><b>FIG_04</b>All 32 designed intervals, as the paper prints them. The true optimum lies inside every band.</figcaption></figure></section><section class="g-ch" id="s06" data-chapter="What safety costs" data-no="06"><div class="g-txt g-rise"><div class="g-chno">06 · What safety costs</div><h2 class="g-h">What safety <em>costs</em></h2><p class="p-sum">Two searches cannot price a safety rule. A bound can.</p><div class="p-cards n3"><div class="p-card"><span>Certified</span><b>4 of 8</b><p>Designed cases with a real cost.</p></div><div class="p-card"><span>Largest</span><b>0.0567</b><p>pillar_aisle at 1.05.</p></div><div class="p-card"><span>Nearly free</span><b>62%</b><p>Of random cases, at most 0.02.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>The same argument settles a question that comparison cannot. Adding a keep-out zone and observing that the constrained planner scores lower does not establish that the constraint cost anything: the constrained search may simply have been the worse search. Two searches can never separate those.</p>
+    <p>A bound can. If the certified ceiling with the zone sits below what is achievable without it, the cost is real and no future optimiser recovers it. In the eight designed cases, <strong>four certify a cost</strong>, the largest 0.0567 in <code>pillar_aisle</code> at a 5 per cent budget, where no safe trajectory fits the budget at all. The others <strong>certify nothing, and are reported as nothing</strong>, not as a small effect.</p>
+    <p>The bound also works the other way. Set beside a safe trajectory that exists, it caps what the zone can cost. In the 60 random worlds with a zone, a cost is certified in 1 of 180 cases, and the zone is certified to cost at most 0.02 in 62 per cent. There the useful finding is the second one: the rule is nearly free.</p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_05"><svg class="gfig " viewBox="8 3 800 428" role="img" aria-label="4 cases where respecting a keep-out zone has a certified minimum cost. In each, an achievable unrestricted value sits above the ceiling for every safe route, and the gap is the cost: 0.0567, 0.0194, 0.0131, 0.0013." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><line class="gridv" x1="40.0" y1="10" x2="40.0" y2="392"/>
+<text class="lab mute" x="40.0" y="414.0" text-anchor="middle">0.70</text>
+<line class="gridv" x1="215.0" y1="10" x2="215.0" y2="392"/>
+<text class="lab mute" x="215.0" y="414.0" text-anchor="middle">0.75</text>
+<line class="gridv" x1="390.0" y1="10" x2="390.0" y2="392"/>
+<text class="lab mute" x="390.0" y="414.0" text-anchor="middle">0.80</text>
+<line class="gridv" x1="565.0" y1="10" x2="565.0" y2="392"/>
+<text class="lab mute" x="565.0" y="414.0" text-anchor="middle">0.85</text>
+<text class="lab" x="40.0" y="30.0" text-anchor="start">PILLAR-AISLE  ·  BUDGET 1.05</text>
 <g class="layer" style="--i:0">
-<rect class="bar-ghost2" x="40.0" y="42.0" width="195.3" height="18.0" />
-<rect class="bar-solid" x="40.0" y="66.0" width="357.7" height="18.0" />
-<rect class="zone-no" x="235.3" y="38.0" width="162.4" height="50.0" />
+<rect class="bar-ghost2" x="40.0" y="42" width="168.0" height="18.0" />
+<rect class="bar-solid" x="40.0" y="66" width="366.5" height="18.0" />
+<rect class="zone-no" x="208.0" y="38" width="198.4" height="50.0" />
 </g>
-<text class="lab mute" x="227.3" y="56.0" text-anchor="end">SAFE CEILING</text>
+<text class="lab mute" x="200.0" y="56.0" text-anchor="end">SAFE CEILING</text>
 <text class="lab dark" x="48.0" y="80.0" text-anchor="start">ACHIEVABLE</text>
-<text class="lab warn" x="407.7" y="70.0" text-anchor="start">PRICE ≥ 0.0464</text>
-<text class="lab" x="40.0" y="122.0" text-anchor="start">KEEP-OUT SHORTCUT  ·  BUDGET 1.25</text>
+<text class="lab warn" x="416.5" y="70.0" text-anchor="start">COSTS ≥ 0.0567</text>
+<text class="lab" x="40.0" y="122.0" text-anchor="start">KEEP-OUT-SHORTCUT  ·  BUDGET 1.25</text>
 <g class="layer" style="--i:1">
-<rect class="bar-ghost2" x="40.0" y="134.0" width="428.8" height="18.0" />
-<rect class="bar-solid" x="40.0" y="158.0" width="473.6" height="18.0" />
-<rect class="zone-no" x="468.8" y="130.0" width="44.8" height="50.0" />
+<rect class="bar-ghost2" x="40.0" y="134" width="419.7" height="18.0" />
+<rect class="bar-solid" x="40.0" y="158" width="487.6" height="18.0" />
+<rect class="zone-no" x="459.7" y="130" width="67.9" height="50.0" />
 </g>
-<text class="lab mute" x="460.8" y="148.0" text-anchor="end">SAFE CEILING</text>
+<text class="lab mute" x="451.7" y="148.0" text-anchor="end">SAFE CEILING</text>
 <text class="lab dark" x="48.0" y="172.0" text-anchor="start">ACHIEVABLE</text>
-<text class="lab warn" x="523.6" y="162.0" text-anchor="start">PRICE ≥ 0.0128</text>
-<text class="lab" x="40.0" y="214.0" text-anchor="start">KEEP-OUT SHORTCUT  ·  BUDGET 1.10</text>
+<text class="lab warn" x="537.6" y="162.0" text-anchor="start">COSTS ≥ 0.0194</text>
+<text class="lab" x="40.0" y="214.0" text-anchor="start">KEEP-OUT-SHORTCUT  ·  BUDGET 1.10</text>
 <g class="layer" style="--i:2">
-<rect class="bar-ghost2" x="40.0" y="226.0" width="353.1" height="18.0" />
-<rect class="bar-solid" x="40.0" y="250.0" width="377.6" height="18.0" />
-<rect class="zone-no" x="393.1" y="222.0" width="24.5" height="50.0" />
+<rect class="bar-ghost2" x="40.0" y="226" width="343.4" height="18.0" />
+<rect class="bar-solid" x="40.0" y="250" width="389.2" height="18.0" />
+<rect class="zone-no" x="383.4" y="222" width="45.9" height="50.0" />
 </g>
-<text class="lab mute" x="385.1" y="240.0" text-anchor="end">SAFE CEILING</text>
+<text class="lab mute" x="375.4" y="240.0" text-anchor="end">SAFE CEILING</text>
 <text class="lab dark" x="48.0" y="264.0" text-anchor="start">ACHIEVABLE</text>
-<text class="lab warn" x="427.6" y="254.0" text-anchor="start">PRICE ≥ 0.0070</text></svg></div><figcaption><b>FIG_05</b>When the safe ceiling sits below what is achievable without the rule, the gap is a price no future optimiser recovers.</figcaption></figure></section><section class="g-ch flip" id="s07" data-chapter="What is not settled" data-no="07"><div class="g-txt g-rise"><div class="g-chno">07 · What is not settled</div><h2 class="g-h">What is <em>not settled</em></h2><p class="p-sum">The remaining width was measured, not argued. Most of it is the grid.</p><div class="p-cards n3"><div class="p-card"><span>Grid</span><b>55 to 79%</b><p>Of the gap closes with refinement.</p></div><div class="p-card"><span>Constant</span><b>1.6%</b><p>All a sharper proof bought.</p></div><div class="p-card warn"><span>Open</span><b>3.49 to 6.14</b><p>Where the true constant lies.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>Where the remaining width lives was measured rather than argued. Refining the lattice closes 55 to 79 per cent of it, which means most of the gap is discretisation and will yield to compute.</p>
-    
-      
-      
-      <p>What was thought to survive was one loose constant in the obstacle argument, and this page used to name it as the highest-leverage improvement outstanding. That was wrong, and the way it was wrong is worth stating. A sharper argument brought the wrapping factor from 9.28 cell radii to 6.14, which closed 1.6 per cent of the suite's total width: twenty of the thirty two pairs draw nothing from that argument at all and cannot move however tight it becomes. Refinement is worth some forty times as much.</p>
-      <p>The looseness had also been measured against a quantity the bound does not claim, between two arbitrary points of a cell rather than from a point to its own lattice point, and sampled from a box wider than the cell. Both flattered it. Corrected, the constant is loose by a factor of 6.2 rather than 3.7, and no sampled point in any world tested is separated from its own lattice point at all, so the wrapping argument never binds here. Where the width in the obstacle worlds actually lives is therefore an open question again, which is a worse position than this page previously claimed and a truer one.</p>
-      <p>The ceiling on all of it: the observer model is exactly specified and exactly reproducible, and it has never been validated against people. These are therefore certified bounds on a <em>stated objective</em>, not on what a human watching the robot would actually infer. The proof is only as meaningful as the definition it quantifies over, and saying so is part of the result.</p>
-      <p>The work is now written up as a six-page draft, <a href="../files/legibility-bounds-paper.pdf" target="_blank" rel="noopener">readable here</a>. It states the same headline numbers as this page (8 scenarios at 4 cost ceilings, a widest gap of 0.0567, no bound violated) and carries its own limitations section rather than leaving them to a reviewer to find. That section now includes the correction described above, and the configuration that bounds what any sharper constant could ever be worth. It was submitted to IEEE Robotics and Automation Letters in August 2026, and it is citable: DOI <a href="https://doi.org/10.5281/zenodo.21834955" target="_blank" rel="noopener">10.5281/zenodo.21834955</a>, archived under CC BY 4.0 with the code and the plain-language guide recorded as related works. That DOI resolves to whichever version is current, so a link through it does not go stale when the paper is revised. The first version predates the correction above, and still gives the wrapping factor as 9.28 and calls a sharper constant the highest-leverage improvement outstanding. It remains citable at <a href="https://doi.org/10.5281/zenodo.21834956" target="_blank" rel="noopener">10.5281/zenodo.21834956</a> rather than being quietly replaced.</p>
-      <p>It was written alongside the code rather than after it, with a working log that records the state of each part. Nothing is marked done that cannot be inspected in the repository.</p>
-      <p><a href="../files/legibility-bounds-paper.pdf" target="_blank" rel="noopener">Read the preprint (PDF) &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://doi.org/10.5281/zenodo.21834955" target="_blank" rel="noopener">Cite via DOI &nearr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/munawarkazmi/legibility-bounds/blob/main/STATUS.md" target="_blank" rel="noopener">Working log &nearr;</a></p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_06"><svg class="gfig " viewBox="-45 -13 765 261" role="img" aria-label="A number line in cell-widths. The worst detour actually measured is 0.99. The nastiest legal room forces 3.49. Today's proof promises 6.14, and the earlier proof promised 9.28. Only the stretch from 3.49 to 6.14 is slack a sharper proof could recover." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><line class="axis" x1="30" y1="110" x2="650" y2="110"/>
-<line class="axis" x1="30.0" y1="106" x2="30.0" y2="114"/>
-<text class="lab mute" x="30.0" y="206.0" text-anchor="middle">0</text>
-<line class="axis" x1="154.0" y1="106" x2="154.0" y2="114"/>
-<text class="lab mute" x="154.0" y="206.0" text-anchor="middle">2</text>
-<line class="axis" x1="278.0" y1="106" x2="278.0" y2="114"/>
-<text class="lab mute" x="278.0" y="206.0" text-anchor="middle">4</text>
-<line class="axis" x1="402.0" y1="106" x2="402.0" y2="114"/>
-<text class="lab mute" x="402.0" y="206.0" text-anchor="middle">6</text>
-<line class="axis" x1="526.0" y1="106" x2="526.0" y2="114"/>
-<text class="lab mute" x="526.0" y="206.0" text-anchor="middle">8</text>
-<line class="axis" x1="650.0" y1="106" x2="650.0" y2="114"/>
-<text class="lab mute" x="650.0" y="206.0" text-anchor="middle">10</text>
-<rect class="zone-no" x="91.4" y="92.0" width="155.0" height="36.0" />
-<rect class="zone-yes" x="246.4" y="92.0" width="164.3" height="36.0" />
-<text class="lab warn" x="91.4" y="150.0" text-anchor="start">0.99 TO 3.49: NOT SLACK. NO PROOF CAN TAKE IT.</text>
-<text class="lab" x="246.4" y="172.0" text-anchor="start">3.49 TO 6.14: WHAT A SHARPER PROOF COULD WIN</text>
-<line class="lead" x1="91.4" y1="90" x2="91.4" y2="72"/>
-<circle class="mk-ach" cx="91.4" cy="110" r="5"/>
-<text class="lab mute" x="91.4" y="58.0" text-anchor="middle">0.99  WORST DETOUR MEASURED</text>
-<line class="lead" x1="246.4" y1="90" x2="246.4" y2="28"/>
-<circle class="mk-ach" cx="246.4" cy="110" r="5"/>
-<text class="lab warn" x="246.4" y="14.0" text-anchor="middle">3.49  THE NASTIEST LEGAL ROOM</text>
-<line class="lead" x1="410.7" y1="90" x2="410.7" y2="72"/>
-<circle class="mk-ach" cx="410.7" cy="110" r="5"/>
-<text class="lab " x="410.7" y="58.0" text-anchor="middle">6.14  THE PROOF TODAY</text>
-<line class="lead" x1="605.4" y1="90" x2="605.4" y2="28"/>
-<circle class="mk-ach" cx="605.4" cy="110" r="5"/>
-<text class="lab mute" x="605.4" y="14.0" text-anchor="middle">9.28  THE PROOF BEFORE</text>
-<text class="lab mute" x="650.0" y="230.0" text-anchor="end">CELL-WIDTHS</text></svg></div><figcaption><b>FIG_06</b>The obstacle constant in cell-widths: what was measured, what no proof can beat, and what a sharper proof could still win.</figcaption></figure></section>
+<text class="lab warn" x="439.2" y="254.0" text-anchor="start">COSTS ≥ 0.0131</text>
+<text class="lab" x="40.0" y="306.0" text-anchor="start">KEEP-OUT-SHORTCUT  ·  BUDGET 1.05</text>
+<g class="layer" style="--i:3">
+<rect class="bar-ghost2" x="40.0" y="318" width="308.7" height="18.0" />
+<rect class="bar-solid" x="40.0" y="342" width="313.3" height="18.0" />
+<rect class="zone-no" x="348.7" y="314" width="4.5" height="50.0" />
+</g>
+<text class="lab mute" x="340.7" y="332.0" text-anchor="end">SAFE CEILING</text>
+<text class="lab dark" x="48.0" y="356.0" text-anchor="start">ACHIEVABLE</text>
+<text class="lab warn" x="363.3" y="346.0" text-anchor="start">COSTS ≥ 0.0013</text></svg></div><figcaption><b>FIG_05</b>When the safe ceiling sits below what is achievable without the rule, the gap is a cost no future optimiser recovers.</figcaption></figure></section><section class="g-ch flip" id="s07" data-chapter="What a search leaves" data-no="07"><div class="g-txt g-rise"><div class="g-chno">07 · What a search leaves</div><h2 class="g-h">What a search <em>leaves unfound</em></h2><p class="p-sum">A score near the ceiling is certified near the best. One far below it is a search that could have done better.</p><div class="p-cards n3"><div class="p-card warn"><span>Gradient</span><b>24%</b><p>Well short, from the shortest path.</p></div><div class="p-card"><span>More starts</span><b>4 of 900</b><p>Well short, the same method.</p></div><div class="p-card"><span>CMA-ES</span><b>98%</b><p>Within 0.03 of the optimum.</p></div></div><details class="p-detail"><summary><span>Read the detail</span><i></i></summary><div class="p-detail-b"><p>Each search was set against the interval on the 900 cases in the simple random rooms. A score within 0.03 of the bound is certified to be within 0.03 of the optimum, with no rival to compare it to. A score 0.05 or more below a trajectory that exists belongs to a search that could have done better, whatever the world.</p>
+      <p>Gradient ascent started from the shortest path is within 0.03 in 58 per cent of cases and at least 0.05 short in 24 per cent, by as much as 0.2355. Started also from the routes on every side of the obstacles that CMA-ES is given, it is well short in 4 of 900: most of what it left unfound was a matter of where it started. CMA-ES is within 0.03 in 98 per cent and never 0.05 short.</p></div></details><details class="p-detail"><summary><span>What is not settled</span><i></i></summary><div class="p-detail-b"><p>The gap is not closed. A finer lattice does not close it, and neither does a finer spacing of the samples. What is left lies in the one relaxation the bound makes: each moment of a route may sit anywhere its own region allows, when consecutive moments are one step apart. That is why the gap is widest at the tightest budgets.</p>
+      <p>The observer is a model. It is exactly specified and exactly reproducible, and it has never been validated against people. These are certified bounds on a <em>stated objective</em>, not on what a person watching the robot would actually infer. The world is a plane, the robot a point and the map known.</p>
+      <p>The work is written up as an eight-page paper, <a href="../files/legibility-bounds-paper.pdf" target="_blank" rel="noopener">readable here</a>, expanded since the August 2026 preprint and in preparation for IROS 2027. The preprint remains citable at DOI <a href="https://doi.org/10.5281/zenodo.21834955" target="_blank" rel="noopener">10.5281/zenodo.21834955</a>. It covers the eight designed worlds alone, and an audit in December found that its proof did not cover a tilted wall; the current version corrects that, and the working log records each defect and how it was found.</p>
+      <p><a href="../files/legibility-bounds-paper.pdf" target="_blank" rel="noopener">Read the paper (PDF) &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://doi.org/10.5281/zenodo.21834955" target="_blank" rel="noopener">The August preprint &nearr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/munawarkazmi/legibility-bounds/blob/main/STATUS.md" target="_blank" rel="noopener">Working log &nearr;</a></p></div></details></div><figure class="g-fig"><div class="g-plate" data-fig="FIG_06"><svg class="gfig " viewBox="8 3 800 432" role="img" aria-label="Four searches graded against the interval on 900 cases. Gradient ascent from the shortest path is certified within 0.03 of the optimum in 58 per cent and at least 0.05 short in 24 per cent. Started from every route it is well short in 4 of 900. CMA-ES is within 0.03 in 98 per cent and never well short." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead"/></marker><marker id="arrowW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" class="arrowhead-w"/></marker></defs><line class="gridv" x1="40.0" y1="10" x2="40.0" y2="372"/>
+<text class="lab mute" x="40.0" y="394.0" text-anchor="middle">0%</text>
+<line class="gridv" x1="195.0" y1="10" x2="195.0" y2="372"/>
+<text class="lab mute" x="195.0" y="394.0" text-anchor="middle">25%</text>
+<line class="gridv" x1="350.0" y1="10" x2="350.0" y2="372"/>
+<text class="lab mute" x="350.0" y="394.0" text-anchor="middle">50%</text>
+<line class="gridv" x1="505.0" y1="10" x2="505.0" y2="372"/>
+<text class="lab mute" x="505.0" y="394.0" text-anchor="middle">75%</text>
+<line class="gridv" x1="660.0" y1="10" x2="660.0" y2="372"/>
+<text class="lab mute" x="660.0" y="394.0" text-anchor="middle">100%</text>
+<text class="lab" x="40.0" y="30.0" text-anchor="start">GRADIENT ASCENT, FROM THE SHORTEST PATH</text>
+<g class="layer" style="--i:0">
+<rect class="bar-solid" x="40.0" y="42" width="359.6" height="18.0" />
+<rect class="zone-no" x="40.0" y="66" width="148.8" height="18.0" />
+</g>
+<text class="lab dark" x="409.6" y="56.0" text-anchor="start">58% WITHIN 0.03</text>
+<text class="lab warn" x="198.8" y="80.0" text-anchor="start">24% WELL SHORT</text>
+<text class="lab" x="40.0" y="118.0" text-anchor="start">THE LOCAL SEARCH</text>
+<g class="layer" style="--i:1">
+<rect class="bar-solid" x="40.0" y="130" width="396.8" height="18.0" />
+<rect class="zone-no" x="40.0" y="154" width="80.6" height="18.0" />
+</g>
+<text class="lab dark" x="446.8" y="144.0" text-anchor="start">64% WITHIN 0.03</text>
+<text class="lab warn" x="130.6" y="168.0" text-anchor="start">13% WELL SHORT</text>
+<text class="lab" x="40.0" y="206.0" text-anchor="start">GRADIENT ASCENT, FROM EVERY ROUTE</text>
+<g class="layer" style="--i:2">
+<rect class="bar-solid" x="40.0" y="218" width="539.4" height="18.0" />
+<rect class="zone-no" x="40.0" y="242" width="2.5" height="18.0" />
+</g>
+<text class="lab dark" x="589.4" y="232.0" text-anchor="start">87% WITHIN 0.03</text>
+<text class="lab warn" x="52.5" y="256.0" text-anchor="start">4 OF 900 WELL SHORT</text>
+<text class="lab" x="40.0" y="294.0" text-anchor="start">CMA-ES</text>
+<g class="layer" style="--i:3">
+<rect class="bar-solid" x="40.0" y="306" width="607.6" height="18.0" />
+<rect class="zone-no" x="40.0" y="330" width="2.0" height="18.0" />
+</g>
+<text class="lab dark" x="657.6" y="320.0" text-anchor="start">98% WITHIN 0.03</text>
+<text class="lab warn" x="52.0" y="344.0" text-anchor="start">NEVER WELL SHORT</text>
+<text class="lab mute" x="660.0" y="420.0" text-anchor="end">SHARE OF 900 CASES</text></svg></div><figcaption><b>FIG_06</b>Four searches graded against the interval on 900 cases. The bound needs no rival to say how far each is from the best.</figcaption></figure></section>
 
   <section class="p-end g-rise">
     <p>Every bound, every trajectory and every figure is regenerated from committed records, with a check that fails if any of it goes stale.</p>

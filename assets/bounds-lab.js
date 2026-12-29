@@ -2,14 +2,13 @@
  *
  * legibility-bounds proves, for each world and path budget, a floor (a
  * trajectory that exists and scores this much) and a ceiling (a bound
- * nothing can exceed). The lattice behind each ceiling takes up to about
- * 23 seconds of Python per world, so the page does not rebuild it; it shows
- * the committed intervals from results/suite_bounds.json and lets the
- * visitor place a planner's score against them.
+ * nothing can exceed). The lattice behind each ceiling takes seconds of
+ * Python per world, so the page does not rebuild it; it shows the intervals
+ * as the paper prints them, from paper_iros/generated/summary.json, and lets
+ * the visitor place a planner's score against them.
  *
- * tools/test_bounds_lab.js requires the served data to equal the committed
- * suite row for row, and the summary below to give the figures the page
- * states.
+ * tools/test_bounds_lab.js requires the served data to equal that summary
+ * row for row, and the summary below to give the figures the page states.
  */
 (function () {
   'use strict';
@@ -47,7 +46,7 @@
       floor: $('bl-floor'), ceil: $('bl-ceil'), width: $('bl-width'), short: $('bl-short'), verdict: $('bl-verdict'), verdictText: $('bl-verdict-text'), tally: $('bl-tally'), said: $('bl-said') };
     fig.hidden = false;
     var ctx = el.canvas.getContext('2d'), colour = {}, dpr = 1, world = 'fan_middle', ceiling = 1.25, score = NaN, sum = summarise(data.rows);
-    var BUDGETS = [1.05, 1.1, 1.25, 1.5], WORDS = { door_pair: 'two doors', pillar_aisle: 'a pillar in an aisle', open_pair: 'two goals in the open', keep_out_shortcut: 'a keep-out zone across the shortcut', narrow_gap: 'a narrow gap', fan_outer: 'a fan of goals, outer target', wall_choice: 'a wall between two goals', fan_middle: 'a fan of goals, middle target' };
+    var BUDGETS = [1.05, 1.1, 1.25, 1.5], WORDS = { door_pair: 'two doors', pillar_aisle: 'a pillar in an aisle', open_pair: 'two goals in the open', keep_out_shortcut: 'a keep-out zone across the shortcut', narrow_gap: 'a narrow gap', fan_outer: 'a fan of goals, outer target', wall_choice: 'a wall between two goals', fan_middle: 'a fan of goals, middle target', cup: 'a cup-shaped obstacle that is not convex' };
 
     function readColours() {
       var cs = getComputedStyle(fig), names = ['panel', 'bg', 'line', 'ink', 'accent', 'warn', 'muted', 'ok', 'track'];
@@ -95,7 +94,7 @@
       var r = current(); if (!r) return;
       el.floor.textContent = r.achieved.toFixed(4); el.ceil.textContent = r.bound.toFixed(4); el.width.textContent = r.gap.toFixed(4); el.short.textContent = r.shortest.toFixed(4);
       el.hint.textContent = world + ' (' + WORDS[world] + ') at a ' + Math.round((r.ceiling - 1) * 100) + ' per cent path budget: a trajectory scoring ' + r.achieved.toFixed(4) + ' exists (' + r.achieved_source + '), nothing can exceed ' + r.bound.toFixed(4) + ', and the true optimum is somewhere in between. ' +
-        (r.has_obstacles ? r.band_cells + ' band cells certified, ' + r.uncertified_cells + ' uncertified. ' : 'No obstacles. ') + 'Lattice built in ' + r.lattice_seconds.toFixed(1) + ' s upstream.';
+        (r.has_obstacles ? 'Every cell beside an obstacle settled by the cover, ' + r.uncertified_cells + ' given the fallback. ' : 'No obstacles. ') + (r.build_seconds != null ? 'Lattice built in ' + r.build_seconds.toFixed(1) + ' s upstream.' : '');
       var g = grade(r, score), word, text;
       if (g.where === 'none') { word = 'Type a score'; text = 'Enter the legibility a planner reached in this world, and the interval says what that number means.'; }
       else if (g.where === 'above') { word = 'Impossible'; text = 'Above the certified ceiling by ' + g.by.toFixed(4) + '. No trajectory within this budget scores that: the planner broke the budget, or scored against a different observer, or its number is wrong. A bound is a certificate, not an estimate.'; }
@@ -107,7 +106,7 @@
       render();
     }
     function tallyText() {
-      el.tally.textContent = 'Over all ' + sum.rows + ' committed rows, ' + sum.worlds.length + ' worlds by four budgets, read in this tab just now: ' + sum.violations + ' violations, widest interval ' + sum.widest.gap.toFixed(4) + ' (' + sum.widest.scenario + ' at ' + sum.widest.ceiling.toFixed(2) + 'x), narrowest ' + sum.narrowest.gap.toFixed(4) + ' (' + sum.narrowest.scenario + ' at ' + sum.narrowest.ceiling.toFixed(2) + 'x). Geometry commit ' + data.geometry_commit.slice(0, 7) + ', observer ' + data.observer + '.';
+      el.tally.textContent = 'Over all ' + sum.rows + ' rows as the paper prints them, ' + sum.worlds.length + ' worlds by four budgets, read in this tab just now: ' + sum.violations + ' violations, widest interval ' + sum.widest.gap.toFixed(4) + ' (' + sum.widest.scenario + ' at ' + sum.widest.ceiling.toFixed(2) + 'x), narrowest ' + sum.narrowest.gap.toFixed(4) + ' (' + sum.narrowest.scenario + ' at ' + sum.narrowest.ceiling.toFixed(2) + 'x). Geometry commit ' + data.geometry_commit.slice(0, 7) + ', observer ' + data.observer + '.';
     }
     sum.worlds.forEach(function (w) { var o = document.createElement('option'); o.value = w; o.textContent = w; el.world.appendChild(o); });
     el.world.value = world;
