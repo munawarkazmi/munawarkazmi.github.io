@@ -1,100 +1,115 @@
 WEBVTT
 
-00:00:03.000 --> 00:00:05.100
+00:00:02.550 --> 00:00:05.132
 A robot is about to cross this room.
 
-00:00:06.630 --> 00:00:08.410
+00:00:05.310 --> 00:00:07.292
 There are two places it could be going.
 
-00:00:09.580 --> 00:00:10.340
+00:00:07.450 --> 00:00:08.460
 Watch it move.
 
-00:00:11.440 --> 00:00:13.010
+00:00:08.670 --> 00:00:10.670
 How soon can you tell which one?
 
-00:00:16.000 --> 00:00:17.860
+00:00:12.440 --> 00:00:14.564
 The shortest route keeps you guessing.
 
-00:00:18.940 --> 00:00:21.190
-For most of the way, it could be heading to either.
+00:00:14.730 --> 00:00:19.884
+A legible route gives the answer away early, by swinging wide of the place it is not going.
 
-00:00:22.210 --> 00:00:24.620
-A legible route gives the answer away early.
-
-00:00:25.580 --> 00:00:28.660
-It swings wide, away from the place it is not going.
-
-00:00:29.380 --> 00:00:31.300
+00:00:20.030 --> 00:00:22.270
 But that costs extra distance.
 
-00:00:32.210 --> 00:00:36.870
-Planners search for the clearest route a budget allows, and report the best they found.
+00:00:22.400 --> 00:00:27.660
+So planners search for the clearest route a budget allows, and report the best they found.
 
-00:00:37.640 --> 00:00:39.900
+00:00:28.840 --> 00:00:31.588
 Which leaves a question no search can settle.
 
-00:00:40.680 --> 00:00:42.560
-Is this room hard to be clear in?
+00:00:31.760 --> 00:00:36.110
+Is this room hard to be clear in? Or did the planner just do badly?
 
-00:00:43.100 --> 00:00:44.700
-Or did the planner just do badly?
+00:00:37.320 --> 00:00:39.334
+We answer it with two numbers.
 
-00:00:47.700 --> 00:00:49.510
-Legibility Bounds answers it.
+00:00:39.450 --> 00:00:41.230
+The first is a ceiling.
 
-00:00:50.450 --> 00:00:51.880
-The key fact is this.
-
-00:00:52.600 --> 00:00:57.740
+00:00:41.420 --> 00:00:46.662
 What the observer believes depends only on where the robot is, not on how it got there.
 
-00:00:58.540 --> 00:01:01.890
-So belief is a map of the floor, drawn once.
+00:00:46.820 --> 00:00:49.106
+So belief is a map of the floor,
 
-00:01:02.630 --> 00:01:05.250
+00:00:49.180 --> 00:00:50.356
+drawn once.
+
+00:00:50.490 --> 00:00:53.306
 And a robot on a budget cannot be just anywhere.
 
-00:01:05.980 --> 00:01:10.620
+00:00:53.460 --> 00:00:58.406
 Part way along, it must still be near enough to the start, and near enough to the goal.
 
-00:01:11.350 --> 00:01:14.260
-The best belief inside that region is a ceiling.
+00:00:58.580 --> 00:01:04.580
+The best belief within reach, moment by moment, is a ceiling on every possible route at once.
 
-00:01:14.810 --> 00:01:17.120
-On every possible route, at once.
+00:01:05.830 --> 00:01:11.058
+The second number is a real route, built to stand just beneath that ceiling, and measured.
 
-00:01:20.100 --> 00:01:23.290
-Then it builds a real route to stand beneath that ceiling.
+00:01:11.230 --> 00:01:13.846
+Here, with half as much path again to spend,
 
-00:01:24.060 --> 00:01:30.990
-Here, with half as much path again to spend, a route that scores 0.8004 exists.
+00:01:13.920 --> 00:01:17.952
+a route that scores 0.8020 exists.
 
-00:01:31.700 --> 00:01:34.870
+00:01:18.070 --> 00:01:20.710
 And nothing can reach 0.81.
 
-00:01:35.750 --> 00:01:38.240
-Eight test worlds, four budgets each.
+00:01:21.680 --> 00:01:24.904
+We tested it on 480 random worlds.
 
-00:01:38.780 --> 00:01:40.000
-No bound broken.
+00:01:24.980 --> 00:01:28.200
+Simple rooms, crooked obstacles and cluttered floors.
 
-00:01:40.670 --> 00:01:45.030
-And the same argument puts a certified price on keeping clear of a safety zone.
+00:01:28.270 --> 00:01:30.350
+And on one floor of a building.
 
-00:01:48.000 --> 00:01:50.580
-One caution, which the project states itself.
+00:01:30.520 --> 00:01:36.610
+Of 20,523 routes measured in those worlds, not one beats its ceiling.
 
-00:01:51.350 --> 00:01:53.490
-The observer is a mathematical model.
+00:01:37.710 --> 00:01:41.220
+It also grades a search with no rival to compare against.
 
-00:01:54.090 --> 00:01:56.240
-It has not yet been tested against people.
+00:01:41.350 --> 00:01:44.042
+The classic method, climbing from the shortest path,
 
-00:01:59.200 --> 00:02:00.470
-Legibility Bounds.
+00:01:44.140 --> 00:01:48.066
+falls well short of a route that exists in about one case in four.
 
-00:02:01.020 --> 00:02:03.230
+00:01:48.220 --> 00:01:52.424
+Start it from the far side of the obstacles as well, and it almost never does.
+
+00:01:52.550 --> 00:01:54.480
+The fault was the start.
+
+00:01:55.560 --> 00:02:00.370
+And the same two numbers put a certified price on keeping clear of a safety zone.
+
+00:02:01.280 --> 00:02:02.364
+One caution.
+
+00:02:02.520 --> 00:02:06.572
+The observer is a mathematical model, not yet tested against people.
+
+00:02:06.720 --> 00:02:08.510
+That study comes next.
+
+00:02:09.420 --> 00:02:11.764
+Certified bounds on legibility.
+
+00:02:11.910 --> 00:02:14.316
 Not just the best a search could find.
 
-00:02:03.840 --> 00:02:07.300
+00:02:14.430 --> 00:02:17.210
 Proof of what is possible, and what is not.
