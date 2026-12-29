@@ -142,7 +142,7 @@ def families():
     label = (f"The gap between the two ends across {N['AllRandomWorlds']} random worlds and a building floor. Median "
              f"{N['RandGapMedian']} in simple rooms, {N['NoncGapMedian']} with crooked obstacles and "
              f"{N['ClutGapMedian']} on cluttered floors; the widest anywhere is {N['ClutGapMax']}.")
-    return svg("8 3 700 412", label, body)
+    return svg("8 3 840 412", label, body)
 
 
 def example():
